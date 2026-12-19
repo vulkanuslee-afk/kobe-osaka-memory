@@ -135,6 +135,16 @@
         <div class="map-frame">
           <div id="travelMap" class="travel-map" aria-label="고베 오사카 여행 동선 지도"></div>
         </div>
+
+        <!-- Numbered Route Stop Selector & Clean Journey Detail Card -->
+        <div class="route-explorer" id="routeExplorer">
+          <div class="route-explorer-head">
+            <span class="route-explorer-label">번호별 이동 여정 보기</span>
+            <span class="route-explorer-hint">지도 핀 또는 아래 번호를 누르면 어디로 이동한 코스인지 표시됩니다</span>
+          </div>
+          <div class="route-stop-pills" id="routeStopPills" role="tablist" aria-label="번호별 동선 선택"></div>
+          <div class="route-detail-card" id="routeDetailCard" hidden></div>
+        </div>
       </div>
     </section>
 

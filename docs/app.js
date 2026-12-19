@@ -25,6 +25,7 @@
     markersByChapter: {},
     routeLayersByDay: {},
     activeMapDay: null,
+    activeSpotIndex: null,
     mapSpots: [],
   };
 
@@ -179,9 +180,11 @@
         <div class="map-popup-card">
           <img class="map-popup-img" src="${escapeHtml(ch.cover_image)}" alt="${escapeHtml(ch.place_short)}" />
           <div class="map-popup-body">
-            <span class="map-popup-badge" style="background:${dayColor}">DAY ${ch.day} &middot; ${ch.photo_count}장</span>
+            <span class="map-popup-badge" style="background:${dayColor}">${idx + 1}번 코스 &middot; DAY ${ch.day} &middot; ${ch.photo_count}장</span>
             <h3 class="map-popup-title">${escapeHtml(ch.place_short)}</h3>
-            <p class="map-popup-sub">${escapeHtml(ch.subtitle)}</p>
+            <p class="map-popup-route">${escapeHtml(ch.route_from_to || ch.place_short)}</p>
+            <p class="map-popup-transport">${escapeHtml(ch.transport || "")}${ch.time_range ? ` · ${escapeHtml(ch.time_range)}` : ""}</p>
+            <p class="map-popup-sub">${escapeHtml(ch.journey_desc || ch.subtitle)}</p>
             <button type="button" class="map-popup-btn" data-jump-chapter="${escapeHtml(ch.id)}">
               이 장소 사진 보기 &darr;
             </button>
@@ -189,9 +192,14 @@
         </div>
       `;
 
-      marker.bindPopup(popupHtml, { maxWidth: 260, closeButton: true });
+      marker.bindPopup(popupHtml, { maxWidth: 270, closeButton: true });
+      marker.on("click", () => {
+        selectMapSpot(idx, false);
+      });
       state.markersByChapter[ch.id] = marker;
     });
+
+    renderRouteStopPills(spots);
 
     // Fallback dotted line only if real Timeline routes were not provided
     if (routeDays.length === 0 && fallbackLatLngs.length > 1) {
@@ -216,6 +224,86 @@
         });
       }
     });
+  }
+
+  function renderRouteStopPills(spots) {
+    const pillsEl = $("#routeStopPills");
+    if (!pillsEl || !spots.length) return;
+    pillsEl.innerHTML = spots
+      .map((ch, idx) => {
+        const color = DAY_COLORS[ch.day] || "#B54834";
+        return `
+          <button type="button" class="route-stop-pill" data-spot-idx="${idx}" role="tab" aria-selected="false">
+            <span class="route-stop-num" style="background:${color}">${idx + 1}</span>
+            <span>${escapeHtml(ch.place_short)}</span>
+          </button>
+        `;
+      })
+      .join("");
+
+    pillsEl.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-spot-idx]");
+      if (!btn) return;
+      selectMapSpot(Number(btn.dataset.spotIdx), true);
+    });
+  }
+
+  function selectMapSpot(idx, panMap = true) {
+    const spots = state.mapSpots;
+    if (!spots.length || idx < 0 || idx >= spots.length) return;
+    state.activeSpotIndex = idx;
+    const ch = spots[idx];
+    const dayColor = DAY_COLORS[ch.day] || "#B54834";
+
+    $$(".route-stop-pill").forEach((pill) => {
+      const isMatch = Number(pill.dataset.spotIdx) === idx;
+      pill.classList.toggle("is-active", isMatch);
+      pill.setAttribute("aria-selected", String(isMatch));
+    });
+
+    // Highlight that day's real curved route softly without overriding zoom
+    Object.entries(state.routeLayersByDay).forEach(([dKey, layers]) => {
+      const d = Number(dKey);
+      const isFocus = d === ch.day;
+      layers.casing.setStyle({ opacity: isFocus ? 0.9 : 0.25, weight: isFocus ? 6.5 : 4 });
+      layers.line.setStyle({ opacity: isFocus ? 0.96 : 0.28, weight: isFocus ? 3.8 : 2.2 });
+      if (isFocus) {
+        layers.casing.bringToFront();
+        layers.line.bringToFront();
+      }
+    });
+
+    if (panMap && state.map) {
+      const marker = state.markersByChapter[ch.id];
+      state.map.flyTo([ch.lat, ch.lng], Math.max(state.map.getZoom(), 13), { duration: 0.65 });
+      if (marker) {
+        setTimeout(() => marker.openPopup(), 350);
+      }
+    }
+
+    const card = $("#routeDetailCard");
+    if (!card) return;
+    card.hidden = false;
+    card.innerHTML = `
+      <img class="route-detail-thumb" src="${escapeHtml(ch.cover_image)}" alt="${escapeHtml(ch.place_short)}" />
+      <div class="route-detail-body">
+        <div class="route-detail-top">
+          <span class="route-detail-badge" style="background:${dayColor}">${idx + 1}번 코스 · DAY ${ch.day}</span>
+          <span class="route-detail-meta">${escapeHtml(ch.transport || "")}${ch.time_range ? ` · ${escapeHtml(ch.time_range)}` : ""} · ${ch.photo_count}장</span>
+        </div>
+        <h3 class="route-detail-path">${escapeHtml(ch.route_from_to || ch.place_short)}</h3>
+        <p class="route-detail-desc">${escapeHtml(ch.journey_desc || ch.summary)}</p>
+        <div class="route-detail-actions">
+          <button type="button" class="route-action-btn" id="routePrevBtn" ${idx === 0 ? "disabled" : ""}>&larr; 이전</button>
+          <button type="button" class="route-action-btn" id="routeNextBtn" ${idx === spots.length - 1 ? "disabled" : ""}>다음 &rarr;</button>
+          <button type="button" class="route-action-btn is-primary" id="routeJumpBtn">이 장소 사진 보기 &darr;</button>
+        </div>
+      </div>
+    `;
+
+    $("#routePrevBtn")?.addEventListener("click", () => selectMapSpot(idx - 1, true));
+    $("#routeNextBtn")?.addEventListener("click", () => selectMapSpot(idx + 1, true));
+    $("#routeJumpBtn")?.addEventListener("click", () => jumpToChapter(ch.id));
   }
 
   function highlightMapDay(dayNumOrNull) {
