@@ -107,11 +107,11 @@
             <button type="button" class="chip" data-region="Kobe">고베 구간</button>
             <button type="button" class="chip" data-region="Osaka">오사카 구간</button>
           </div>
-          <div class="map-legend" aria-label="일차별 색상 범례">
-            <span class="legend-item"><i class="dot dot-d1"></i>Day 1</span>
-            <span class="legend-item"><i class="dot dot-d2"></i>Day 2</span>
-            <span class="legend-item"><i class="dot dot-d3"></i>Day 3</span>
-            <span class="legend-item"><i class="dot dot-d4"></i>Day 4</span>
+          <div class="map-legend" aria-label="일차별 동선 필터">
+            <button type="button" class="legend-btn" data-map-day="1"><i class="dot dot-d1"></i>Day 1</button>
+            <button type="button" class="legend-btn" data-map-day="2"><i class="dot dot-d2"></i>Day 2</button>
+            <button type="button" class="legend-btn" data-map-day="3"><i class="dot dot-d3"></i>Day 3</button>
+            <button type="button" class="legend-btn" data-map-day="4"><i class="dot dot-d4"></i>Day 4</button>
           </div>
         </div>
 
@@ -163,6 +163,10 @@
           <span id="lbPlayText">자동 재생</span>
         </button>
         <button type="button" class="lb-pill-btn lb-speed-btn" id="lbSpeedBtn" title="슬라이드쇼 넘김 속도 변경">5초</button>
+        <a class="lb-pill-btn lb-dl-btn" id="lbDownloadBtn" href="#" download title="원본 해상도 고화질 사진 저장">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>고화질 저장</span>
+        </a>
         <button type="button" class="lb-icon-btn" id="lbCloseBtn" aria-label="닫기">&times;</button>
       </div>
     </div>

@@ -21,6 +21,8 @@
     slideTimer: null,
     map: null,
     markersByChapter: {},
+    routeLayersByDay: {},
+    activeMapDay: null,
     mapSpots: [],
   };
 
@@ -59,7 +61,7 @@
       state.data = await res.json();
 
       renderHero(state.data.trip);
-      initMap(state.data.chapters);
+      initMap(state.data.chapters, state.data.routes || {});
       renderTimeline("all");
       bindEvents();
     } catch (err) {
@@ -86,13 +88,20 @@
 
     const heroBg = $("#heroBg");
     heroBg.style.backgroundImage = `url("${trip.hero_image}")`;
+    if (trip.hero_image_hd) {
+      const hdPre = new Image();
+      hdPre.onload = () => {
+        heroBg.style.backgroundImage = `url("${trip.hero_image_hd}")`;
+      };
+      hdPre.src = trip.hero_image_hd;
+    }
     requestAnimationFrame(() => {
       $(".hero").classList.add("is-loaded");
     });
   }
 
   // ================= INTERACTIVE MAP =================
-  function initMap(chapters) {
+  function initMap(chapters, routes) {
     const mapEl = $("#travelMap");
     if (!mapEl || typeof L === "undefined") return;
 
@@ -107,13 +116,49 @@
       maxZoom: 18,
     }).addTo(map);
 
+    // 1. Draw real Google Timeline curved routes per day (with crisp white halo casing)
+    const routeDays = Object.keys(routes).sort();
+    if (routeDays.length > 0) {
+      routeDays.forEach((dayKey) => {
+        const r = routes[dayKey];
+        const coords = r?.coordinates || [];
+        if (coords.length < 2) return;
+        const dNum = Number(dayKey);
+        const color = DAY_COLORS[dNum] || "#2C353D";
+
+        const casing = L.polyline(coords, {
+          color: "#FFFDFA",
+          weight: 6,
+          opacity: 0.85,
+          lineCap: "round",
+          lineJoin: "round",
+        }).addTo(map);
+
+        const line = L.polyline(coords, {
+          color,
+          weight: 3.4,
+          opacity: 0.92,
+          lineCap: "round",
+          lineJoin: "round",
+        }).addTo(map);
+
+        line.bindTooltip(`Day ${dNum} 실제 이동 동선 (약 ${r.distance_km} km)`, {
+          sticky: true,
+          direction: "top",
+        });
+
+        state.routeLayersByDay[dNum] = { casing, line, coords };
+      });
+    }
+
+    // 2. Place numbered chapter markers on top of the real route tracks
     const spots = chapters.filter((c) => c.show_on_map && c.lat && c.lng);
     state.mapSpots = spots;
 
-    const latlngs = [];
+    const fallbackLatLngs = [];
     spots.forEach((ch, idx) => {
       const ll = [ch.lat, ch.lng];
-      latlngs.push(ll);
+      fallbackLatLngs.push(ll);
 
       const icon = L.divIcon({
         className: "custom-pin-wrapper",
@@ -123,7 +168,7 @@
         popupAnchor: [0, -16],
       });
 
-      const marker = L.marker(ll, { icon }).addTo(map);
+      const marker = L.marker(ll, { icon, zIndexOffset: 200 }).addTo(map);
       const dayColor = DAY_COLORS[ch.day] || "#B54834";
 
       const popupHtml = `
@@ -144,9 +189,9 @@
       state.markersByChapter[ch.id] = marker;
     });
 
-    // Chronological dotted route polyline
-    if (latlngs.length > 1) {
-      L.polyline(latlngs, {
+    // Fallback dotted line only if real Timeline routes were not provided
+    if (routeDays.length === 0 && fallbackLatLngs.length > 1) {
+      L.polyline(fallbackLatLngs, {
         color: "#2C353D",
         weight: 2.6,
         opacity: 0.72,
@@ -169,15 +214,45 @@
     });
   }
 
+  function highlightMapDay(dayNumOrNull) {
+    state.activeMapDay = dayNumOrNull;
+    $$(".legend-btn").forEach((btn) => {
+      btn.classList.toggle("is-active", Number(btn.dataset.mapDay) === dayNumOrNull);
+    });
+
+    Object.entries(state.routeLayersByDay).forEach(([dKey, layers]) => {
+      const d = Number(dKey);
+      const isFocus = dayNumOrNull === null || d === dayNumOrNull;
+      layers.casing.setStyle({ opacity: isFocus ? 0.88 : 0.2, weight: isFocus ? 6.5 : 4 });
+      layers.line.setStyle({ opacity: isFocus ? 0.96 : 0.22, weight: isFocus ? 3.8 : 2.2 });
+      if (dayNumOrNull !== null && d === dayNumOrNull) {
+        layers.casing.bringToFront();
+        layers.line.bringToFront();
+      }
+    });
+
+    if (dayNumOrNull !== null && state.routeLayersByDay[dayNumOrNull]) {
+      const bounds = L.latLngBounds(state.routeLayersByDay[dayNumOrNull].coords);
+      state.map.fitBounds(bounds, { padding: [40, 40], maxZoom: 15 });
+    }
+  }
+
   function fitMapRegion(region) {
     if (!state.map || !state.mapSpots.length) return;
+    highlightMapDay(null);
     const filtered =
       region === "all"
         ? state.mapSpots
         : state.mapSpots.filter((s) => s.city === region);
 
     if (!filtered.length) return;
-    const bounds = L.latLngBounds(filtered.map((s) => [s.lat, s.lng]));
+    const pts = filtered.map((s) => [s.lat, s.lng]);
+    if (region === "all") {
+      Object.values(state.routeLayersByDay).forEach((l) => {
+        l.coords.forEach((c) => pts.push(c));
+      });
+    }
+    const bounds = L.latLngBounds(pts);
     state.map.fitBounds(bounds, { padding: [42, 42], maxZoom: 14 });
   }
 
@@ -355,14 +430,35 @@
     const photos = state.visiblePhotos;
     if (!photos.length) return;
     const p = photos[state.lightboxIndex];
+    const reqToken = `${state.lightboxIndex}:${p.id}`;
 
     const img = $("#lbImage");
-    img.style.opacity = "0.25";
+    img.dataset.reqToken = reqToken;
+    img.style.opacity = "0.35";
+    // Show fast cached WebP immediately, then seamlessly upgrade to full-res HD JPG
     img.src = p.image_path;
     img.alt = p.caption;
     img.onload = () => {
       img.style.opacity = "1";
     };
+
+    const hdSrc = p.hd_image_path || p.image_path;
+    if (p.hd_image_path) {
+      const hdImg = new Image();
+      hdImg.onload = () => {
+        if (img.dataset.reqToken === reqToken && state.lightboxOpen) {
+          img.src = hdSrc;
+          img.style.opacity = "1";
+        }
+      };
+      hdImg.src = hdSrc;
+    }
+
+    const dlBtn = $("#lbDownloadBtn");
+    if (dlBtn) {
+      dlBtn.href = hdSrc;
+      dlBtn.download = `KobeOsaka2026_${p.id}.jpg`;
+    }
 
     $("#lbCounter").textContent = `${state.lightboxIndex + 1} / ${photos.length}`;
     const badge = $("#lbDayBadge");
@@ -373,11 +469,11 @@
     $("#lbEstBadge").hidden = !p.gps_estimated;
     $("#lbCaption").textContent = p.caption;
 
-    // Preload next photo for seamless transitions
+    // Preload next photo (HD) for seamless transitions
     const nextPhoto = photos[(state.lightboxIndex + 1) % photos.length];
     if (nextPhoto) {
       const pre = new Image();
-      pre.src = nextPhoto.image_path;
+      pre.src = nextPhoto.hd_image_path || nextPhoto.image_path;
     }
 
     if (state.isPlaying) {
@@ -473,6 +569,22 @@
         $$(".map-focus-group .chip").forEach((c) => c.classList.remove("is-active"));
         chip.classList.add("is-active");
         fitMapRegion(chip.dataset.region);
+      });
+    });
+
+    // Map day route highlight buttons
+    $$(".legend-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const dNum = Number(btn.dataset.mapDay);
+        if (state.activeMapDay === dNum) {
+          fitMapRegion("all");
+          $$(".map-focus-group .chip").forEach((c) =>
+            c.classList.toggle("is-active", c.dataset.region === "all")
+          );
+        } else {
+          $$(".map-focus-group .chip").forEach((c) => c.classList.remove("is-active"));
+          highlightMapDay(dNum);
+        }
       });
     });
 

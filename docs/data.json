@@ -4,6 +4,7 @@
     "title_ko": "어머님 · 서동자 선생님과 함께한 고베 · 오사카 여행기",
     "period": "2026.12.03 — 12.06 (3박 4일)",
     "hero_image": "./assets/images/Day1_014.webp",
+    "hero_image_hd": "./assets/images_hd/Day1_014.jpg",
     "hero_caption": "고베 하버랜드 & 모자이크 대관람차의 첫 밤",
     "hero_secondary": "./assets/images/Day2_011.webp",
     "total_spots": 12,
@@ -31,6 +32,1244 @@
         "theme": "오사카 출발 · 고베 공항 · 귀국"
       }
     ]
+  },
+  "routes": {
+    "1": {
+      "day": 1,
+      "point_count": 55,
+      "distance_km": 14.9,
+      "coordinates": [
+        [
+          34.63647,
+          135.22333
+        ],
+        [
+          34.63649,
+          135.22099
+        ],
+        [
+          34.6367,
+          135.22471
+        ],
+        [
+          34.638,
+          135.22525
+        ],
+        [
+          34.63768,
+          135.22638
+        ],
+        [
+          34.64078,
+          135.2333
+        ],
+        [
+          34.64579,
+          135.23124
+        ],
+        [
+          34.65073,
+          135.22834
+        ],
+        [
+          34.66754,
+          135.21662
+        ],
+        [
+          34.69597,
+          135.20153
+        ],
+        [
+          34.69235,
+          135.1927
+        ],
+        [
+          34.69056,
+          135.19035
+        ],
+        [
+          34.69049,
+          135.19303
+        ],
+        [
+          34.69004,
+          135.1933
+        ],
+        [
+          34.69057,
+          135.19284
+        ],
+        [
+          34.69031,
+          135.19287
+        ],
+        [
+          34.69075,
+          135.19293
+        ],
+        [
+          34.69065,
+          135.19253
+        ],
+        [
+          34.68955,
+          135.19207
+        ],
+        [
+          34.68935,
+          135.19104
+        ],
+        [
+          34.68908,
+          135.19105
+        ],
+        [
+          34.68964,
+          135.19107
+        ],
+        [
+          34.68845,
+          135.19056
+        ],
+        [
+          34.68816,
+          135.18997
+        ],
+        [
+          34.68828,
+          135.18927
+        ],
+        [
+          34.6892,
+          135.18949
+        ],
+        [
+          34.6899,
+          135.18895
+        ],
+        [
+          34.6907,
+          135.19035
+        ],
+        [
+          34.69168,
+          135.18995
+        ],
+        [
+          34.69175,
+          135.19042
+        ],
+        [
+          34.69208,
+          135.19022
+        ],
+        [
+          34.69171,
+          135.19046
+        ],
+        [
+          34.69143,
+          135.18993
+        ],
+        [
+          34.69094,
+          135.18994
+        ],
+        [
+          34.68905,
+          135.19117
+        ],
+        [
+          34.68815,
+          135.19112
+        ],
+        [
+          34.68813,
+          135.19078
+        ],
+        [
+          34.68795,
+          135.19338
+        ],
+        [
+          34.6869,
+          135.19409
+        ],
+        [
+          34.68603,
+          135.19138
+        ],
+        [
+          34.68246,
+          135.18707
+        ],
+        [
+          34.68271,
+          135.18636
+        ],
+        [
+          34.68265,
+          135.18676
+        ],
+        [
+          34.68507,
+          135.1861
+        ],
+        [
+          34.68516,
+          135.18536
+        ],
+        [
+          34.68606,
+          135.18958
+        ],
+        [
+          34.68934,
+          135.19031
+        ],
+        [
+          34.6912,
+          135.1926
+        ],
+        [
+          34.69026,
+          135.19308
+        ],
+        [
+          34.69042,
+          135.19279
+        ],
+        [
+          34.6907,
+          135.19313
+        ],
+        [
+          34.69059,
+          135.19448
+        ],
+        [
+          34.69043,
+          135.19391
+        ],
+        [
+          34.6907,
+          135.1934
+        ],
+        [
+          34.69031,
+          135.19309
+        ]
+      ]
+    },
+    "2": {
+      "day": 2,
+      "point_count": 86,
+      "distance_km": 44.0,
+      "coordinates": [
+        [
+          34.6903,
+          135.19289
+        ],
+        [
+          34.69082,
+          135.19274
+        ],
+        [
+          34.69059,
+          135.19298
+        ],
+        [
+          34.69133,
+          135.19475
+        ],
+        [
+          34.69802,
+          135.19382
+        ],
+        [
+          34.70377,
+          135.19532
+        ],
+        [
+          34.7044,
+          135.19379
+        ],
+        [
+          34.70794,
+          135.19267
+        ],
+        [
+          34.7171,
+          135.19099
+        ],
+        [
+          34.71776,
+          135.19176
+        ],
+        [
+          34.71714,
+          135.19114
+        ],
+        [
+          34.71249,
+          135.19168
+        ],
+        [
+          34.71285,
+          135.19159
+        ],
+        [
+          34.70623,
+          135.19692
+        ],
+        [
+          34.71067,
+          135.19768
+        ],
+        [
+          34.70445,
+          135.19404
+        ],
+        [
+          34.70626,
+          135.19581
+        ],
+        [
+          34.70451,
+          135.19406
+        ],
+        [
+          34.70412,
+          135.19501
+        ],
+        [
+          34.70461,
+          135.19554
+        ],
+        [
+          34.70401,
+          135.1955
+        ],
+        [
+          34.70474,
+          135.19557
+        ],
+        [
+          34.70597,
+          135.195
+        ],
+        [
+          34.70691,
+          135.19613
+        ],
+        [
+          34.70663,
+          135.1954
+        ],
+        [
+          34.70709,
+          135.19664
+        ],
+        [
+          34.70691,
+          135.19605
+        ],
+        [
+          34.73593,
+          135.45408
+        ],
+        [
+          34.7252,
+          135.4715
+        ],
+        [
+          34.7335,
+          135.50042
+        ],
+        [
+          34.73328,
+          135.5009
+        ],
+        [
+          34.73277,
+          135.50103
+        ],
+        [
+          34.72586,
+          135.49877
+        ],
+        [
+          34.71187,
+          135.50023
+        ],
+        [
+          34.70886,
+          135.49445
+        ],
+        [
+          34.70434,
+          135.49373
+        ],
+        [
+          34.70343,
+          135.49126
+        ],
+        [
+          34.70231,
+          135.49132
+        ],
+        [
+          34.7016,
+          135.4906
+        ],
+        [
+          34.70182,
+          135.49175
+        ],
+        [
+          34.70233,
+          135.49122
+        ],
+        [
+          34.70198,
+          135.49154
+        ],
+        [
+          34.70183,
+          135.49109
+        ],
+        [
+          34.70161,
+          135.49259
+        ],
+        [
+          34.70142,
+          135.4923
+        ],
+        [
+          34.70174,
+          135.49274
+        ],
+        [
+          34.70184,
+          135.49183
+        ],
+        [
+          34.70156,
+          135.49203
+        ],
+        [
+          34.70057,
+          135.49046
+        ],
+        [
+          34.70043,
+          135.4893
+        ],
+        [
+          34.70044,
+          135.48976
+        ],
+        [
+          34.70062,
+          135.48919
+        ],
+        [
+          34.70183,
+          135.489
+        ],
+        [
+          34.70377,
+          135.48913
+        ],
+        [
+          34.70401,
+          135.48881
+        ],
+        [
+          34.70392,
+          135.48925
+        ],
+        [
+          34.70515,
+          135.48957
+        ],
+        [
+          34.70455,
+          135.48908
+        ],
+        [
+          34.7048,
+          135.48919
+        ],
+        [
+          34.70529,
+          135.49012
+        ],
+        [
+          34.70504,
+          135.49035
+        ],
+        [
+          34.70541,
+          135.48987
+        ],
+        [
+          34.70539,
+          135.49017
+        ],
+        [
+          34.70527,
+          135.48976
+        ],
+        [
+          34.70532,
+          135.49023
+        ],
+        [
+          34.70542,
+          135.48995
+        ],
+        [
+          34.70532,
+          135.49054
+        ],
+        [
+          34.70518,
+          135.49024
+        ],
+        [
+          34.70468,
+          135.49068
+        ],
+        [
+          34.70531,
+          135.4898
+        ],
+        [
+          34.70505,
+          135.49028
+        ],
+        [
+          34.70534,
+          135.4907
+        ],
+        [
+          34.70159,
+          135.49275
+        ],
+        [
+          34.70175,
+          135.49163
+        ],
+        [
+          34.7019,
+          135.49187
+        ],
+        [
+          34.70181,
+          135.49222
+        ],
+        [
+          34.70126,
+          135.49171
+        ],
+        [
+          34.70161,
+          135.49178
+        ],
+        [
+          34.7016,
+          135.4926
+        ],
+        [
+          34.70228,
+          135.49395
+        ],
+        [
+          34.7024,
+          135.49368
+        ],
+        [
+          34.70254,
+          135.49448
+        ],
+        [
+          34.70212,
+          135.49348
+        ],
+        [
+          34.70235,
+          135.49324
+        ],
+        [
+          34.70182,
+          135.49283
+        ],
+        [
+          34.70164,
+          135.49193
+        ]
+      ]
+    },
+    "3": {
+      "day": 3,
+      "point_count": 123,
+      "distance_km": 18.0,
+      "coordinates": [
+        [
+          34.70163,
+          135.49173
+        ],
+        [
+          34.70184,
+          135.49308
+        ],
+        [
+          34.70406,
+          135.49385
+        ],
+        [
+          34.70507,
+          135.49645
+        ],
+        [
+          34.70213,
+          135.49765
+        ],
+        [
+          34.70047,
+          135.49953
+        ],
+        [
+          34.69783,
+          135.50572
+        ],
+        [
+          34.69721,
+          135.51726
+        ],
+        [
+          34.68941,
+          135.51746
+        ],
+        [
+          34.68577,
+          135.52081
+        ],
+        [
+          34.68503,
+          135.5224
+        ],
+        [
+          34.68547,
+          135.52377
+        ],
+        [
+          34.68511,
+          135.52431
+        ],
+        [
+          34.68492,
+          135.52399
+        ],
+        [
+          34.68489,
+          135.52566
+        ],
+        [
+          34.68555,
+          135.52578
+        ],
+        [
+          34.6859,
+          135.52664
+        ],
+        [
+          34.6861,
+          135.52623
+        ],
+        [
+          34.68683,
+          135.52713
+        ],
+        [
+          34.68745,
+          135.52707
+        ],
+        [
+          34.68637,
+          135.52642
+        ],
+        [
+          34.68687,
+          135.52572
+        ],
+        [
+          34.68765,
+          135.52552
+        ],
+        [
+          34.68665,
+          135.52494
+        ],
+        [
+          34.68698,
+          135.52601
+        ],
+        [
+          34.68667,
+          135.52549
+        ],
+        [
+          34.68581,
+          135.52654
+        ],
+        [
+          34.68479,
+          135.52542
+        ],
+        [
+          34.68492,
+          135.524
+        ],
+        [
+          34.68525,
+          135.52383
+        ],
+        [
+          34.68506,
+          135.52299
+        ],
+        [
+          34.68572,
+          135.521
+        ],
+        [
+          34.68537,
+          135.52082
+        ],
+        [
+          34.68564,
+          135.52121
+        ],
+        [
+          34.68562,
+          135.5195
+        ],
+        [
+          34.68845,
+          135.51741
+        ],
+        [
+          34.68782,
+          135.51735
+        ],
+        [
+          34.69682,
+          135.51795
+        ],
+        [
+          34.698,
+          135.50675
+        ],
+        [
+          34.69807,
+          135.50253
+        ],
+        [
+          34.69894,
+          135.50192
+        ],
+        [
+          34.70145,
+          135.50208
+        ],
+        [
+          34.70209,
+          135.5008
+        ],
+        [
+          34.70182,
+          135.49874
+        ],
+        [
+          34.70499,
+          135.49671
+        ],
+        [
+          34.7046,
+          135.49554
+        ],
+        [
+          34.70473,
+          135.49578
+        ],
+        [
+          34.70503,
+          135.49534
+        ],
+        [
+          34.70458,
+          135.49487
+        ],
+        [
+          34.70497,
+          135.49537
+        ],
+        [
+          34.70454,
+          135.4954
+        ],
+        [
+          34.70446,
+          135.49506
+        ],
+        [
+          34.70393,
+          135.49526
+        ],
+        [
+          34.70336,
+          135.49585
+        ],
+        [
+          34.70462,
+          135.49718
+        ],
+        [
+          34.70326,
+          135.49792
+        ],
+        [
+          34.7024,
+          135.49787
+        ],
+        [
+          34.70211,
+          135.49904
+        ],
+        [
+          34.70288,
+          135.49996
+        ],
+        [
+          34.70256,
+          135.49936
+        ],
+        [
+          34.70254,
+          135.49986
+        ],
+        [
+          34.7021,
+          135.49973
+        ],
+        [
+          34.70209,
+          135.50037
+        ],
+        [
+          34.70082,
+          135.50037
+        ],
+        [
+          34.70126,
+          135.49927
+        ],
+        [
+          34.70309,
+          135.49974
+        ],
+        [
+          34.70306,
+          135.49911
+        ],
+        [
+          34.70266,
+          135.49953
+        ],
+        [
+          34.70285,
+          135.49934
+        ],
+        [
+          34.70255,
+          135.4989
+        ],
+        [
+          34.70263,
+          135.49952
+        ],
+        [
+          34.70175,
+          135.49989
+        ],
+        [
+          34.70242,
+          135.49781
+        ],
+        [
+          34.70239,
+          135.49829
+        ],
+        [
+          34.7015,
+          135.49832
+        ],
+        [
+          34.70442,
+          135.49741
+        ],
+        [
+          34.70333,
+          135.49573
+        ],
+        [
+          34.70387,
+          135.49541
+        ],
+        [
+          34.70338,
+          135.49543
+        ],
+        [
+          34.70354,
+          135.49478
+        ],
+        [
+          34.70377,
+          135.49488
+        ],
+        [
+          34.70226,
+          135.4937
+        ],
+        [
+          34.70227,
+          135.49398
+        ],
+        [
+          34.70242,
+          135.49358
+        ],
+        [
+          34.70227,
+          135.49398
+        ],
+        [
+          34.70242,
+          135.49358
+        ],
+        [
+          34.70195,
+          135.49288
+        ],
+        [
+          34.70247,
+          135.49221
+        ],
+        [
+          34.70157,
+          135.492
+        ],
+        [
+          34.70248,
+          135.49176
+        ],
+        [
+          34.70156,
+          135.49147
+        ],
+        [
+          34.70162,
+          135.49201
+        ],
+        [
+          34.70198,
+          135.49166
+        ],
+        [
+          34.70176,
+          135.49169
+        ],
+        [
+          34.7022,
+          135.49384
+        ],
+        [
+          34.70258,
+          135.49372
+        ],
+        [
+          34.70204,
+          135.49357
+        ],
+        [
+          34.70228,
+          135.49408
+        ],
+        [
+          34.70411,
+          135.49696
+        ],
+        [
+          34.70295,
+          135.49782
+        ],
+        [
+          34.70319,
+          135.49838
+        ],
+        [
+          34.70265,
+          135.4989
+        ],
+        [
+          34.70282,
+          135.49988
+        ],
+        [
+          34.70266,
+          135.49948
+        ],
+        [
+          34.70366,
+          135.49921
+        ],
+        [
+          34.70315,
+          135.49958
+        ],
+        [
+          34.70364,
+          135.49982
+        ],
+        [
+          34.7033,
+          135.49964
+        ],
+        [
+          34.70365,
+          135.49987
+        ],
+        [
+          34.70377,
+          135.50094
+        ],
+        [
+          34.7033,
+          135.50123
+        ],
+        [
+          34.70311,
+          135.50051
+        ],
+        [
+          34.70206,
+          135.50024
+        ],
+        [
+          34.70206,
+          135.49975
+        ],
+        [
+          34.70256,
+          135.4995
+        ],
+        [
+          34.70182,
+          135.49816
+        ],
+        [
+          34.70292,
+          135.49807
+        ],
+        [
+          34.70287,
+          135.49764
+        ],
+        [
+          34.70399,
+          135.49706
+        ],
+        [
+          34.70212,
+          135.49371
+        ],
+        [
+          34.70235,
+          135.49374
+        ],
+        [
+          34.7018,
+          135.4928
+        ],
+        [
+          34.70172,
+          135.4919
+        ]
+      ]
+    },
+    "4": {
+      "day": 4,
+      "point_count": 38,
+      "distance_km": 38.7,
+      "coordinates": [
+        [
+          34.70176,
+          135.49183
+        ],
+        [
+          34.70175,
+          135.49263
+        ],
+        [
+          34.70146,
+          135.49258
+        ],
+        [
+          34.70178,
+          135.49328
+        ],
+        [
+          34.70108,
+          135.49409
+        ],
+        [
+          34.70099,
+          135.49486
+        ],
+        [
+          34.70179,
+          135.49448
+        ],
+        [
+          34.70151,
+          135.49472
+        ],
+        [
+          34.70161,
+          135.49416
+        ],
+        [
+          34.70142,
+          135.49442
+        ],
+        [
+          34.70164,
+          135.49431
+        ],
+        [
+          34.70144,
+          135.49207
+        ],
+        [
+          34.69966,
+          135.49049
+        ],
+        [
+          34.70022,
+          135.48463
+        ],
+        [
+          34.69484,
+          135.48422
+        ],
+        [
+          34.69369,
+          135.48225
+        ],
+        [
+          34.68951,
+          135.46869
+        ],
+        [
+          34.68899,
+          135.46453
+        ],
+        [
+          34.68923,
+          135.46422
+        ],
+        [
+          34.66755,
+          135.42436
+        ],
+        [
+          34.69698,
+          135.36818
+        ],
+        [
+          34.71397,
+          135.32155
+        ],
+        [
+          34.7122,
+          135.3046
+        ],
+        [
+          34.70864,
+          135.24508
+        ],
+        [
+          34.68835,
+          135.20673
+        ],
+        [
+          34.67497,
+          135.20602
+        ],
+        [
+          34.67753,
+          135.21163
+        ],
+        [
+          34.6627,
+          135.22143
+        ],
+        [
+          34.64323,
+          135.23241
+        ],
+        [
+          34.63723,
+          135.22861
+        ],
+        [
+          34.63728,
+          135.22737
+        ],
+        [
+          34.63763,
+          135.22648
+        ],
+        [
+          34.63807,
+          135.2264
+        ],
+        [
+          34.63657,
+          135.22461
+        ],
+        [
+          34.63564,
+          135.22288
+        ],
+        [
+          34.63649,
+          135.22099
+        ],
+        [
+          34.63647,
+          135.22333
+        ],
+        [
+          34.63565,
+          135.22293
+        ]
+      ]
+    }
   },
   "chapters": [
     {
@@ -63,8 +1302,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day1_001.webp"
+          "image_path": "./assets/images/Day1_001.webp",
+          "hd_image_path": "./assets/images_hd/Day1_001.jpg"
         },
         {
           "id": "Day1_002",
@@ -81,8 +1323,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day1_002.webp"
+          "image_path": "./assets/images/Day1_002.webp",
+          "hd_image_path": "./assets/images_hd/Day1_002.jpg"
         }
       ]
     },
@@ -116,8 +1361,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1600,
           "height": 1200,
+          "orig_width": 5712,
+          "orig_height": 4284,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day1_003.webp"
+          "image_path": "./assets/images/Day1_003.webp",
+          "hd_image_path": "./assets/images_hd/Day1_003.jpg"
         },
         {
           "id": "Day1_004",
@@ -134,8 +1382,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1600,
           "height": 1200,
+          "orig_width": 5712,
+          "orig_height": 4284,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day1_004.webp"
+          "image_path": "./assets/images/Day1_004.webp",
+          "hd_image_path": "./assets/images_hd/Day1_004.jpg"
         },
         {
           "id": "Day1_005",
@@ -152,8 +1403,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 4284,
+          "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day1_005.webp"
+          "image_path": "./assets/images/Day1_005.webp",
+          "hd_image_path": "./assets/images_hd/Day1_005.jpg"
         }
       ]
     },
@@ -187,8 +1441,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day1_006.webp"
+          "image_path": "./assets/images/Day1_006.webp",
+          "hd_image_path": "./assets/images_hd/Day1_006.jpg"
         },
         {
           "id": "Day1_007",
@@ -205,8 +1462,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1600,
           "height": 1200,
+          "orig_width": 4000,
+          "orig_height": 3000,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day1_007.webp"
+          "image_path": "./assets/images/Day1_007.webp",
+          "hd_image_path": "./assets/images_hd/Day1_007.jpg"
         }
       ]
     },
@@ -240,8 +1500,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 4284,
+          "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day1_008.webp"
+          "image_path": "./assets/images/Day1_008.webp",
+          "hd_image_path": "./assets/images_hd/Day1_008.jpg"
         },
         {
           "id": "Day1_009",
@@ -258,8 +1521,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 4284,
+          "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day1_009.webp"
+          "image_path": "./assets/images/Day1_009.webp",
+          "hd_image_path": "./assets/images_hd/Day1_009.jpg"
         },
         {
           "id": "Day1_010",
@@ -276,8 +1542,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day1_010.webp"
+          "image_path": "./assets/images/Day1_010.webp",
+          "hd_image_path": "./assets/images_hd/Day1_010.jpg"
         },
         {
           "id": "Day1_011",
@@ -294,8 +1563,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day1_011.webp"
+          "image_path": "./assets/images/Day1_011.webp",
+          "hd_image_path": "./assets/images_hd/Day1_011.jpg"
         },
         {
           "id": "Day1_012",
@@ -312,8 +1584,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day1_012.webp"
+          "image_path": "./assets/images/Day1_012.webp",
+          "hd_image_path": "./assets/images_hd/Day1_012.jpg"
         }
       ]
     },
@@ -347,8 +1622,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 4284,
+          "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day1_013.webp"
+          "image_path": "./assets/images/Day1_013.webp",
+          "hd_image_path": "./assets/images_hd/Day1_013.jpg"
         },
         {
           "id": "Day1_014",
@@ -365,8 +1643,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1600,
           "height": 1200,
+          "orig_width": 4000,
+          "orig_height": 3000,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day1_014.webp"
+          "image_path": "./assets/images/Day1_014.webp",
+          "hd_image_path": "./assets/images_hd/Day1_014.jpg"
         },
         {
           "id": "Day1_015",
@@ -383,8 +1664,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1600,
           "height": 1200,
+          "orig_width": 4000,
+          "orig_height": 3000,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day1_015.webp"
+          "image_path": "./assets/images/Day1_015.webp",
+          "hd_image_path": "./assets/images_hd/Day1_015.jpg"
         }
       ]
     },
@@ -418,8 +1702,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1600,
           "height": 1200,
+          "orig_width": 4000,
+          "orig_height": 3000,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_001.webp"
+          "image_path": "./assets/images/Day2_001.webp",
+          "hd_image_path": "./assets/images_hd/Day2_001.jpg"
         },
         {
           "id": "Day2_002",
@@ -436,8 +1723,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day2_002.webp"
+          "image_path": "./assets/images/Day2_002.webp",
+          "hd_image_path": "./assets/images_hd/Day2_002.jpg"
         },
         {
           "id": "Day2_003",
@@ -454,8 +1744,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day2_003.webp"
+          "image_path": "./assets/images/Day2_003.webp",
+          "hd_image_path": "./assets/images_hd/Day2_003.jpg"
         }
       ]
     },
@@ -489,8 +1782,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 4284,
+          "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day2_004.webp"
+          "image_path": "./assets/images/Day2_004.webp",
+          "hd_image_path": "./assets/images_hd/Day2_004.jpg"
         },
         {
           "id": "Day2_005",
@@ -507,8 +1803,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 4284,
+          "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day2_005.webp"
+          "image_path": "./assets/images/Day2_005.webp",
+          "hd_image_path": "./assets/images_hd/Day2_005.jpg"
         },
         {
           "id": "Day2_006",
@@ -525,8 +1824,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1600,
           "height": 1200,
+          "orig_width": 5712,
+          "orig_height": 4284,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_006.webp"
+          "image_path": "./assets/images/Day2_006.webp",
+          "hd_image_path": "./assets/images_hd/Day2_006.jpg"
         },
         {
           "id": "Day2_007",
@@ -543,8 +1845,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day2_007.webp"
+          "image_path": "./assets/images/Day2_007.webp",
+          "hd_image_path": "./assets/images_hd/Day2_007.jpg"
         },
         {
           "id": "Day2_008",
@@ -561,8 +1866,11 @@
           "camera": "Luna Ultra",
           "width": 1600,
           "height": 1202,
+          "orig_width": 3520,
+          "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_008.webp"
+          "image_path": "./assets/images/Day2_008.webp",
+          "hd_image_path": "./assets/images_hd/Day2_008.jpg"
         },
         {
           "id": "Day2_009",
@@ -579,8 +1887,11 @@
           "camera": "Luna Ultra",
           "width": 1600,
           "height": 1202,
+          "orig_width": 3520,
+          "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_009.webp"
+          "image_path": "./assets/images/Day2_009.webp",
+          "hd_image_path": "./assets/images_hd/Day2_009.jpg"
         },
         {
           "id": "Day2_010",
@@ -597,8 +1908,11 @@
           "camera": "Luna Ultra",
           "width": 1600,
           "height": 1202,
+          "orig_width": 3520,
+          "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_010.webp"
+          "image_path": "./assets/images/Day2_010.webp",
+          "hd_image_path": "./assets/images_hd/Day2_010.jpg"
         },
         {
           "id": "Day2_011",
@@ -615,8 +1929,11 @@
           "camera": "Luna Ultra",
           "width": 1600,
           "height": 1202,
+          "orig_width": 3520,
+          "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_011.webp"
+          "image_path": "./assets/images/Day2_011.webp",
+          "hd_image_path": "./assets/images_hd/Day2_011.jpg"
         }
       ]
     },
@@ -650,8 +1967,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1600,
           "height": 1200,
+          "orig_width": 5712,
+          "orig_height": 4284,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_012.webp"
+          "image_path": "./assets/images/Day2_012.webp",
+          "hd_image_path": "./assets/images_hd/Day2_012.jpg"
         },
         {
           "id": "Day2_013",
@@ -668,8 +1988,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day2_013.webp"
+          "image_path": "./assets/images/Day2_013.webp",
+          "hd_image_path": "./assets/images_hd/Day2_013.jpg"
         }
       ]
     },
@@ -703,8 +2026,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 4284,
+          "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day2_014.webp"
+          "image_path": "./assets/images/Day2_014.webp",
+          "hd_image_path": "./assets/images_hd/Day2_014.jpg"
         },
         {
           "id": "Day2_015",
@@ -721,8 +2047,11 @@
           "camera": "Luna Ultra",
           "width": 1600,
           "height": 1202,
+          "orig_width": 3520,
+          "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_015.webp"
+          "image_path": "./assets/images/Day2_015.webp",
+          "hd_image_path": "./assets/images_hd/Day2_015.jpg"
         },
         {
           "id": "Day2_016",
@@ -739,8 +2068,11 @@
           "camera": "Luna Ultra",
           "width": 1600,
           "height": 1202,
+          "orig_width": 3520,
+          "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_016.webp"
+          "image_path": "./assets/images/Day2_016.webp",
+          "hd_image_path": "./assets/images_hd/Day2_016.jpg"
         },
         {
           "id": "Day2_017",
@@ -757,8 +2089,11 @@
           "camera": "Luna Ultra",
           "width": 1600,
           "height": 1202,
+          "orig_width": 3520,
+          "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_017.webp"
+          "image_path": "./assets/images/Day2_017.webp",
+          "hd_image_path": "./assets/images_hd/Day2_017.jpg"
         },
         {
           "id": "Day2_018",
@@ -775,8 +2110,11 @@
           "camera": "Luna Ultra",
           "width": 1600,
           "height": 1202,
+          "orig_width": 3520,
+          "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_018.webp"
+          "image_path": "./assets/images/Day2_018.webp",
+          "hd_image_path": "./assets/images_hd/Day2_018.jpg"
         },
         {
           "id": "Day2_019",
@@ -793,8 +2131,11 @@
           "camera": "Luna Ultra",
           "width": 1600,
           "height": 1202,
+          "orig_width": 3520,
+          "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_019.webp"
+          "image_path": "./assets/images/Day2_019.webp",
+          "hd_image_path": "./assets/images_hd/Day2_019.jpg"
         },
         {
           "id": "Day2_020",
@@ -811,8 +2152,11 @@
           "camera": "Luna Ultra",
           "width": 1600,
           "height": 1202,
+          "orig_width": 3520,
+          "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day2_020.webp"
+          "image_path": "./assets/images/Day2_020.webp",
+          "hd_image_path": "./assets/images_hd/Day2_020.jpg"
         },
         {
           "id": "Day2_021",
@@ -829,8 +2173,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day2_021.webp"
+          "image_path": "./assets/images/Day2_021.webp",
+          "hd_image_path": "./assets/images_hd/Day2_021.jpg"
         }
       ]
     },
@@ -864,8 +2211,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day3_001.webp"
+          "image_path": "./assets/images/Day3_001.webp",
+          "hd_image_path": "./assets/images_hd/Day3_001.jpg"
         },
         {
           "id": "Day3_002",
@@ -882,8 +2232,11 @@
           "camera": "Luna Ultra",
           "width": 1202,
           "height": 1600,
+          "orig_width": 2644,
+          "orig_height": 3520,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day3_002.webp"
+          "image_path": "./assets/images/Day3_002.webp",
+          "hd_image_path": "./assets/images_hd/Day3_002.jpg"
         },
         {
           "id": "Day3_003",
@@ -900,8 +2253,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day3_003.webp"
+          "image_path": "./assets/images/Day3_003.webp",
+          "hd_image_path": "./assets/images_hd/Day3_003.jpg"
         },
         {
           "id": "Day3_004",
@@ -918,8 +2274,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day3_004.webp"
+          "image_path": "./assets/images/Day3_004.webp",
+          "hd_image_path": "./assets/images_hd/Day3_004.jpg"
         },
         {
           "id": "Day3_005",
@@ -936,8 +2295,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day3_005.webp"
+          "image_path": "./assets/images/Day3_005.webp",
+          "hd_image_path": "./assets/images_hd/Day3_005.jpg"
         }
       ]
     },
@@ -971,8 +2333,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 4284,
+          "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day3_006.webp"
+          "image_path": "./assets/images/Day3_006.webp",
+          "hd_image_path": "./assets/images_hd/Day3_006.jpg"
         },
         {
           "id": "Day3_007",
@@ -989,8 +2354,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 4284,
+          "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day3_007.webp"
+          "image_path": "./assets/images/Day3_007.webp",
+          "hd_image_path": "./assets/images_hd/Day3_007.jpg"
         },
         {
           "id": "Day3_008",
@@ -1007,8 +2375,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day3_008.webp"
+          "image_path": "./assets/images/Day3_008.webp",
+          "hd_image_path": "./assets/images_hd/Day3_008.jpg"
         }
       ]
     },
@@ -1042,8 +2413,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 4284,
+          "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day3_009.webp"
+          "image_path": "./assets/images/Day3_009.webp",
+          "hd_image_path": "./assets/images_hd/Day3_009.jpg"
         },
         {
           "id": "Day3_010",
@@ -1060,8 +2434,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 4284,
+          "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day3_010.webp"
+          "image_path": "./assets/images/Day3_010.webp",
+          "hd_image_path": "./assets/images_hd/Day3_010.jpg"
         }
       ]
     },
@@ -1095,8 +2472,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1600,
           "height": 1200,
+          "orig_width": 5712,
+          "orig_height": 4284,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day4_001.webp"
+          "image_path": "./assets/images/Day4_001.webp",
+          "hd_image_path": "./assets/images_hd/Day4_001.jpg"
         },
         {
           "id": "Day4_002",
@@ -1113,8 +2493,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day4_002.webp"
+          "image_path": "./assets/images/Day4_002.webp",
+          "hd_image_path": "./assets/images_hd/Day4_002.jpg"
         },
         {
           "id": "Day4_003",
@@ -1131,8 +2514,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1200,
           "height": 1600,
+          "orig_width": 3000,
+          "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/images/Day4_003.webp"
+          "image_path": "./assets/images/Day4_003.webp",
+          "hd_image_path": "./assets/images_hd/Day4_003.jpg"
         },
         {
           "id": "Day4_004",
@@ -1149,8 +2535,11 @@
           "camera": "Galaxy S26 Ultra",
           "width": 1600,
           "height": 1200,
+          "orig_width": 4000,
+          "orig_height": 3000,
           "orientation": "landscape",
-          "image_path": "./assets/images/Day4_004.webp"
+          "image_path": "./assets/images/Day4_004.webp",
+          "hd_image_path": "./assets/images_hd/Day4_004.jpg"
         }
       ]
     }
@@ -1171,8 +2560,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day1_001.webp"
+      "image_path": "./assets/images/Day1_001.webp",
+      "hd_image_path": "./assets/images_hd/Day1_001.jpg"
     },
     {
       "id": "Day1_002",
@@ -1189,8 +2581,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day1_002.webp"
+      "image_path": "./assets/images/Day1_002.webp",
+      "hd_image_path": "./assets/images_hd/Day1_002.jpg"
     },
     {
       "id": "Day1_003",
@@ -1207,8 +2602,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1600,
       "height": 1200,
+      "orig_width": 5712,
+      "orig_height": 4284,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day1_003.webp"
+      "image_path": "./assets/images/Day1_003.webp",
+      "hd_image_path": "./assets/images_hd/Day1_003.jpg"
     },
     {
       "id": "Day1_004",
@@ -1225,8 +2623,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1600,
       "height": 1200,
+      "orig_width": 5712,
+      "orig_height": 4284,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day1_004.webp"
+      "image_path": "./assets/images/Day1_004.webp",
+      "hd_image_path": "./assets/images_hd/Day1_004.jpg"
     },
     {
       "id": "Day1_005",
@@ -1243,8 +2644,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 4284,
+      "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day1_005.webp"
+      "image_path": "./assets/images/Day1_005.webp",
+      "hd_image_path": "./assets/images_hd/Day1_005.jpg"
     },
     {
       "id": "Day1_006",
@@ -1261,8 +2665,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day1_006.webp"
+      "image_path": "./assets/images/Day1_006.webp",
+      "hd_image_path": "./assets/images_hd/Day1_006.jpg"
     },
     {
       "id": "Day1_007",
@@ -1279,8 +2686,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1600,
       "height": 1200,
+      "orig_width": 4000,
+      "orig_height": 3000,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day1_007.webp"
+      "image_path": "./assets/images/Day1_007.webp",
+      "hd_image_path": "./assets/images_hd/Day1_007.jpg"
     },
     {
       "id": "Day1_008",
@@ -1297,8 +2707,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 4284,
+      "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day1_008.webp"
+      "image_path": "./assets/images/Day1_008.webp",
+      "hd_image_path": "./assets/images_hd/Day1_008.jpg"
     },
     {
       "id": "Day1_009",
@@ -1315,8 +2728,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 4284,
+      "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day1_009.webp"
+      "image_path": "./assets/images/Day1_009.webp",
+      "hd_image_path": "./assets/images_hd/Day1_009.jpg"
     },
     {
       "id": "Day1_010",
@@ -1333,8 +2749,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day1_010.webp"
+      "image_path": "./assets/images/Day1_010.webp",
+      "hd_image_path": "./assets/images_hd/Day1_010.jpg"
     },
     {
       "id": "Day1_011",
@@ -1351,8 +2770,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day1_011.webp"
+      "image_path": "./assets/images/Day1_011.webp",
+      "hd_image_path": "./assets/images_hd/Day1_011.jpg"
     },
     {
       "id": "Day1_012",
@@ -1369,8 +2791,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day1_012.webp"
+      "image_path": "./assets/images/Day1_012.webp",
+      "hd_image_path": "./assets/images_hd/Day1_012.jpg"
     },
     {
       "id": "Day1_013",
@@ -1387,8 +2812,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 4284,
+      "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day1_013.webp"
+      "image_path": "./assets/images/Day1_013.webp",
+      "hd_image_path": "./assets/images_hd/Day1_013.jpg"
     },
     {
       "id": "Day1_014",
@@ -1405,8 +2833,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1600,
       "height": 1200,
+      "orig_width": 4000,
+      "orig_height": 3000,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day1_014.webp"
+      "image_path": "./assets/images/Day1_014.webp",
+      "hd_image_path": "./assets/images_hd/Day1_014.jpg"
     },
     {
       "id": "Day1_015",
@@ -1423,8 +2854,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1600,
       "height": 1200,
+      "orig_width": 4000,
+      "orig_height": 3000,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day1_015.webp"
+      "image_path": "./assets/images/Day1_015.webp",
+      "hd_image_path": "./assets/images_hd/Day1_015.jpg"
     },
     {
       "id": "Day2_001",
@@ -1441,8 +2875,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1600,
       "height": 1200,
+      "orig_width": 4000,
+      "orig_height": 3000,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_001.webp"
+      "image_path": "./assets/images/Day2_001.webp",
+      "hd_image_path": "./assets/images_hd/Day2_001.jpg"
     },
     {
       "id": "Day2_002",
@@ -1459,8 +2896,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day2_002.webp"
+      "image_path": "./assets/images/Day2_002.webp",
+      "hd_image_path": "./assets/images_hd/Day2_002.jpg"
     },
     {
       "id": "Day2_003",
@@ -1477,8 +2917,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day2_003.webp"
+      "image_path": "./assets/images/Day2_003.webp",
+      "hd_image_path": "./assets/images_hd/Day2_003.jpg"
     },
     {
       "id": "Day2_004",
@@ -1495,8 +2938,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 4284,
+      "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day2_004.webp"
+      "image_path": "./assets/images/Day2_004.webp",
+      "hd_image_path": "./assets/images_hd/Day2_004.jpg"
     },
     {
       "id": "Day2_005",
@@ -1513,8 +2959,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 4284,
+      "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day2_005.webp"
+      "image_path": "./assets/images/Day2_005.webp",
+      "hd_image_path": "./assets/images_hd/Day2_005.jpg"
     },
     {
       "id": "Day2_006",
@@ -1531,8 +2980,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1600,
       "height": 1200,
+      "orig_width": 5712,
+      "orig_height": 4284,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_006.webp"
+      "image_path": "./assets/images/Day2_006.webp",
+      "hd_image_path": "./assets/images_hd/Day2_006.jpg"
     },
     {
       "id": "Day2_007",
@@ -1549,8 +3001,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day2_007.webp"
+      "image_path": "./assets/images/Day2_007.webp",
+      "hd_image_path": "./assets/images_hd/Day2_007.jpg"
     },
     {
       "id": "Day2_008",
@@ -1567,8 +3022,11 @@
       "camera": "Luna Ultra",
       "width": 1600,
       "height": 1202,
+      "orig_width": 3520,
+      "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_008.webp"
+      "image_path": "./assets/images/Day2_008.webp",
+      "hd_image_path": "./assets/images_hd/Day2_008.jpg"
     },
     {
       "id": "Day2_009",
@@ -1585,8 +3043,11 @@
       "camera": "Luna Ultra",
       "width": 1600,
       "height": 1202,
+      "orig_width": 3520,
+      "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_009.webp"
+      "image_path": "./assets/images/Day2_009.webp",
+      "hd_image_path": "./assets/images_hd/Day2_009.jpg"
     },
     {
       "id": "Day2_010",
@@ -1603,8 +3064,11 @@
       "camera": "Luna Ultra",
       "width": 1600,
       "height": 1202,
+      "orig_width": 3520,
+      "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_010.webp"
+      "image_path": "./assets/images/Day2_010.webp",
+      "hd_image_path": "./assets/images_hd/Day2_010.jpg"
     },
     {
       "id": "Day2_011",
@@ -1621,8 +3085,11 @@
       "camera": "Luna Ultra",
       "width": 1600,
       "height": 1202,
+      "orig_width": 3520,
+      "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_011.webp"
+      "image_path": "./assets/images/Day2_011.webp",
+      "hd_image_path": "./assets/images_hd/Day2_011.jpg"
     },
     {
       "id": "Day2_012",
@@ -1639,8 +3106,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1600,
       "height": 1200,
+      "orig_width": 5712,
+      "orig_height": 4284,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_012.webp"
+      "image_path": "./assets/images/Day2_012.webp",
+      "hd_image_path": "./assets/images_hd/Day2_012.jpg"
     },
     {
       "id": "Day2_013",
@@ -1657,8 +3127,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day2_013.webp"
+      "image_path": "./assets/images/Day2_013.webp",
+      "hd_image_path": "./assets/images_hd/Day2_013.jpg"
     },
     {
       "id": "Day2_014",
@@ -1675,8 +3148,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 4284,
+      "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day2_014.webp"
+      "image_path": "./assets/images/Day2_014.webp",
+      "hd_image_path": "./assets/images_hd/Day2_014.jpg"
     },
     {
       "id": "Day2_015",
@@ -1693,8 +3169,11 @@
       "camera": "Luna Ultra",
       "width": 1600,
       "height": 1202,
+      "orig_width": 3520,
+      "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_015.webp"
+      "image_path": "./assets/images/Day2_015.webp",
+      "hd_image_path": "./assets/images_hd/Day2_015.jpg"
     },
     {
       "id": "Day2_016",
@@ -1711,8 +3190,11 @@
       "camera": "Luna Ultra",
       "width": 1600,
       "height": 1202,
+      "orig_width": 3520,
+      "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_016.webp"
+      "image_path": "./assets/images/Day2_016.webp",
+      "hd_image_path": "./assets/images_hd/Day2_016.jpg"
     },
     {
       "id": "Day2_017",
@@ -1729,8 +3211,11 @@
       "camera": "Luna Ultra",
       "width": 1600,
       "height": 1202,
+      "orig_width": 3520,
+      "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_017.webp"
+      "image_path": "./assets/images/Day2_017.webp",
+      "hd_image_path": "./assets/images_hd/Day2_017.jpg"
     },
     {
       "id": "Day2_018",
@@ -1747,8 +3232,11 @@
       "camera": "Luna Ultra",
       "width": 1600,
       "height": 1202,
+      "orig_width": 3520,
+      "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_018.webp"
+      "image_path": "./assets/images/Day2_018.webp",
+      "hd_image_path": "./assets/images_hd/Day2_018.jpg"
     },
     {
       "id": "Day2_019",
@@ -1765,8 +3253,11 @@
       "camera": "Luna Ultra",
       "width": 1600,
       "height": 1202,
+      "orig_width": 3520,
+      "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_019.webp"
+      "image_path": "./assets/images/Day2_019.webp",
+      "hd_image_path": "./assets/images_hd/Day2_019.jpg"
     },
     {
       "id": "Day2_020",
@@ -1783,8 +3274,11 @@
       "camera": "Luna Ultra",
       "width": 1600,
       "height": 1202,
+      "orig_width": 3520,
+      "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day2_020.webp"
+      "image_path": "./assets/images/Day2_020.webp",
+      "hd_image_path": "./assets/images_hd/Day2_020.jpg"
     },
     {
       "id": "Day2_021",
@@ -1801,8 +3295,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day2_021.webp"
+      "image_path": "./assets/images/Day2_021.webp",
+      "hd_image_path": "./assets/images_hd/Day2_021.jpg"
     },
     {
       "id": "Day3_001",
@@ -1819,8 +3316,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day3_001.webp"
+      "image_path": "./assets/images/Day3_001.webp",
+      "hd_image_path": "./assets/images_hd/Day3_001.jpg"
     },
     {
       "id": "Day3_002",
@@ -1837,8 +3337,11 @@
       "camera": "Luna Ultra",
       "width": 1202,
       "height": 1600,
+      "orig_width": 2644,
+      "orig_height": 3520,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day3_002.webp"
+      "image_path": "./assets/images/Day3_002.webp",
+      "hd_image_path": "./assets/images_hd/Day3_002.jpg"
     },
     {
       "id": "Day3_003",
@@ -1855,8 +3358,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day3_003.webp"
+      "image_path": "./assets/images/Day3_003.webp",
+      "hd_image_path": "./assets/images_hd/Day3_003.jpg"
     },
     {
       "id": "Day3_004",
@@ -1873,8 +3379,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day3_004.webp"
+      "image_path": "./assets/images/Day3_004.webp",
+      "hd_image_path": "./assets/images_hd/Day3_004.jpg"
     },
     {
       "id": "Day3_005",
@@ -1891,8 +3400,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day3_005.webp"
+      "image_path": "./assets/images/Day3_005.webp",
+      "hd_image_path": "./assets/images_hd/Day3_005.jpg"
     },
     {
       "id": "Day3_006",
@@ -1909,8 +3421,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 4284,
+      "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day3_006.webp"
+      "image_path": "./assets/images/Day3_006.webp",
+      "hd_image_path": "./assets/images_hd/Day3_006.jpg"
     },
     {
       "id": "Day3_007",
@@ -1927,8 +3442,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 4284,
+      "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day3_007.webp"
+      "image_path": "./assets/images/Day3_007.webp",
+      "hd_image_path": "./assets/images_hd/Day3_007.jpg"
     },
     {
       "id": "Day3_008",
@@ -1945,8 +3463,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day3_008.webp"
+      "image_path": "./assets/images/Day3_008.webp",
+      "hd_image_path": "./assets/images_hd/Day3_008.jpg"
     },
     {
       "id": "Day3_009",
@@ -1963,8 +3484,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 4284,
+      "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day3_009.webp"
+      "image_path": "./assets/images/Day3_009.webp",
+      "hd_image_path": "./assets/images_hd/Day3_009.jpg"
     },
     {
       "id": "Day3_010",
@@ -1981,8 +3505,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 4284,
+      "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day3_010.webp"
+      "image_path": "./assets/images/Day3_010.webp",
+      "hd_image_path": "./assets/images_hd/Day3_010.jpg"
     },
     {
       "id": "Day4_001",
@@ -1999,8 +3526,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1600,
       "height": 1200,
+      "orig_width": 5712,
+      "orig_height": 4284,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day4_001.webp"
+      "image_path": "./assets/images/Day4_001.webp",
+      "hd_image_path": "./assets/images_hd/Day4_001.jpg"
     },
     {
       "id": "Day4_002",
@@ -2017,8 +3547,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day4_002.webp"
+      "image_path": "./assets/images/Day4_002.webp",
+      "hd_image_path": "./assets/images_hd/Day4_002.jpg"
     },
     {
       "id": "Day4_003",
@@ -2035,8 +3568,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1200,
       "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/images/Day4_003.webp"
+      "image_path": "./assets/images/Day4_003.webp",
+      "hd_image_path": "./assets/images_hd/Day4_003.jpg"
     },
     {
       "id": "Day4_004",
@@ -2053,8 +3589,11 @@
       "camera": "Galaxy S26 Ultra",
       "width": 1600,
       "height": 1200,
+      "orig_width": 4000,
+      "orig_height": 3000,
       "orientation": "landscape",
-      "image_path": "./assets/images/Day4_004.webp"
+      "image_path": "./assets/images/Day4_004.webp",
+      "hd_image_path": "./assets/images_hd/Day4_004.jpg"
     }
   ]
 }
