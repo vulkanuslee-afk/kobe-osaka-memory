@@ -301,14 +301,50 @@ a {
   padding-right: 4px;
 }
 
+.people-tabs-wrap {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.people-tabs-wrap::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 24px;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(247, 244, 238, 0) 0%, rgba(247, 244, 238, 0.96) 100%);
+}
+
 .people-tabs {
   display: flex;
   align-items: center;
   gap: 6px;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
   -ms-overflow-style: none;
-  padding: 1px 0;
+  padding: 1px 22px 1px 0;
+}
+
+/* Full wrapped People Board above timeline so every tab is immediately visible on mobile without swiping */
+.people-board {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 28px;
+  padding: 14px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.people-board .person-tab {
+  min-height: 36px;
 }
 
 .people-tabs::-webkit-scrollbar {
@@ -1246,15 +1282,133 @@ a {
 }
 
 @media (max-width: 639px) {
-  .lb-nav {
-    width: 38px;
-    height: 38px;
-    font-size: 17px;
-    background: rgba(20, 20, 20, 0.45);
+  .container {
+    padding: 0 15px;
+  }
+
+  .hero {
+    min-height: 86svh;
+    min-height: 540px;
+  }
+
+  .hero-center {
+    padding: 26px 0 18px;
   }
 
   .hero-stats {
     gap: 14px;
-    padding: 12px 16px;
+    padding: 11px 16px;
+  }
+
+  .hero-actions {
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    flex: 1 1 calc(50% - 6px);
+    padding: 0 12px;
+    font-size: 14px;
+  }
+
+  .sticky-nav-inner {
+    gap: 6px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+
+  .day-tab {
+    min-height: 34px;
+    padding: 0 11px;
+    font-size: 13px;
+  }
+
+  .nav-play-btn {
+    min-height: 34px;
+    padding: 0 11px;
+    font-size: 12.5px;
+  }
+
+  .person-tab {
+    min-height: 32px;
+    padding: 0 11px;
+    font-size: 12.5px;
+  }
+
+  .people-board {
+    padding: 12px;
+    gap: 7px;
+  }
+
+  .people-board .person-tab {
+    min-height: 34px;
+    font-size: 13px;
+  }
+
+  .section {
+    padding: 40px 0;
+  }
+
+  .travel-map {
+    height: 330px;
+  }
+
+  .map-controls {
+    gap: 10px;
+  }
+
+  .chip {
+    min-height: 34px;
+    padding: 0 12px;
+    font-size: 12.5px;
+  }
+
+  .legend-btn {
+    padding: 4px 9px;
+    font-size: 12px;
+  }
+
+  .lb-topbar {
+    padding: max(10px, env(safe-area-inset-top)) 12px 8px;
+    gap: 6px;
+  }
+
+  .lb-counter {
+    font-size: 13px;
+  }
+
+  .lb-top-actions {
+    gap: 5px;
+  }
+
+  .lb-pill-btn {
+    min-height: 34px;
+    padding: 0 10px;
+    font-size: 12px;
+    gap: 4px;
+  }
+
+  .lb-speed-btn {
+    min-width: 40px;
+    padding: 0 8px;
+  }
+
+  .lb-icon-btn {
+    width: 34px;
+    height: 34px;
+    font-size: 22px;
+  }
+
+  .lb-nav {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+    background: rgba(20, 20, 20, 0.45);
+  }
+
+  .lb-prev { left: 8px; }
+  .lb-next { right: 8px; }
+
+  .lb-info {
+    padding: 10px 14px max(14px, env(safe-area-inset-bottom));
   }
 }

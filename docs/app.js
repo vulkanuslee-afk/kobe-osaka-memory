@@ -289,9 +289,8 @@
   }
 
   function renderPeopleTabs(tabs) {
-    const container = $("#peopleTabs");
-    if (!container || !tabs.length) return;
-    container.innerHTML = tabs
+    if (!tabs.length) return;
+    const html = tabs
       .map((t, idx) => {
         const classes = [
           "person-tab",
@@ -303,6 +302,12 @@
         return `<button type="button" class="${classes}" data-tab-id="${escapeHtml(t.id)}" role="tab" aria-selected="${idx === 0 ? "true" : "false"}"><span>${escapeHtml(t.label)}</span><span class="person-count">${t.count}</span></button>`;
       })
       .join("");
+
+    const navContainer = $("#peopleTabs");
+    if (navContainer) navContainer.innerHTML = html;
+
+    const boardContainer = $("#peopleBoard");
+    if (boardContainer) boardContainer.innerHTML = html;
   }
 
   function jumpToChapter(chapterId) {
@@ -342,6 +347,9 @@
       const isMatch = tab.dataset.tabId === state.activePersonTab;
       tab.classList.toggle("is-active", isMatch);
       tab.setAttribute("aria-selected", String(isMatch));
+      if (isMatch && tab.closest("#peopleTabs")) {
+        tab.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
     });
   }
 
@@ -746,19 +754,20 @@
     $("#heroSlideshowBtn").addEventListener("click", () => openLightbox(0, true));
     $("#navSlideshowBtn").addEventListener("click", () => openLightbox(0, true));
 
-    // Person filter tabs (delegated)
-    const peopleTabs = $("#peopleTabs");
-    if (peopleTabs) {
-      peopleTabs.addEventListener("click", (e) => {
+    // Person filter tabs (sticky bar + full wrapped board above timeline)
+    ["#peopleTabs", "#peopleBoard"].forEach((sel) => {
+      const el = $(sel);
+      if (!el) return;
+      el.addEventListener("click", (e) => {
         const tab = e.target.closest(".person-tab");
         if (!tab) return;
         setActivePersonTab(tab.dataset.tabId);
         const timeline = $("#timeline-section");
-        if (timeline) {
+        if (timeline && sel === "#peopleTabs") {
           timeline.scrollIntoView({ behavior: "smooth", block: "start" });
         }
       });
-    }
+    });
 
     // Photo thumbnail & person chip clicks (delegated)
     $("#timelineContainer").addEventListener("click", (e) => {

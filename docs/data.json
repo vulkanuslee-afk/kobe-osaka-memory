@@ -59,7 +59,7 @@
       },
       {
         "id": "pair_sw",
-        "label": "서동자 + 원인숙 선생님",
+        "label": "서동자·원인숙 선생님 함께",
         "match": "exact",
         "people": [
           "서동자 선생님",
@@ -103,7 +103,7 @@
       },
       {
         "id": "pair_hj",
-        "label": "현민이 + 정민이",
+        "label": "현민이·정민이 함께",
         "match": "exact",
         "people": [
           "현민이",
