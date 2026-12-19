@@ -336,6 +336,17 @@ a {
   color: var(--ink);
 }
 
+.person-tab.is-group {
+  background: #F4ECE3;
+  border-color: rgba(181, 72, 52, 0.28);
+  color: #6E3326;
+}
+
+.person-tab.is-group:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .person-tab.is-active {
   background: var(--accent);
   border-color: var(--accent);

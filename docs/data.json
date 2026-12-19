@@ -28,6 +28,91 @@
         "count": 23
       }
     ],
+    "person_tabs": [
+      {
+        "id": "all",
+        "label": "전체",
+        "match": "all_photos",
+        "people": [],
+        "count": 124,
+        "kind": "all"
+      },
+      {
+        "id": "p_s",
+        "label": "서동자 선생님",
+        "match": "includes",
+        "people": [
+          "서동자 선생님"
+        ],
+        "count": 36,
+        "kind": "single"
+      },
+      {
+        "id": "p_w",
+        "label": "원인숙 선생님",
+        "match": "includes",
+        "people": [
+          "원인숙 선생님"
+        ],
+        "count": 51,
+        "kind": "single"
+      },
+      {
+        "id": "pair_sw",
+        "label": "서동자 + 원인숙 선생님",
+        "match": "exact",
+        "people": [
+          "서동자 선생님",
+          "원인숙 선생님"
+        ],
+        "count": 16,
+        "kind": "group"
+      },
+      {
+        "id": "group_all",
+        "label": "모두 함께",
+        "match": "contains_all",
+        "people": [
+          "서동자 선생님",
+          "원인숙 선생님",
+          "현민이",
+          "정민이"
+        ],
+        "count": 5,
+        "kind": "group"
+      },
+      {
+        "id": "p_h",
+        "label": "현민이",
+        "match": "includes",
+        "people": [
+          "현민이"
+        ],
+        "count": 17,
+        "kind": "single"
+      },
+      {
+        "id": "p_j",
+        "label": "정민이",
+        "match": "includes",
+        "people": [
+          "정민이"
+        ],
+        "count": 23,
+        "kind": "single"
+      },
+      {
+        "id": "pair_hj",
+        "label": "현민이 + 정민이",
+        "match": "exact",
+        "people": [
+          "현민이",
+          "정민이"
+        ],
+        "count": 0,
+        "kind": "group"
+      }
+    ],
     "days": [
       {
         "day": 1,

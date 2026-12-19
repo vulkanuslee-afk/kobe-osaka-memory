@@ -13,7 +13,8 @@
   const state = {
     data: null,
     activeDay: "all",
-    activePerson: "all",
+    activePersonTab: "all",
+    personTabs: [],
     visiblePhotos: [],
     lightboxIndex: 0,
     lightboxOpen: false,
@@ -62,7 +63,8 @@
       state.data = await res.json();
 
       renderHero(state.data.trip);
-      renderPeopleTabs(state.data.trip.people || [], state.data.photos.length);
+      state.personTabs = state.data.trip.person_tabs || [];
+      renderPeopleTabs(state.personTabs);
       initMap(state.data.chapters, state.data.routes || {});
       renderTimeline();
       bindEvents();
@@ -258,17 +260,49 @@
     state.map.fitBounds(bounds, { padding: [42, 42], maxZoom: 14 });
   }
 
-  function renderPeopleTabs(peopleList, totalCount) {
+  function getActivePersonTabObj() {
+    return (
+      state.personTabs.find((t) => t.id === state.activePersonTab) || {
+        id: "all",
+        label: "전체",
+        match: "all_photos",
+        people: [],
+        count: state.data ? state.data.photos.length : 0,
+      }
+    );
+  }
+
+  function photoMatchesPersonTab(photo, tabObj) {
+    if (!tabObj || tabObj.match === "all_photos") return true;
+    const ppl = photo.people || [];
+    const target = tabObj.people || [];
+    if (tabObj.match === "includes") {
+      return target.every((name) => ppl.includes(name));
+    }
+    if (tabObj.match === "contains_all") {
+      return target.every((name) => ppl.includes(name));
+    }
+    if (tabObj.match === "exact") {
+      return ppl.length === target.length && target.every((name) => ppl.includes(name));
+    }
+    return true;
+  }
+
+  function renderPeopleTabs(tabs) {
     const container = $("#peopleTabs");
-    if (!container || !peopleList.length) return;
-    const items = [
-      `<button type="button" class="person-tab is-active" data-person="all" role="tab" aria-selected="true"><span>전체</span><span class="person-count">${totalCount}</span></button>`,
-      ...peopleList.map(
-        (p) =>
-          `<button type="button" class="person-tab" data-person="${escapeHtml(p.name)}" role="tab" aria-selected="false"><span>${escapeHtml(p.name)}</span><span class="person-count">${p.count}</span></button>`
-      ),
-    ];
-    container.innerHTML = items.join("");
+    if (!container || !tabs.length) return;
+    container.innerHTML = tabs
+      .map((t, idx) => {
+        const classes = [
+          "person-tab",
+          t.kind === "group" ? "is-group" : "",
+          idx === 0 ? "is-active" : "",
+        ]
+          .filter(Boolean)
+          .join(" ");
+        return `<button type="button" class="${classes}" data-tab-id="${escapeHtml(t.id)}" role="tab" aria-selected="${idx === 0 ? "true" : "false"}"><span>${escapeHtml(t.label)}</span><span class="person-count">${t.count}</span></button>`;
+      })
+      .join("");
   }
 
   function jumpToChapter(chapterId) {
@@ -276,8 +310,8 @@
     if (!ch) return;
 
     let changed = false;
-    if (state.activePerson !== "all") {
-      state.activePerson = "all";
+    if (state.activePersonTab !== "all") {
+      state.activePersonTab = "all";
       syncPersonTabsUI();
       changed = true;
     }
@@ -305,7 +339,7 @@
 
   function syncPersonTabsUI() {
     $$(".person-tab").forEach((tab) => {
-      const isMatch = tab.dataset.person === state.activePerson;
+      const isMatch = tab.dataset.tabId === state.activePersonTab;
       tab.classList.toggle("is-active", isMatch);
       tab.setAttribute("aria-selected", String(isMatch));
     });
@@ -317,12 +351,13 @@
     renderTimeline();
   }
 
-  function setActivePerson(personVal) {
-    state.activePerson = personVal;
-    // If current day filter has 0 photos for this person, switch day to 'all' automatically
-    if (personVal !== "all" && state.activeDay !== "all") {
+  function setActivePersonTab(tabId) {
+    state.activePersonTab = tabId;
+    const tabObj = getActivePersonTabObj();
+    // If current day filter has 0 photos for this tab, switch day to 'all' automatically
+    if (tabId !== "all" && state.activeDay !== "all") {
       const hasInCurrentDay = state.data.photos.some(
-        (p) => p.day === Number(state.activeDay) && (p.people || []).includes(personVal)
+        (p) => p.day === Number(state.activeDay) && photoMatchesPersonTab(p, tabObj)
       );
       if (!hasInCurrentDay) {
         state.activeDay = "all";
@@ -333,9 +368,17 @@
     renderTimeline();
   }
 
+  function setActivePersonByName(name) {
+    const found = state.personTabs.find(
+      (t) => t.kind === "single" && t.people.length === 1 && t.people[0] === name
+    );
+    setActivePersonTab(found ? found.id : "all");
+  }
+
   function renderTimeline() {
     const dayVal = state.activeDay;
-    const personVal = state.activePerson;
+    const tabObj = getActivePersonTabObj();
+    const isFilteredPerson = tabObj.id !== "all";
     const container = $("#timelineContainer");
 
     const rawChapters =
@@ -343,13 +386,11 @@
         ? state.data.chapters
         : state.data.chapters.filter((c) => c.day === Number(dayVal));
 
-    // Apply person filter within each chapter
     const chapters = rawChapters
       .map((ch) => {
-        const filteredPhotos =
-          personVal === "all"
-            ? ch.photos
-            : ch.photos.filter((p) => (p.people || []).includes(personVal));
+        const filteredPhotos = isFilteredPerson
+          ? ch.photos.filter((p) => photoMatchesPersonTab(p, tabObj))
+          : ch.photos;
         return { ...ch, photos: filteredPhotos };
       })
       .filter((ch) => ch.photos.length > 0);
@@ -363,11 +404,14 @@
 
     // Update heading
     const dInfoSel = dayVal !== "all" ? state.data.trip.days.find((d) => d.day === Number(dayVal)) : null;
-    if (personVal !== "all" && dayVal === "all") {
-      $("#timelineHeading").textContent = `${personVal} 사진 모음`;
-      $("#timelineSubheading").textContent = `총 ${visiblePhotos.length}장의 순간들 · 슬라이드쇼 버튼을 누르면 ${personVal} 사진만 자동 재생됩니다.`;
-    } else if (personVal !== "all" && dayVal !== "all") {
-      $("#timelineHeading").textContent = `${personVal} · Day ${dayVal}`;
+    if (isFilteredPerson && dayVal === "all") {
+      $("#timelineHeading").textContent = `${tabObj.label} 사진 모음`;
+      $("#timelineSubheading").textContent =
+        visiblePhotos.length > 0
+          ? `총 ${visiblePhotos.length}장의 순간들 · 슬라이드쇼 버튼을 누르면 이 사진들만 고화질로 자동 재생됩니다.`
+          : `${tabObj.label} 사진이 추가되면 이곳에 자동으로 모아집니다.`;
+    } else if (isFilteredPerson && dayVal !== "all") {
+      $("#timelineHeading").textContent = `${tabObj.label} · Day ${dayVal}`;
       $("#timelineSubheading").textContent = `${dInfoSel ? dInfoSel.date : ""} (${visiblePhotos.length}장)`;
     } else if (dayVal === "all") {
       $("#timelineHeading").textContent = "일차별 여행 스토리";
@@ -378,15 +422,22 @@
     }
 
     if (chapters.length === 0) {
-      container.innerHTML = `
-        <div class="empty-filter-state">
-          <p>선택하신 조건(Day ${escapeHtml(dayVal)} · ${escapeHtml(personVal)})에 해당하는 사진이 없습니다.</p>
-          <button type="button" class="empty-reset-btn" id="emptyResetDayBtn">${escapeHtml(personVal)} 전체 일차 사진 보기</button>
-        </div>
-      `;
-      const resetBtn = $("#emptyResetDayBtn");
-      if (resetBtn) {
-        resetBtn.addEventListener("click", () => setActiveDay("all"));
+      if (dayVal !== "all") {
+        container.innerHTML = `
+          <div class="empty-filter-state">
+            <p>선택하신 조건(Day ${escapeHtml(dayVal)} · ${escapeHtml(tabObj.label)})에 해당하는 사진이 없습니다.</p>
+            <button type="button" class="empty-reset-btn" id="emptyResetDayBtn">${escapeHtml(tabObj.label)} 전체 일차 보기</button>
+          </div>
+        `;
+        $("#emptyResetDayBtn")?.addEventListener("click", () => setActiveDay("all"));
+      } else {
+        container.innerHTML = `
+          <div class="empty-filter-state">
+            <p>현재 등록된 사진 중 <strong>${escapeHtml(tabObj.label)}</strong> 둘만의 사진이 아직 없습니다.<br />추후 셀렉한 사진을 추가하면 이 탭에 자동으로 표시됩니다.</p>
+            <button type="button" class="empty-reset-btn" id="emptyToGroupBtn">모두 함께 찍은 사진 보기</button>
+          </div>
+        `;
+        $("#emptyToGroupBtn")?.addEventListener("click", () => setActivePersonTab("group_all"));
       }
       return;
     }
@@ -701,7 +752,7 @@
       peopleTabs.addEventListener("click", (e) => {
         const tab = e.target.closest(".person-tab");
         if (!tab) return;
-        setActivePerson(tab.dataset.person);
+        setActivePersonTab(tab.dataset.tabId);
         const timeline = $("#timeline-section");
         if (timeline) {
           timeline.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -713,7 +764,7 @@
     $("#timelineContainer").addEventListener("click", (e) => {
       const chip = e.target.closest("[data-filter-person]");
       if (chip) {
-        setActivePerson(chip.dataset.filterPerson);
+        setActivePersonByName(chip.dataset.filterPerson);
         const timeline = $("#timeline-section");
         if (timeline) {
           timeline.scrollIntoView({ behavior: "smooth", block: "start" });
