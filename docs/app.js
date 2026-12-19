@@ -13,6 +13,7 @@
   const state = {
     data: null,
     activeDay: "all",
+    activePerson: "all",
     visiblePhotos: [],
     lightboxIndex: 0,
     lightboxOpen: false,
@@ -61,8 +62,9 @@
       state.data = await res.json();
 
       renderHero(state.data.trip);
+      renderPeopleTabs(state.data.trip.people || [], state.data.photos.length);
       initMap(state.data.chapters, state.data.routes || {});
-      renderTimeline("all");
+      renderTimeline();
       bindEvents();
     } catch (err) {
       console.error("Failed to load data.json:", err);
@@ -256,13 +258,35 @@
     state.map.fitBounds(bounds, { padding: [42, 42], maxZoom: 14 });
   }
 
+  function renderPeopleTabs(peopleList, totalCount) {
+    const container = $("#peopleTabs");
+    if (!container || !peopleList.length) return;
+    const items = [
+      `<button type="button" class="person-tab is-active" data-person="all" role="tab" aria-selected="true"><span>전체</span><span class="person-count">${totalCount}</span></button>`,
+      ...peopleList.map(
+        (p) =>
+          `<button type="button" class="person-tab" data-person="${escapeHtml(p.name)}" role="tab" aria-selected="false"><span>${escapeHtml(p.name)}</span><span class="person-count">${p.count}</span></button>`
+      ),
+    ];
+    container.innerHTML = items.join("");
+  }
+
   function jumpToChapter(chapterId) {
     const ch = state.data.chapters.find((c) => c.id === chapterId);
     if (!ch) return;
 
-    if (state.activeDay !== "all" && Number(state.activeDay) !== ch.day) {
-      setActiveDay(String(ch.day));
+    let changed = false;
+    if (state.activePerson !== "all") {
+      state.activePerson = "all";
+      syncPersonTabsUI();
+      changed = true;
     }
+    if (state.activeDay !== "all" && Number(state.activeDay) !== ch.day) {
+      state.activeDay = String(ch.day);
+      syncDayTabsUI();
+      changed = true;
+    }
+    if (changed) renderTimeline();
 
     const target = document.getElementById(`chapter-${chapterId}`);
     if (target) {
@@ -271,22 +295,64 @@
   }
 
   // ================= TIMELINE =================
-  function setActiveDay(dayVal) {
-    state.activeDay = dayVal;
+  function syncDayTabsUI() {
     $$(".day-tab").forEach((tab) => {
-      const isMatch = tab.dataset.day === dayVal;
+      const isMatch = tab.dataset.day === state.activeDay;
       tab.classList.toggle("is-active", isMatch);
       tab.setAttribute("aria-selected", String(isMatch));
     });
-    renderTimeline(dayVal);
   }
 
-  function renderTimeline(dayVal) {
+  function syncPersonTabsUI() {
+    $$(".person-tab").forEach((tab) => {
+      const isMatch = tab.dataset.person === state.activePerson;
+      tab.classList.toggle("is-active", isMatch);
+      tab.setAttribute("aria-selected", String(isMatch));
+    });
+  }
+
+  function setActiveDay(dayVal) {
+    state.activeDay = dayVal;
+    syncDayTabsUI();
+    renderTimeline();
+  }
+
+  function setActivePerson(personVal) {
+    state.activePerson = personVal;
+    // If current day filter has 0 photos for this person, switch day to 'all' automatically
+    if (personVal !== "all" && state.activeDay !== "all") {
+      const hasInCurrentDay = state.data.photos.some(
+        (p) => p.day === Number(state.activeDay) && (p.people || []).includes(personVal)
+      );
+      if (!hasInCurrentDay) {
+        state.activeDay = "all";
+        syncDayTabsUI();
+      }
+    }
+    syncPersonTabsUI();
+    renderTimeline();
+  }
+
+  function renderTimeline() {
+    const dayVal = state.activeDay;
+    const personVal = state.activePerson;
     const container = $("#timelineContainer");
-    const chapters =
+
+    const rawChapters =
       dayVal === "all"
         ? state.data.chapters
         : state.data.chapters.filter((c) => c.day === Number(dayVal));
+
+    // Apply person filter within each chapter
+    const chapters = rawChapters
+      .map((ch) => {
+        const filteredPhotos =
+          personVal === "all"
+            ? ch.photos
+            : ch.photos.filter((p) => (p.people || []).includes(personVal));
+        return { ...ch, photos: filteredPhotos };
+      })
+      .filter((ch) => ch.photos.length > 0);
 
     // Update visible photo list for Lightbox & Slideshow
     const visiblePhotos = [];
@@ -296,13 +362,33 @@
     state.visiblePhotos = visiblePhotos;
 
     // Update heading
-    if (dayVal === "all") {
+    const dInfoSel = dayVal !== "all" ? state.data.trip.days.find((d) => d.day === Number(dayVal)) : null;
+    if (personVal !== "all" && dayVal === "all") {
+      $("#timelineHeading").textContent = `${personVal} 사진 모음`;
+      $("#timelineSubheading").textContent = `총 ${visiblePhotos.length}장의 순간들 · 슬라이드쇼 버튼을 누르면 ${personVal} 사진만 자동 재생됩니다.`;
+    } else if (personVal !== "all" && dayVal !== "all") {
+      $("#timelineHeading").textContent = `${personVal} · Day ${dayVal}`;
+      $("#timelineSubheading").textContent = `${dInfoSel ? dInfoSel.date : ""} (${visiblePhotos.length}장)`;
+    } else if (dayVal === "all") {
       $("#timelineHeading").textContent = "일차별 여행 스토리";
-      $("#timelineSubheading").textContent = `총 ${visiblePhotos.length}장의 선별된 순간들 · 사진을 누르면 크게 볼 수 있습니다.`;
+      $("#timelineSubheading").textContent = `총 ${visiblePhotos.length}장의 선별된 순간들 · 사진을 누르면 원본 고화질로 크게 볼 수 있습니다.`;
     } else {
-      const dInfo = state.data.trip.days.find((d) => d.day === Number(dayVal));
-      $("#timelineHeading").textContent = `Day ${dayVal} · ${dInfo ? dInfo.date : ""}`;
-      $("#timelineSubheading").textContent = `${dInfo ? dInfo.theme : ""} (${visiblePhotos.length}장)`;
+      $("#timelineHeading").textContent = `Day ${dayVal} · ${dInfoSel ? dInfoSel.date : ""}`;
+      $("#timelineSubheading").textContent = `${dInfoSel ? dInfoSel.theme : ""} (${visiblePhotos.length}장)`;
+    }
+
+    if (chapters.length === 0) {
+      container.innerHTML = `
+        <div class="empty-filter-state">
+          <p>선택하신 조건(Day ${escapeHtml(dayVal)} · ${escapeHtml(personVal)})에 해당하는 사진이 없습니다.</p>
+          <button type="button" class="empty-reset-btn" id="emptyResetDayBtn">${escapeHtml(personVal)} 전체 일차 사진 보기</button>
+        </div>
+      `;
+      const resetBtn = $("#emptyResetDayBtn");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => setActiveDay("all"));
+      }
+      return;
     }
 
     const dayInfoMap = {};
@@ -353,6 +439,16 @@
             .filter(Boolean)
             .join(" ");
 
+          const peopleChipsHtml =
+            photo.people && photo.people.length
+              ? `<div class="photo-people-tags">${photo.people
+                  .map(
+                    (name) =>
+                      `<button type="button" class="person-chip" data-filter-person="${escapeHtml(name)}">${escapeHtml(name)}</button>`
+                  )
+                  .join("")}</div>`
+              : "";
+
           return `
             <figure class="${cardClasses}">
               <button type="button" class="photo-thumb-btn" data-photo-idx="${currentIdx}" aria-label="${escapeHtml(photo.caption)}">
@@ -369,6 +465,7 @@
               </button>
               <figcaption class="photo-caption-box">
                 <p class="photo-caption">${escapeHtml(photo.caption)}</p>
+                ${peopleChipsHtml}
               </figcaption>
             </figure>
           `;
@@ -466,6 +563,12 @@
     badge.style.background = DAY_COLORS[p.day] || "#B54834";
     $("#lbPlace").textContent = p.place_name;
     $("#lbTime").textContent = formatFullTime(p.taken_at);
+    const lbPeople = $("#lbPeople");
+    if (lbPeople) {
+      lbPeople.innerHTML = (p.people || [])
+        .map((n) => `<span class="lb-person-tag">${escapeHtml(n)}</span>`)
+        .join("");
+    }
     $("#lbEstBadge").hidden = !p.gps_estimated;
     $("#lbCaption").textContent = p.caption;
 
@@ -592,8 +695,31 @@
     $("#heroSlideshowBtn").addEventListener("click", () => openLightbox(0, true));
     $("#navSlideshowBtn").addEventListener("click", () => openLightbox(0, true));
 
-    // Photo thumbnail clicks (delegated)
+    // Person filter tabs (delegated)
+    const peopleTabs = $("#peopleTabs");
+    if (peopleTabs) {
+      peopleTabs.addEventListener("click", (e) => {
+        const tab = e.target.closest(".person-tab");
+        if (!tab) return;
+        setActivePerson(tab.dataset.person);
+        const timeline = $("#timeline-section");
+        if (timeline) {
+          timeline.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    }
+
+    // Photo thumbnail & person chip clicks (delegated)
     $("#timelineContainer").addEventListener("click", (e) => {
+      const chip = e.target.closest("[data-filter-person]");
+      if (chip) {
+        setActivePerson(chip.dataset.filterPerson);
+        const timeline = $("#timeline-section");
+        if (timeline) {
+          timeline.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        return;
+      }
       const btn = e.target.closest("[data-photo-idx]");
       if (!btn) return;
       openLightbox(Number(btn.dataset.photoIdx), false);

@@ -32,11 +32,11 @@
       </div>
 
       <div class="hero-center">
-        <p class="hero-ko-title" id="heroKoTitle">어머님 · 서동자 선생님과 함께한 고베 · 오사카 여행기</p>
+        <p class="hero-ko-title" id="heroKoTitle">서동자 선생님 · 원인숙 선생님과 함께한 고베 · 오사카 여행기</p>
         <h1 class="hero-title" id="heroTitle">KOBE &amp; OSAKA 2026</h1>
         <p class="hero-period" id="heroPeriod">2026.12.03 — 12.06 (3박 4일)</p>
         <p class="hero-lead">
-          황금빛 고베의 밤부터 단풍 든 누노비키 허브원과 오사카성까지, 어머님과 서동자 선생님의 환한 웃음이 가득했던 3박 4일의 기록.
+          황금빛 고베의 밤부터 단풍 든 누노비키 허브원과 오사카성까지, 서동자 선생님·원인숙 선생님·현민이·정민이의 환한 웃음이 가득했던 3박 4일의 기록.
         </p>
 
         <div class="hero-stats" aria-label="여행 요약">
@@ -73,19 +73,31 @@
   </header>
 
   <!-- ================= STICKY NAVIGATION BAR ================= -->
-  <nav class="sticky-nav" id="stickyNav" aria-label="일차별 필터">
+  <nav class="sticky-nav" id="stickyNav" aria-label="일차별 및 인물별 필터">
     <div class="sticky-nav-inner container">
-      <div class="day-tabs" role="tablist" aria-label="여행 일차 선택">
-        <button type="button" class="day-tab is-active" data-day="all" role="tab" aria-selected="true">전체</button>
-        <button type="button" class="day-tab" data-day="1" role="tab" aria-selected="false">Day 1</button>
-        <button type="button" class="day-tab" data-day="2" role="tab" aria-selected="false">Day 2</button>
-        <button type="button" class="day-tab" data-day="3" role="tab" aria-selected="false">Day 3</button>
-        <button type="button" class="day-tab" data-day="4" role="tab" aria-selected="false">Day 4</button>
+      <div class="nav-row nav-row-top">
+        <div class="day-tabs" role="tablist" aria-label="여행 일차 선택">
+          <button type="button" class="day-tab is-active" data-day="all" role="tab" aria-selected="true">전체</button>
+          <button type="button" class="day-tab" data-day="1" role="tab" aria-selected="false">Day 1</button>
+          <button type="button" class="day-tab" data-day="2" role="tab" aria-selected="false">Day 2</button>
+          <button type="button" class="day-tab" data-day="3" role="tab" aria-selected="false">Day 3</button>
+          <button type="button" class="day-tab" data-day="4" role="tab" aria-selected="false">Day 4</button>
+        </div>
+        <button type="button" class="nav-play-btn" id="navSlideshowBtn" title="현재 보고 있는 사진 슬라이드쇼 자동 재생">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <span>슬라이드쇼</span>
+        </button>
       </div>
-      <button type="button" class="nav-play-btn" id="navSlideshowBtn" title="슬라이드쇼 자동 재생">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-        <span>슬라이드쇼</span>
-      </button>
+      <div class="nav-row nav-row-people">
+        <span class="people-row-label">인물별</span>
+        <div class="people-tabs" id="peopleTabs" role="tablist" aria-label="인물별 사진 보기">
+          <button type="button" class="person-tab is-active" data-person="all" role="tab" aria-selected="true">전체</button>
+          <button type="button" class="person-tab" data-person="서동자 선생님" role="tab" aria-selected="false">서동자 선생님</button>
+          <button type="button" class="person-tab" data-person="원인숙 선생님" role="tab" aria-selected="false">원인숙 선생님</button>
+          <button type="button" class="person-tab" data-person="현민이" role="tab" aria-selected="false">현민이</button>
+          <button type="button" class="person-tab" data-person="정민이" role="tab" aria-selected="false">정민이</button>
+        </div>
+      </div>
     </div>
   </nav>
 
@@ -144,7 +156,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="footer-brand">KOBE &amp; OSAKA 2026</p>
-      <p class="footer-note">2026년 12월 3일 — 6일 · 어머님과 서동자 선생님과 함께한 겨울 여행 기록</p>
+      <p class="footer-note">2026년 12월 3일 — 6일 · 서동자 선생님 · 원인숙 선생님 · 현민이 · 정민이의 겨울 여행 기록</p>
       <a href="#top" class="back-to-top">맨 위로 &uarr;</a>
     </div>
   </footer>
@@ -185,6 +197,7 @@
           <span class="lb-day-badge" id="lbDayBadge">Day 1</span>
           <span class="lb-place" id="lbPlace">고베 하버랜드</span>
           <span class="lb-time" id="lbTime">2026.12.03 19:49</span>
+          <span class="lb-people-wrap" id="lbPeople"></span>
           <span class="lb-est-badge" id="lbEstBadge" hidden>시간 기준 위치 추정</span>
         </div>
         <p class="lb-caption" id="lbCaption"></p>
