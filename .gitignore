@@ -1,0 +1,20 @@
+# High-resolution curated originals (too large for Git / GitHub Pages)
+curated_originals/
+
+# Local curation & build scripts (contain local filesystem paths)
+curate_photos.py
+build_data_json.py
+
+# Temporary curation cache, geocode cache, and review contact sheets
+cache/
+*.cache
+geocode_cache.json
+curation_report.json
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

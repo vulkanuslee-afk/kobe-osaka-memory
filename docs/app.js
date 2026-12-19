@@ -1,0 +1,549 @@
+(() => {
+  "use strict";
+
+  const DAY_COLORS = {
+    1: "#B54834",
+    2: "#3B6E52",
+    3: "#2E4F6E",
+    4: "#A66E2E",
+  };
+
+  const SPEEDS_MS = [4000, 5000, 7000, 9000];
+
+  const state = {
+    data: null,
+    activeDay: "all",
+    visiblePhotos: [],
+    lightboxIndex: 0,
+    lightboxOpen: false,
+    isPlaying: false,
+    speedIdx: 1, // default 5s
+    slideTimer: null,
+    map: null,
+    markersByChapter: {},
+    mapSpots: [],
+  };
+
+  // DOM helpers
+  const $ = (sel) => document.querySelector(sel);
+  const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+
+  function formatTime(takenAt) {
+    if (!takenAt) return "";
+    // "2026-12-03 19:49:27" -> "12.03 19:49"
+    const m = takenAt.match(/^(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2})/);
+    if (!m) return takenAt;
+    return `${m[2]}.${m[3]} ${m[4]}:${m[5]}`;
+  }
+
+  function formatFullTime(takenAt) {
+    if (!takenAt) return "";
+    const m = takenAt.match(/^(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2})/);
+    if (!m) return takenAt;
+    return `${m[1]}.${m[2]}.${m[3]} ${m[4]}:${m[5]}`;
+  }
+
+  function escapeHtml(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  // ================= INIT =================
+  async function init() {
+    try {
+      const res = await fetch("./data.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      state.data = await res.json();
+
+      renderHero(state.data.trip);
+      initMap(state.data.chapters);
+      renderTimeline("all");
+      bindEvents();
+    } catch (err) {
+      console.error("Failed to load data.json:", err);
+      const container = $("#timelineContainer");
+      if (container) {
+        container.innerHTML = `
+          <div class="loading-state">
+            데이터를 불러오지 못했습니다. 로컬에서 보실 때는 <code>python -m http.server</code>로 열어주세요.
+          </div>`;
+      }
+    }
+  }
+
+  // ================= HERO =================
+  function renderHero(trip) {
+    $("#heroTitle").textContent = trip.title;
+    $("#heroKoTitle").textContent = trip.title_ko;
+    $("#heroPeriod").textContent = trip.period;
+    $("#heroCaption").textContent = trip.hero_caption;
+    $("#statDays").textContent = String(trip.total_days);
+    $("#statSpots").textContent = String(trip.total_spots);
+    $("#statPhotos").textContent = String(trip.total_photos);
+
+    const heroBg = $("#heroBg");
+    heroBg.style.backgroundImage = `url("${trip.hero_image}")`;
+    requestAnimationFrame(() => {
+      $(".hero").classList.add("is-loaded");
+    });
+  }
+
+  // ================= INTERACTIVE MAP =================
+  function initMap(chapters) {
+    const mapEl = $("#travelMap");
+    if (!mapEl || typeof L === "undefined") return;
+
+    const map = L.map(mapEl, {
+      scrollWheelZoom: false,
+      tap: true,
+    });
+    state.map = map;
+
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap contributors",
+      maxZoom: 18,
+    }).addTo(map);
+
+    const spots = chapters.filter((c) => c.show_on_map && c.lat && c.lng);
+    state.mapSpots = spots;
+
+    const latlngs = [];
+    spots.forEach((ch, idx) => {
+      const ll = [ch.lat, ch.lng];
+      latlngs.push(ll);
+
+      const icon = L.divIcon({
+        className: "custom-pin-wrapper",
+        html: `<div class="custom-pin pin-d${ch.day}">${idx + 1}</div>`,
+        iconSize: [30, 30],
+        iconAnchor: [15, 15],
+        popupAnchor: [0, -16],
+      });
+
+      const marker = L.marker(ll, { icon }).addTo(map);
+      const dayColor = DAY_COLORS[ch.day] || "#B54834";
+
+      const popupHtml = `
+        <div class="map-popup-card">
+          <img class="map-popup-img" src="${escapeHtml(ch.cover_image)}" alt="${escapeHtml(ch.place_short)}" />
+          <div class="map-popup-body">
+            <span class="map-popup-badge" style="background:${dayColor}">DAY ${ch.day} &middot; ${ch.photo_count}장</span>
+            <h3 class="map-popup-title">${escapeHtml(ch.place_short)}</h3>
+            <p class="map-popup-sub">${escapeHtml(ch.subtitle)}</p>
+            <button type="button" class="map-popup-btn" data-jump-chapter="${escapeHtml(ch.id)}">
+              이 장소 사진 보기 &darr;
+            </button>
+          </div>
+        </div>
+      `;
+
+      marker.bindPopup(popupHtml, { maxWidth: 260, closeButton: true });
+      state.markersByChapter[ch.id] = marker;
+    });
+
+    // Chronological dotted route polyline
+    if (latlngs.length > 1) {
+      L.polyline(latlngs, {
+        color: "#2C353D",
+        weight: 2.6,
+        opacity: 0.72,
+        dashArray: "6, 8",
+        lineCap: "round",
+      }).addTo(map);
+    }
+
+    fitMapRegion("all");
+
+    // Delegate popup jump button clicks
+    map.on("popupopen", (e) => {
+      const btn = e.popup.getElement()?.querySelector("[data-jump-chapter]");
+      if (btn) {
+        btn.addEventListener("click", () => {
+          const chId = btn.getAttribute("data-jump-chapter");
+          jumpToChapter(chId);
+        });
+      }
+    });
+  }
+
+  function fitMapRegion(region) {
+    if (!state.map || !state.mapSpots.length) return;
+    const filtered =
+      region === "all"
+        ? state.mapSpots
+        : state.mapSpots.filter((s) => s.city === region);
+
+    if (!filtered.length) return;
+    const bounds = L.latLngBounds(filtered.map((s) => [s.lat, s.lng]));
+    state.map.fitBounds(bounds, { padding: [42, 42], maxZoom: 14 });
+  }
+
+  function jumpToChapter(chapterId) {
+    const ch = state.data.chapters.find((c) => c.id === chapterId);
+    if (!ch) return;
+
+    if (state.activeDay !== "all" && Number(state.activeDay) !== ch.day) {
+      setActiveDay(String(ch.day));
+    }
+
+    const target = document.getElementById(`chapter-${chapterId}`);
+    if (target) {
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  // ================= TIMELINE =================
+  function setActiveDay(dayVal) {
+    state.activeDay = dayVal;
+    $$(".day-tab").forEach((tab) => {
+      const isMatch = tab.dataset.day === dayVal;
+      tab.classList.toggle("is-active", isMatch);
+      tab.setAttribute("aria-selected", String(isMatch));
+    });
+    renderTimeline(dayVal);
+  }
+
+  function renderTimeline(dayVal) {
+    const container = $("#timelineContainer");
+    const chapters =
+      dayVal === "all"
+        ? state.data.chapters
+        : state.data.chapters.filter((c) => c.day === Number(dayVal));
+
+    // Update visible photo list for Lightbox & Slideshow
+    const visiblePhotos = [];
+    chapters.forEach((ch) => {
+      ch.photos.forEach((p) => visiblePhotos.push(p));
+    });
+    state.visiblePhotos = visiblePhotos;
+
+    // Update heading
+    if (dayVal === "all") {
+      $("#timelineHeading").textContent = "일차별 여행 스토리";
+      $("#timelineSubheading").textContent = `총 ${visiblePhotos.length}장의 선별된 순간들 · 사진을 누르면 크게 볼 수 있습니다.`;
+    } else {
+      const dInfo = state.data.trip.days.find((d) => d.day === Number(dayVal));
+      $("#timelineHeading").textContent = `Day ${dayVal} · ${dInfo ? dInfo.date : ""}`;
+      $("#timelineSubheading").textContent = `${dInfo ? dInfo.theme : ""} (${visiblePhotos.length}장)`;
+    }
+
+    const dayInfoMap = {};
+    state.data.trip.days.forEach((d) => {
+      dayInfoMap[d.day] = d;
+    });
+
+    let lastDay = null;
+    let globalChapterIdx = 0;
+    const chapterIndexMap = {};
+    state.data.chapters.forEach((c, i) => {
+      chapterIndexMap[c.id] = i + 1;
+    });
+
+    const htmlParts = [];
+    let photoFlatIdx = 0;
+
+    chapters.forEach((ch) => {
+      if (ch.day !== lastDay) {
+        lastDay = ch.day;
+        const dInfo = dayInfoMap[ch.day];
+        htmlParts.push(`
+          <div class="day-divider-banner" data-day-banner="${ch.day}">
+            <div class="day-divider-left">
+              <span class="day-divider-num" style="color:${DAY_COLORS[ch.day]}">DAY ${ch.day}</span>
+              <span class="day-divider-date">${escapeHtml(dInfo ? dInfo.date : ch.date)}</span>
+            </div>
+            <p class="day-divider-theme">${escapeHtml(dInfo ? dInfo.theme : "")}</p>
+          </div>
+        `);
+      }
+
+      globalChapterIdx = chapterIndexMap[ch.id];
+      const chNumStr = String(globalChapterIdx).padStart(2, "0");
+      const dayColor = DAY_COLORS[ch.day] || "#B54834";
+      const gridCountClass = ch.photos.length === 2 ? "count-2" : ch.photos.length === 4 ? "count-4" : "";
+
+      const cardsHtml = ch.photos
+        .map((photo, idxInCh) => {
+          const currentIdx = photoFlatIdx++;
+          const isFeature = idxInCh === 0 && ch.photos.length >= 3 && photo.orientation === "landscape";
+          const isPortrait = !isFeature && photo.orientation === "portrait";
+          const cardClasses = [
+            "photo-card",
+            isFeature ? "is-feature" : "",
+            isPortrait ? "is-portrait" : "",
+          ]
+            .filter(Boolean)
+            .join(" ");
+
+          return `
+            <figure class="${cardClasses}">
+              <button type="button" class="photo-thumb-btn" data-photo-idx="${currentIdx}" aria-label="${escapeHtml(photo.caption)}">
+                <img
+                  src="${escapeHtml(photo.image_path)}"
+                  alt="${escapeHtml(photo.place_short)} — ${escapeHtml(photo.caption)}"
+                  width="${photo.width}"
+                  height="${photo.height}"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="photo-time-pill">${escapeHtml(formatTime(photo.taken_at))}</span>
+                ${photo.gps_estimated ? `<span class="photo-est-pill" title="EXIF GPS 없음 · 촬영 시각 기준 위치 추정">위치 추정</span>` : ""}
+              </button>
+              <figcaption class="photo-caption-box">
+                <p class="photo-caption">${escapeHtml(photo.caption)}</p>
+              </figcaption>
+            </figure>
+          `;
+        })
+        .join("");
+
+      htmlParts.push(`
+        <article class="chapter" id="chapter-${escapeHtml(ch.id)}">
+          <header class="chapter-head">
+            <div class="chapter-meta-row">
+              <span class="chapter-num">${chNumStr}</span>
+              <span class="place-badge">
+                <span class="place-badge-dot" style="background:${dayColor}"></span>
+                <span>${escapeHtml(ch.place_name)}</span>
+              </span>
+            </div>
+            <h3 class="chapter-subtitle">${escapeHtml(ch.subtitle)}</h3>
+            <p class="chapter-summary">${escapeHtml(ch.summary)}</p>
+          </header>
+          <div class="photo-grid ${gridCountClass}">
+            ${cardsHtml}
+          </div>
+        </article>
+      `);
+    });
+
+    container.innerHTML = htmlParts.join("");
+  }
+
+  // ================= LIGHTBOX & SLIDESHOW =================
+  function openLightbox(index, autoPlay = false) {
+    if (!state.visiblePhotos.length) return;
+    state.lightboxIndex = Math.max(0, Math.min(index, state.visiblePhotos.length - 1));
+    state.lightboxOpen = true;
+
+    const lb = $("#lightbox");
+    lb.classList.add("is-open");
+    lb.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+
+    renderLightboxPhoto();
+    if (autoPlay) {
+      startSlideshow();
+    } else {
+      stopSlideshow();
+    }
+  }
+
+  function closeLightbox() {
+    stopSlideshow();
+    state.lightboxOpen = false;
+    const lb = $("#lightbox");
+    lb.classList.remove("is-open");
+    lb.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  function renderLightboxPhoto() {
+    const photos = state.visiblePhotos;
+    if (!photos.length) return;
+    const p = photos[state.lightboxIndex];
+
+    const img = $("#lbImage");
+    img.style.opacity = "0.25";
+    img.src = p.image_path;
+    img.alt = p.caption;
+    img.onload = () => {
+      img.style.opacity = "1";
+    };
+
+    $("#lbCounter").textContent = `${state.lightboxIndex + 1} / ${photos.length}`;
+    const badge = $("#lbDayBadge");
+    badge.textContent = `Day ${p.day}`;
+    badge.style.background = DAY_COLORS[p.day] || "#B54834";
+    $("#lbPlace").textContent = p.place_name;
+    $("#lbTime").textContent = formatFullTime(p.taken_at);
+    $("#lbEstBadge").hidden = !p.gps_estimated;
+    $("#lbCaption").textContent = p.caption;
+
+    // Preload next photo for seamless transitions
+    const nextPhoto = photos[(state.lightboxIndex + 1) % photos.length];
+    if (nextPhoto) {
+      const pre = new Image();
+      pre.src = nextPhoto.image_path;
+    }
+
+    if (state.isPlaying) {
+      restartProgressBar();
+    }
+  }
+
+  function stepLightbox(delta, userInitiated = false) {
+    if (!state.visiblePhotos.length) return;
+    if (userInitiated && state.isPlaying) {
+      // Keep playing smoothly by resetting timer on manual step
+      clearTimeout(state.slideTimer);
+    }
+    const len = state.visiblePhotos.length;
+    state.lightboxIndex = (state.lightboxIndex + delta + len) % len;
+    renderLightboxPhoto();
+    if (state.isPlaying) {
+      scheduleNextSlide();
+    }
+  }
+
+  function scheduleNextSlide() {
+    clearTimeout(state.slideTimer);
+    const delay = SPEEDS_MS[state.speedIdx];
+    state.slideTimer = setTimeout(() => {
+      if (state.isPlaying && state.lightboxOpen) {
+        stepLightbox(1, false);
+      }
+    }, delay);
+  }
+
+  function restartProgressBar() {
+    const bar = $("#lbProgressBar");
+    const delay = SPEEDS_MS[state.speedIdx];
+    bar.style.transition = "none";
+    bar.style.width = "0%";
+    void bar.offsetWidth; // trigger reflow
+    bar.style.transition = `width ${delay}ms linear`;
+    bar.style.width = "100%";
+  }
+
+  function resetProgressBar() {
+    const bar = $("#lbProgressBar");
+    bar.style.transition = "none";
+    bar.style.width = "0%";
+  }
+
+  function startSlideshow() {
+    state.isPlaying = true;
+    const btn = $("#lbPlayToggle");
+    btn.classList.add("is-playing");
+    $("#lbPlayIcon").textContent = "❚❚";
+    $("#lbPlayText").textContent = "일시정지";
+    restartProgressBar();
+    scheduleNextSlide();
+  }
+
+  function stopSlideshow() {
+    state.isPlaying = false;
+    clearTimeout(state.slideTimer);
+    const btn = $("#lbPlayToggle");
+    btn.classList.remove("is-playing");
+    $("#lbPlayIcon").textContent = "▶";
+    $("#lbPlayText").textContent = "자동 재생";
+    resetProgressBar();
+  }
+
+  function cycleSpeed() {
+    state.speedIdx = (state.speedIdx + 1) % SPEEDS_MS.length;
+    $("#lbSpeedBtn").textContent = `${SPEEDS_MS[state.speedIdx] / 1000}초`;
+    if (state.isPlaying) {
+      restartProgressBar();
+      scheduleNextSlide();
+    }
+  }
+
+  // ================= EVENTS =================
+  function bindEvents() {
+    // Day filter tabs
+    $$(".day-tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        setActiveDay(tab.dataset.day);
+        const timeline = $("#timeline-section");
+        if (timeline && window.scrollY > timeline.offsetTop - 80) {
+          timeline.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+
+    // Map region chips
+    $$(".map-focus-group .chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        $$(".map-focus-group .chip").forEach((c) => c.classList.remove("is-active"));
+        chip.classList.add("is-active");
+        fitMapRegion(chip.dataset.region);
+      });
+    });
+
+    // Slideshow launchers
+    $("#heroSlideshowBtn").addEventListener("click", () => openLightbox(0, true));
+    $("#navSlideshowBtn").addEventListener("click", () => openLightbox(0, true));
+
+    // Photo thumbnail clicks (delegated)
+    $("#timelineContainer").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-photo-idx]");
+      if (!btn) return;
+      openLightbox(Number(btn.dataset.photoIdx), false);
+    });
+
+    // Lightbox controls
+    $("#lbCloseBtn").addEventListener("click", closeLightbox);
+    $("#lbPrevBtn").addEventListener("click", () => stepLightbox(-1, true));
+    $("#lbNextBtn").addEventListener("click", () => stepLightbox(1, true));
+    $("#lbPlayToggle").addEventListener("click", () => {
+      if (state.isPlaying) stopSlideshow();
+      else startSlideshow();
+    });
+    $("#lbSpeedBtn").addEventListener("click", cycleSpeed);
+
+    // Click outside image to close
+    $("#lbStage").addEventListener("click", (e) => {
+      if (e.target === $("#lbStage") || e.target === $(".lb-figure")) {
+        closeLightbox();
+      }
+    });
+
+    // Keyboard navigation
+    document.addEventListener("keydown", (e) => {
+      if (!state.lightboxOpen) return;
+      if (e.key === "Escape") closeLightbox();
+      else if (e.key === "ArrowLeft") stepLightbox(-1, true);
+      else if (e.key === "ArrowRight") stepLightbox(1, true);
+      else if (e.key === " ") {
+        e.preventDefault();
+        if (state.isPlaying) stopSlideshow();
+        else startSlideshow();
+      }
+    });
+
+    // Touch swipe for mobile Lightbox
+    let touchStartX = 0;
+    let touchStartY = 0;
+    const stage = $("#lbStage");
+    stage.addEventListener(
+      "touchstart",
+      (e) => {
+        if (e.touches.length !== 1) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      },
+      { passive: true }
+    );
+    stage.addEventListener(
+      "touchend",
+      (e) => {
+        if (e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+          if (dx < 0) stepLightbox(1, true);
+          else stepLightbox(-1, true);
+        }
+      },
+      { passive: true }
+    );
+  }
+
+  document.addEventListener("DOMContentLoaded", init);
+})();

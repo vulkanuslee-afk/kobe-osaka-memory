@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="2026년 12월 3박 4일 고베·오사카 가족 여행 포토 매거진" />
+  <meta name="theme-color" content="#F7F4EE" />
+  <title>KOBE &amp; OSAKA 2026 — 가족 여행 포토 매거진</title>
+
+  <!-- Pretendard (Korean Sans) & Noto Serif KR + Cormorant Garamond (Editorial Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Noto+Serif+KR:wght@400;600;700&display=swap" />
+
+  <!-- Leaflet.js (Interactive Travel Map) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- ================= HERO COVER ================= -->
+  <header class="hero" id="top">
+    <div class="hero-bg" id="heroBg" role="img" aria-label="고베 하버랜드 야경"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-inner container">
+      <div class="hero-masthead">
+        <span class="masthead-tag">WINTER 2026 &middot; FAMILY EDITION</span>
+        <span class="masthead-issue">ISSUE NO. 01</span>
+      </div>
+
+      <div class="hero-center">
+        <p class="hero-ko-title" id="heroKoTitle">고베 · 오사카 가족 여행기</p>
+        <h1 class="hero-title" id="heroTitle">KOBE &amp; OSAKA 2026</h1>
+        <p class="hero-period" id="heroPeriod">2026.12.03 — 12.06 (3박 4일)</p>
+        <p class="hero-lead">
+          항구의 야경과 단풍 든 산자락, 그리고 네 식구의 웃음이 담긴 3박 4일의 기록.
+        </p>
+
+        <div class="hero-stats" aria-label="여행 요약">
+          <div class="stat-item">
+            <span class="stat-value" id="statDays">4</span>
+            <span class="stat-label">DAYS</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value" id="statSpots">12</span>
+            <span class="stat-label">SPOTS</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value" id="statPhotos">54</span>
+            <span class="stat-label">PHOTOS</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" id="heroSlideshowBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <span>슬라이드쇼 감상</span>
+          </button>
+          <a href="#map-section" class="btn btn-ghost">
+            <span>지도와 여정 보기</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <p class="hero-credit" id="heroCaption">고베 하버랜드 &amp; 모자이크 대관람차의 첫 밤</p>
+    </div>
+  </header>
+
+  <!-- ================= STICKY NAVIGATION BAR ================= -->
+  <nav class="sticky-nav" id="stickyNav" aria-label="일차별 필터">
+    <div class="sticky-nav-inner container">
+      <div class="day-tabs" role="tablist" aria-label="여행 일차 선택">
+        <button type="button" class="day-tab is-active" data-day="all" role="tab" aria-selected="true">전체</button>
+        <button type="button" class="day-tab" data-day="1" role="tab" aria-selected="false">Day 1</button>
+        <button type="button" class="day-tab" data-day="2" role="tab" aria-selected="false">Day 2</button>
+        <button type="button" class="day-tab" data-day="3" role="tab" aria-selected="false">Day 3</button>
+        <button type="button" class="day-tab" data-day="4" role="tab" aria-selected="false">Day 4</button>
+      </div>
+      <button type="button" class="nav-play-btn" id="navSlideshowBtn" title="슬라이드쇼 자동 재생">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        <span>슬라이드쇼</span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ================= INTERACTIVE TRAVEL MAP ================= -->
+    <section class="section map-section" id="map-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">TRAVEL ROUTE MAP</div>
+          <h2 class="section-title">고베에서 오사카까지, 우리의 발자취</h2>
+          <p class="section-desc">
+            지도 위의 번호 핀을 눌러보세요. 각 장소의 대표 사진과 이야기를 보고 해당 챕터로 바로 이동할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="map-controls">
+          <div class="map-focus-group" role="group" aria-label="지도 영역 선택">
+            <button type="button" class="chip is-active" data-region="all">전체 동선</button>
+            <button type="button" class="chip" data-region="Kobe">고베 구간</button>
+            <button type="button" class="chip" data-region="Osaka">오사카 구간</button>
+          </div>
+          <div class="map-legend" aria-label="일차별 색상 범례">
+            <span class="legend-item"><i class="dot dot-d1"></i>Day 1</span>
+            <span class="legend-item"><i class="dot dot-d2"></i>Day 2</span>
+            <span class="legend-item"><i class="dot dot-d3"></i>Day 3</span>
+            <span class="legend-item"><i class="dot dot-d4"></i>Day 4</span>
+          </div>
+        </div>
+
+        <div class="map-frame">
+          <div id="travelMap" class="travel-map" aria-label="고베 오사카 여행 동선 지도"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STORY TIMELINE ================= -->
+    <section class="section timeline-section" id="timeline-section">
+      <div class="container">
+        <div class="section-header timeline-intro">
+          <div class="section-eyebrow">PHOTO JOURNAL</div>
+          <h2 class="section-title" id="timelineHeading">일차별 여행 스토리</h2>
+          <p class="section-desc" id="timelineSubheading">
+            사진을 누르면 전체 화면으로 크게 감상할 수 있습니다.
+          </p>
+        </div>
+
+        <div id="timelineContainer" class="timeline-container">
+          <!-- Populated dynamically from ./data.json -->
+          <div class="loading-state">여행 사진을 불러오는 중입니다...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">KOBE &amp; OSAKA 2026</p>
+      <p class="footer-note">2026년 12월 3일 — 6일 · 우리 가족의 겨울 여행 기록</p>
+      <a href="#top" class="back-to-top">맨 위로 &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX & SLIDESHOW MODAL ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="사진 크게 보기">
+    <div class="lb-progress-track" aria-hidden="true">
+      <div class="lb-progress-bar" id="lbProgressBar"></div>
+    </div>
+
+    <div class="lb-topbar">
+      <div class="lb-counter" id="lbCounter">1 / 54</div>
+      <div class="lb-top-actions">
+        <button type="button" class="lb-pill-btn" id="lbPlayToggle" aria-label="슬라이드쇼 재생/일시정지">
+          <span id="lbPlayIcon">▶</span>
+          <span id="lbPlayText">자동 재생</span>
+        </button>
+        <button type="button" class="lb-pill-btn lb-speed-btn" id="lbSpeedBtn" title="슬라이드쇼 넘김 속도 변경">5초</button>
+        <button type="button" class="lb-icon-btn" id="lbCloseBtn" aria-label="닫기">&times;</button>
+      </div>
+    </div>
+
+    <div class="lb-stage" id="lbStage">
+      <button type="button" class="lb-nav lb-prev" id="lbPrevBtn" aria-label="이전 사진">&#10094;</button>
+      <figure class="lb-figure">
+        <img id="lbImage" src="" alt="" />
+      </figure>
+      <button type="button" class="lb-nav lb-next" id="lbNextBtn" aria-label="다음 사진">&#10095;</button>
+    </div>
+
+    <div class="lb-info">
+      <div class="lb-info-inner">
+        <div class="lb-meta">
+          <span class="lb-day-badge" id="lbDayBadge">Day 1</span>
+          <span class="lb-place" id="lbPlace">고베 하버랜드</span>
+          <span class="lb-time" id="lbTime">2026.12.03 19:49</span>
+          <span class="lb-est-badge" id="lbEstBadge" hidden>시간 기준 위치 추정</span>
+        </div>
+        <p class="lb-caption" id="lbCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="./app.js"></script>
+</body>
+</html>
