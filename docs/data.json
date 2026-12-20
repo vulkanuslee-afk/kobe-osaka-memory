@@ -6,7 +6,7 @@
     "hero_image": "./assets/cinema_web/C016_Day1_016.webp",
     "hero_image_hd": "./assets/cinema_hd/C016_Day1_016.jpg",
     "hero_caption": "고베 하버랜드 & 모자이크 대관람차의 첫 밤",
-    "hero_secondary": "./assets/cinema_web/C034_Day2_017.webp",
+    "hero_secondary": "./assets/cinema_web/R034_Day2_017.webp",
     "total_spots": 11,
     "total_photos": 138,
     "total_days": 4,
@@ -1484,8 +1484,8 @@
           "orig_width": 4284,
           "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C004_Day1_004.webp",
-          "hd_image_path": "./assets/cinema_hd/C004_Day1_004.jpg"
+          "image_path": "./assets/cinema_web/R004_Day1_004.webp",
+          "hd_image_path": "./assets/cinema_hd/R004_Day1_004.jpg"
         },
         {
           "id": "Day1_005",
@@ -1527,7 +1527,7 @@
       "journey_desc": "저녁 식사 후 비에 젖은 다이마루 백화점과 황금빛 가로수 일루미네이션 거리 산책",
       "subtitle": "황금빛 가로수 아래 환하게 피어난 고베의 첫 밤",
       "summary": "비에 젖은 아스팔트 위로 빛나던 다이마루 백화점과 황금빛 일루미네이션 거리에서 모두의 첫 야경 스냅을 담았다.",
-      "cover_image": "./assets/cinema_web/C008_Day1_008.webp",
+      "cover_image": "./assets/cinema_web/R008_Day1_008.webp",
       "photo_count": 9,
       "photos": [
         {
@@ -1575,8 +1575,8 @@
           "orig_width": 4284,
           "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C007_Day1_007.webp",
-          "hd_image_path": "./assets/cinema_hd/C007_Day1_007.jpg"
+          "image_path": "./assets/cinema_web/R007_Day1_007.webp",
+          "hd_image_path": "./assets/cinema_hd/R007_Day1_007.jpg"
         },
         {
           "id": "Day1_008",
@@ -1600,8 +1600,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C008_Day1_008.webp",
-          "hd_image_path": "./assets/cinema_hd/C008_Day1_008.jpg"
+          "image_path": "./assets/cinema_web/R008_Day1_008.webp",
+          "hd_image_path": "./assets/cinema_hd/R008_Day1_008.jpg"
         },
         {
           "id": "Day1_009",
@@ -1624,8 +1624,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C009_Day1_009.webp",
-          "hd_image_path": "./assets/cinema_hd/C009_Day1_009.jpg"
+          "image_path": "./assets/cinema_web/R009_Day1_009.webp",
+          "hd_image_path": "./assets/cinema_hd/R009_Day1_009.jpg"
         },
         {
           "id": "Day1_010",
@@ -1648,8 +1648,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C010_Day1_010.webp",
-          "hd_image_path": "./assets/cinema_hd/C010_Day1_010.jpg"
+          "image_path": "./assets/cinema_web/R010_Day1_010.webp",
+          "hd_image_path": "./assets/cinema_hd/R010_Day1_010.jpg"
         },
         {
           "id": "Day1_011",
@@ -1672,8 +1672,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C011_Day1_011.webp",
-          "hd_image_path": "./assets/cinema_hd/C011_Day1_011.jpg"
+          "image_path": "./assets/cinema_web/R011_Day1_011.webp",
+          "hd_image_path": "./assets/cinema_hd/R011_Day1_011.jpg"
         },
         {
           "id": "Day1_012",
@@ -1696,8 +1696,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C012_Day1_012.webp",
-          "hd_image_path": "./assets/cinema_hd/C012_Day1_012.jpg"
+          "image_path": "./assets/cinema_web/R012_Day1_012.webp",
+          "hd_image_path": "./assets/cinema_hd/R012_Day1_012.jpg"
         },
         {
           "id": "Day1_013",
@@ -1720,8 +1720,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C013_Day1_013.webp",
-          "hd_image_path": "./assets/cinema_hd/C013_Day1_013.jpg"
+          "image_path": "./assets/cinema_web/R013_Day1_013.webp",
+          "hd_image_path": "./assets/cinema_hd/R013_Day1_013.jpg"
         },
         {
           "id": "Day1_014",
@@ -1744,8 +1744,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C014_Day1_014.webp",
-          "hd_image_path": "./assets/cinema_hd/C014_Day1_014.jpg"
+          "image_path": "./assets/cinema_web/R014_Day1_014.webp",
+          "hd_image_path": "./assets/cinema_hd/R014_Day1_014.jpg"
         }
       ]
     },
@@ -1852,7 +1852,7 @@
       "journey_desc": "호텔 조식 뒤 로프웨이를 타고 산 정상 허브원으로 올라 단풍·고베항 전망과 라벤더 아이스크림 감상",
       "subtitle": "단풍과 바다가 한눈에, 하늘 위에서 만든 네 개의 하트",
       "summary": "든든한 조식 뒤 로프웨이를 타고 오른 누노비키 허브원. 붉은 단풍과 고베항 전망, 라벤더 아이스크림, 그리고 네 사람의 커다란 하트까지.",
-      "cover_image": "./assets/cinema_web/C034_Day2_017.webp",
+      "cover_image": "./assets/cinema_web/R034_Day2_017.webp",
       "photo_count": 23,
       "photos": [
         {
@@ -1922,8 +1922,8 @@
           "orig_width": 4284,
           "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C020_Day2_003.webp",
-          "hd_image_path": "./assets/cinema_hd/C020_Day2_003.jpg"
+          "image_path": "./assets/cinema_web/R020_Day2_003.webp",
+          "hd_image_path": "./assets/cinema_hd/R020_Day2_003.jpg"
         },
         {
           "id": "Day2_004",
@@ -1968,8 +1968,8 @@
           "orig_width": 4284,
           "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C022_Day2_005.webp",
-          "hd_image_path": "./assets/cinema_hd/C022_Day2_005.jpg"
+          "image_path": "./assets/cinema_web/R022_Day2_005.webp",
+          "hd_image_path": "./assets/cinema_hd/R022_Day2_005.jpg"
         },
         {
           "id": "Day2_006",
@@ -2015,8 +2015,8 @@
           "orig_width": 5712,
           "orig_height": 4284,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C024_Day2_007.webp",
-          "hd_image_path": "./assets/cinema_hd/C024_Day2_007.jpg"
+          "image_path": "./assets/cinema_web/R024_Day2_007.webp",
+          "hd_image_path": "./assets/cinema_hd/R024_Day2_007.jpg"
         },
         {
           "id": "Day2_008",
@@ -2040,8 +2040,8 @@
           "orig_width": 5712,
           "orig_height": 4284,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C025_Day2_008.webp",
-          "hd_image_path": "./assets/cinema_hd/C025_Day2_008.jpg"
+          "image_path": "./assets/cinema_web/R025_Day2_008.webp",
+          "hd_image_path": "./assets/cinema_hd/R025_Day2_008.jpg"
         },
         {
           "id": "Day2_009",
@@ -2065,8 +2065,8 @@
           "orig_width": 5712,
           "orig_height": 4284,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C026_Day2_009.webp",
-          "hd_image_path": "./assets/cinema_hd/C026_Day2_009.jpg"
+          "image_path": "./assets/cinema_web/R026_Day2_009.webp",
+          "hd_image_path": "./assets/cinema_hd/R026_Day2_009.jpg"
         },
         {
           "id": "Day2_010",
@@ -2091,8 +2091,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C027_Day2_010.webp",
-          "hd_image_path": "./assets/cinema_hd/C027_Day2_010.jpg"
+          "image_path": "./assets/cinema_web/R027_Day2_010.webp",
+          "hd_image_path": "./assets/cinema_hd/R027_Day2_010.jpg"
         },
         {
           "id": "Day2_011",
@@ -2118,8 +2118,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C028_Day2_011.webp",
-          "hd_image_path": "./assets/cinema_hd/C028_Day2_011.jpg"
+          "image_path": "./assets/cinema_web/R028_Day2_011.webp",
+          "hd_image_path": "./assets/cinema_hd/R028_Day2_011.jpg"
         },
         {
           "id": "Day2_012",
@@ -2142,8 +2142,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C029_Day2_012.webp",
-          "hd_image_path": "./assets/cinema_hd/C029_Day2_012.jpg"
+          "image_path": "./assets/cinema_web/R029_Day2_012.webp",
+          "hd_image_path": "./assets/cinema_hd/R029_Day2_012.jpg"
         },
         {
           "id": "Day2_013",
@@ -2166,8 +2166,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C030_Day2_013.webp",
-          "hd_image_path": "./assets/cinema_hd/C030_Day2_013.jpg"
+          "image_path": "./assets/cinema_web/R030_Day2_013.webp",
+          "hd_image_path": "./assets/cinema_hd/R030_Day2_013.jpg"
         },
         {
           "id": "Day2_014",
@@ -2190,8 +2190,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C031_Day2_014.webp",
-          "hd_image_path": "./assets/cinema_hd/C031_Day2_014.jpg"
+          "image_path": "./assets/cinema_web/R031_Day2_014.webp",
+          "hd_image_path": "./assets/cinema_hd/R031_Day2_014.jpg"
         },
         {
           "id": "Day2_015",
@@ -2217,8 +2217,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C032_Day2_015.webp",
-          "hd_image_path": "./assets/cinema_hd/C032_Day2_015.jpg"
+          "image_path": "./assets/cinema_web/R032_Day2_015.webp",
+          "hd_image_path": "./assets/cinema_hd/R032_Day2_015.jpg"
         },
         {
           "id": "Day2_016",
@@ -2244,8 +2244,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C033_Day2_016.webp",
-          "hd_image_path": "./assets/cinema_hd/C033_Day2_016.jpg"
+          "image_path": "./assets/cinema_web/R033_Day2_016.webp",
+          "hd_image_path": "./assets/cinema_hd/R033_Day2_016.jpg"
         },
         {
           "id": "Day2_017",
@@ -2271,8 +2271,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C034_Day2_017.webp",
-          "hd_image_path": "./assets/cinema_hd/C034_Day2_017.jpg"
+          "image_path": "./assets/cinema_web/R034_Day2_017.webp",
+          "hd_image_path": "./assets/cinema_hd/R034_Day2_017.jpg"
         },
         {
           "id": "Day2_018",
@@ -2340,8 +2340,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C037_Day2_020.webp",
-          "hd_image_path": "./assets/cinema_hd/C037_Day2_020.jpg"
+          "image_path": "./assets/cinema_web/R037_Day2_020.webp",
+          "hd_image_path": "./assets/cinema_hd/R037_Day2_020.jpg"
         },
         {
           "id": "Day2_021",
@@ -2388,8 +2388,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C039_Day2_022.webp",
-          "hd_image_path": "./assets/cinema_hd/C039_Day2_022.jpg"
+          "image_path": "./assets/cinema_web/R039_Day2_022.webp",
+          "hd_image_path": "./assets/cinema_hd/R039_Day2_022.jpg"
         },
         {
           "id": "Day2_023",
@@ -2457,8 +2457,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C041_Day2_024.webp",
-          "hd_image_path": "./assets/cinema_hd/C041_Day2_024.jpg"
+          "image_path": "./assets/cinema_web/R041_Day2_024.webp",
+          "hd_image_path": "./assets/cinema_hd/R041_Day2_024.jpg"
         },
         {
           "id": "Day2_025",
@@ -2483,8 +2483,8 @@
           "orig_width": 5712,
           "orig_height": 4284,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C042_Day2_025.webp",
-          "hd_image_path": "./assets/cinema_hd/C042_Day2_025.jpg"
+          "image_path": "./assets/cinema_web/R042_Day2_025.webp",
+          "hd_image_path": "./assets/cinema_hd/R042_Day2_025.jpg"
         },
         {
           "id": "Day2_026",
@@ -2683,8 +2683,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C051_Day2_034.webp",
-          "hd_image_path": "./assets/cinema_hd/C051_Day2_034.jpg"
+          "image_path": "./assets/cinema_web/R051_Day2_034.webp",
+          "hd_image_path": "./assets/cinema_hd/R051_Day2_034.jpg"
         }
       ]
     },
@@ -2704,7 +2704,7 @@
       "journey_desc": "독일 크리스마스 마켓과 대형 트리를 구경하고 공중정원 전망대에서 오사카 야경과 카페 담소",
       "subtitle": "크리스마스 불빛과 오사카 야경이 겹쳐진 반짝이는 밤",
       "summary": "활기찬 크리스마스 마켓과 대형 트리를 지나 올라간 공중정원. 오사카 야경보다 더 따뜻했던 두 선생님의 팔짱과 네 식구의 웃음.",
-      "cover_image": "./assets/cinema_web/C062_Day2_045.webp",
+      "cover_image": "./assets/cinema_web/R062_Day2_045.webp",
       "photo_count": 32,
       "photos": [
         {
@@ -2751,8 +2751,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C053_Day2_036.webp",
-          "hd_image_path": "./assets/cinema_hd/C053_Day2_036.jpg"
+          "image_path": "./assets/cinema_web/R053_Day2_036.webp",
+          "hd_image_path": "./assets/cinema_hd/R053_Day2_036.jpg"
         },
         {
           "id": "Day2_037",
@@ -2866,8 +2866,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C058_Day2_041.webp",
-          "hd_image_path": "./assets/cinema_hd/C058_Day2_041.jpg"
+          "image_path": "./assets/cinema_web/R058_Day2_041.webp",
+          "hd_image_path": "./assets/cinema_hd/R058_Day2_041.jpg"
         },
         {
           "id": "Day2_042",
@@ -2893,8 +2893,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C059_Day2_042.webp",
-          "hd_image_path": "./assets/cinema_hd/C059_Day2_042.jpg"
+          "image_path": "./assets/cinema_web/R059_Day2_042.webp",
+          "hd_image_path": "./assets/cinema_hd/R059_Day2_042.jpg"
         },
         {
           "id": "Day2_043",
@@ -2918,8 +2918,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C060_Day2_043.webp",
-          "hd_image_path": "./assets/cinema_hd/C060_Day2_043.jpg"
+          "image_path": "./assets/cinema_web/R060_Day2_043.webp",
+          "hd_image_path": "./assets/cinema_hd/R060_Day2_043.jpg"
         },
         {
           "id": "Day2_044",
@@ -2943,8 +2943,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C061_Day2_044.webp",
-          "hd_image_path": "./assets/cinema_hd/C061_Day2_044.jpg"
+          "image_path": "./assets/cinema_web/R061_Day2_044.webp",
+          "hd_image_path": "./assets/cinema_hd/R061_Day2_044.jpg"
         },
         {
           "id": "Day2_045",
@@ -2968,8 +2968,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C062_Day2_045.webp",
-          "hd_image_path": "./assets/cinema_hd/C062_Day2_045.jpg"
+          "image_path": "./assets/cinema_web/R062_Day2_045.webp",
+          "hd_image_path": "./assets/cinema_hd/R062_Day2_045.jpg"
         },
         {
           "id": "Day2_046",
@@ -2993,8 +2993,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C063_Day2_046.webp",
-          "hd_image_path": "./assets/cinema_hd/C063_Day2_046.jpg"
+          "image_path": "./assets/cinema_web/R063_Day2_046.webp",
+          "hd_image_path": "./assets/cinema_hd/R063_Day2_046.jpg"
         },
         {
           "id": "Day2_047",
@@ -3018,8 +3018,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C064_Day2_047.webp",
-          "hd_image_path": "./assets/cinema_hd/C064_Day2_047.jpg"
+          "image_path": "./assets/cinema_web/R064_Day2_047.webp",
+          "hd_image_path": "./assets/cinema_hd/R064_Day2_047.jpg"
         },
         {
           "id": "Day2_048",
@@ -3043,8 +3043,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C065_Day2_048.webp",
-          "hd_image_path": "./assets/cinema_hd/C065_Day2_048.jpg"
+          "image_path": "./assets/cinema_web/R065_Day2_048.webp",
+          "hd_image_path": "./assets/cinema_hd/R065_Day2_048.jpg"
         },
         {
           "id": "Day2_049",
@@ -3067,8 +3067,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C066_Day2_049.webp",
-          "hd_image_path": "./assets/cinema_hd/C066_Day2_049.jpg"
+          "image_path": "./assets/cinema_web/R066_Day2_049.webp",
+          "hd_image_path": "./assets/cinema_hd/R066_Day2_049.jpg"
         },
         {
           "id": "Day2_050",
@@ -3091,8 +3091,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C067_Day2_050.webp",
-          "hd_image_path": "./assets/cinema_hd/C067_Day2_050.jpg"
+          "image_path": "./assets/cinema_web/R067_Day2_050.webp",
+          "hd_image_path": "./assets/cinema_hd/R067_Day2_050.jpg"
         },
         {
           "id": "Day2_051",
@@ -3115,8 +3115,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C068_Day2_051.webp",
-          "hd_image_path": "./assets/cinema_hd/C068_Day2_051.jpg"
+          "image_path": "./assets/cinema_web/R068_Day2_051.webp",
+          "hd_image_path": "./assets/cinema_hd/R068_Day2_051.jpg"
         },
         {
           "id": "Day2_052",
@@ -3140,8 +3140,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C069_Day2_052.webp",
-          "hd_image_path": "./assets/cinema_hd/C069_Day2_052.jpg"
+          "image_path": "./assets/cinema_web/R069_Day2_052.webp",
+          "hd_image_path": "./assets/cinema_hd/R069_Day2_052.jpg"
         },
         {
           "id": "Day2_053",
@@ -3164,8 +3164,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C070_Day2_053.webp",
-          "hd_image_path": "./assets/cinema_hd/C070_Day2_053.jpg"
+          "image_path": "./assets/cinema_web/R070_Day2_053.webp",
+          "hd_image_path": "./assets/cinema_hd/R070_Day2_053.jpg"
         },
         {
           "id": "Day2_054",
@@ -3188,8 +3188,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C071_Day2_054.webp",
-          "hd_image_path": "./assets/cinema_hd/C071_Day2_054.jpg"
+          "image_path": "./assets/cinema_web/R071_Day2_054.webp",
+          "hd_image_path": "./assets/cinema_hd/R071_Day2_054.jpg"
         },
         {
           "id": "Day2_055",
@@ -3212,8 +3212,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C072_Day2_055.webp",
-          "hd_image_path": "./assets/cinema_hd/C072_Day2_055.jpg"
+          "image_path": "./assets/cinema_web/R072_Day2_055.webp",
+          "hd_image_path": "./assets/cinema_hd/R072_Day2_055.jpg"
         },
         {
           "id": "Day2_056",
@@ -3236,8 +3236,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C073_Day2_056.webp",
-          "hd_image_path": "./assets/cinema_hd/C073_Day2_056.jpg"
+          "image_path": "./assets/cinema_web/R073_Day2_056.webp",
+          "hd_image_path": "./assets/cinema_hd/R073_Day2_056.jpg"
         },
         {
           "id": "Day2_057",
@@ -3260,8 +3260,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C074_Day2_057.webp",
-          "hd_image_path": "./assets/cinema_hd/C074_Day2_057.jpg"
+          "image_path": "./assets/cinema_web/R074_Day2_057.webp",
+          "hd_image_path": "./assets/cinema_hd/R074_Day2_057.jpg"
         },
         {
           "id": "Day2_058",
@@ -3284,8 +3284,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C075_Day2_058.webp",
-          "hd_image_path": "./assets/cinema_hd/C075_Day2_058.jpg"
+          "image_path": "./assets/cinema_web/R075_Day2_058.webp",
+          "hd_image_path": "./assets/cinema_hd/R075_Day2_058.jpg"
         },
         {
           "id": "Day2_059",
@@ -3308,8 +3308,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C076_Day2_059.webp",
-          "hd_image_path": "./assets/cinema_hd/C076_Day2_059.jpg"
+          "image_path": "./assets/cinema_web/R076_Day2_059.webp",
+          "hd_image_path": "./assets/cinema_hd/R076_Day2_059.jpg"
         },
         {
           "id": "Day2_060",
@@ -3356,8 +3356,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C078_Day2_061.webp",
-          "hd_image_path": "./assets/cinema_hd/C078_Day2_061.jpg"
+          "image_path": "./assets/cinema_web/R078_Day2_061.webp",
+          "hd_image_path": "./assets/cinema_hd/R078_Day2_061.jpg"
         },
         {
           "id": "Day2_062",
@@ -3381,8 +3381,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C079_Day2_062.webp",
-          "hd_image_path": "./assets/cinema_hd/C079_Day2_062.jpg"
+          "image_path": "./assets/cinema_web/R079_Day2_062.webp",
+          "hd_image_path": "./assets/cinema_hd/R079_Day2_062.jpg"
         },
         {
           "id": "Day2_063",
@@ -3405,8 +3405,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C080_Day2_063.webp",
-          "hd_image_path": "./assets/cinema_hd/C080_Day2_063.jpg"
+          "image_path": "./assets/cinema_web/R080_Day2_063.webp",
+          "hd_image_path": "./assets/cinema_hd/R080_Day2_063.jpg"
         },
         {
           "id": "Day2_064",
@@ -3429,8 +3429,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C081_Day2_064.webp",
-          "hd_image_path": "./assets/cinema_hd/C081_Day2_064.jpg"
+          "image_path": "./assets/cinema_web/R081_Day2_064.webp",
+          "hd_image_path": "./assets/cinema_hd/R081_Day2_064.jpg"
         },
         {
           "id": "Day2_065",
@@ -3476,8 +3476,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C083_Day2_066.webp",
-          "hd_image_path": "./assets/cinema_hd/C083_Day2_066.jpg"
+          "image_path": "./assets/cinema_web/R083_Day2_066.webp",
+          "hd_image_path": "./assets/cinema_hd/R083_Day2_066.jpg"
         }
       ]
     },
@@ -3497,7 +3497,7 @@
       "journey_desc": "옛 일본 골목 타키미코지에서 장어덮밥과 일본 정식 만찬 후 일루미네이션 거리를 지나 숙소 복귀",
       "subtitle": "옛 정취 가득한 골목에서 나눈 따끈한 장어덮밥 저녁",
       "summary": "스카이빌딩 지하 타키미코지 골목에서 윤기 도는 우나주와 정갈한 일본 정식으로 배를 채우고 반짝이는 밤거리를 지나 숙소로 돌아왔다.",
-      "cover_image": "./assets/cinema_web/C088_Day2_071.webp",
+      "cover_image": "./assets/cinema_web/R088_Day2_071.webp",
       "photo_count": 8,
       "photos": [
         {
@@ -3523,8 +3523,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C084_Day2_067.webp",
-          "hd_image_path": "./assets/cinema_hd/C084_Day2_067.jpg"
+          "image_path": "./assets/cinema_web/R084_Day2_067.webp",
+          "hd_image_path": "./assets/cinema_hd/R084_Day2_067.jpg"
         },
         {
           "id": "Day2_068",
@@ -3615,8 +3615,8 @@
           "orig_width": 5712,
           "orig_height": 4284,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C088_Day2_071.webp",
-          "hd_image_path": "./assets/cinema_hd/C088_Day2_071.jpg"
+          "image_path": "./assets/cinema_web/R088_Day2_071.webp",
+          "hd_image_path": "./assets/cinema_hd/R088_Day2_071.jpg"
         },
         {
           "id": "Day2_072",
@@ -3641,8 +3641,8 @@
           "orig_width": 5712,
           "orig_height": 4284,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C089_Day2_072.webp",
-          "hd_image_path": "./assets/cinema_hd/C089_Day2_072.jpg"
+          "image_path": "./assets/cinema_web/R089_Day2_072.webp",
+          "hd_image_path": "./assets/cinema_hd/R089_Day2_072.jpg"
         },
         {
           "id": "Day2_073",
@@ -3706,7 +3706,7 @@
       "journey_desc": "아침 조식과 하트 라떼 뒤 오사카성으로 이동, 천수각과 노란 단풍 해자 길을 따라 여유로운 산책",
       "subtitle": "향긋한 아침 라떼로 시작해 늦가을 오사카성을 거닐다",
       "summary": "하트 라떼아트로 아침을 깨우고 찾아간 오사카성. 천수각과 노란 단풍 해자 앞에서 네 사람 각자의 개성 넘치는 인생샷을 남겼다.",
-      "cover_image": "./assets/cinema_web/C118_Day3_027.webp",
+      "cover_image": "./assets/cinema_web/R118_Day3_027.webp",
       "photo_count": 31,
       "photos": [
         {
@@ -3775,8 +3775,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C094_Day3_003.webp",
-          "hd_image_path": "./assets/cinema_hd/C094_Day3_003.jpg"
+          "image_path": "./assets/cinema_web/R094_Day3_003.webp",
+          "hd_image_path": "./assets/cinema_hd/R094_Day3_003.jpg"
         },
         {
           "id": "Day3_004",
@@ -3801,8 +3801,8 @@
           "orig_width": 3840,
           "orig_height": 2160,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C095_Day3_004.webp",
-          "hd_image_path": "./assets/cinema_hd/C095_Day3_004.jpg"
+          "image_path": "./assets/cinema_web/R095_Day3_004.webp",
+          "hd_image_path": "./assets/cinema_hd/R095_Day3_004.jpg"
         },
         {
           "id": "Day3_005",
@@ -3847,8 +3847,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C097_Day3_006.webp",
-          "hd_image_path": "./assets/cinema_hd/C097_Day3_006.jpg"
+          "image_path": "./assets/cinema_web/R097_Day3_006.webp",
+          "hd_image_path": "./assets/cinema_hd/R097_Day3_006.jpg"
         },
         {
           "id": "Day3_007",
@@ -3871,8 +3871,8 @@
           "orig_width": 2644,
           "orig_height": 3520,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C098_Day3_007.webp",
-          "hd_image_path": "./assets/cinema_hd/C098_Day3_007.jpg"
+          "image_path": "./assets/cinema_web/R098_Day3_007.webp",
+          "hd_image_path": "./assets/cinema_hd/R098_Day3_007.jpg"
         },
         {
           "id": "Day3_008",
@@ -3895,8 +3895,8 @@
           "orig_width": 2644,
           "orig_height": 3520,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C099_Day3_008.webp",
-          "hd_image_path": "./assets/cinema_hd/C099_Day3_008.jpg"
+          "image_path": "./assets/cinema_web/R099_Day3_008.webp",
+          "hd_image_path": "./assets/cinema_hd/R099_Day3_008.jpg"
         },
         {
           "id": "Day3_009",
@@ -3919,8 +3919,8 @@
           "orig_width": 2644,
           "orig_height": 3520,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C100_Day3_009.webp",
-          "hd_image_path": "./assets/cinema_hd/C100_Day3_009.jpg"
+          "image_path": "./assets/cinema_web/R100_Day3_009.webp",
+          "hd_image_path": "./assets/cinema_hd/R100_Day3_009.jpg"
         },
         {
           "id": "Day3_010",
@@ -3943,8 +3943,8 @@
           "orig_width": 2644,
           "orig_height": 3520,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C101_Day3_010.webp",
-          "hd_image_path": "./assets/cinema_hd/C101_Day3_010.jpg"
+          "image_path": "./assets/cinema_web/R101_Day3_010.webp",
+          "hd_image_path": "./assets/cinema_hd/R101_Day3_010.jpg"
         },
         {
           "id": "Day3_011",
@@ -3967,8 +3967,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C102_Day3_011.webp",
-          "hd_image_path": "./assets/cinema_hd/C102_Day3_011.jpg"
+          "image_path": "./assets/cinema_web/R102_Day3_011.webp",
+          "hd_image_path": "./assets/cinema_hd/R102_Day3_011.jpg"
         },
         {
           "id": "Day3_012",
@@ -3991,8 +3991,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C103_Day3_012.webp",
-          "hd_image_path": "./assets/cinema_hd/C103_Day3_012.jpg"
+          "image_path": "./assets/cinema_web/R103_Day3_012.webp",
+          "hd_image_path": "./assets/cinema_hd/R103_Day3_012.jpg"
         },
         {
           "id": "Day3_013",
@@ -4015,8 +4015,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C104_Day3_013.webp",
-          "hd_image_path": "./assets/cinema_hd/C104_Day3_013.jpg"
+          "image_path": "./assets/cinema_web/R104_Day3_013.webp",
+          "hd_image_path": "./assets/cinema_hd/R104_Day3_013.jpg"
         },
         {
           "id": "Day3_014",
@@ -4039,8 +4039,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C105_Day3_014.webp",
-          "hd_image_path": "./assets/cinema_hd/C105_Day3_014.jpg"
+          "image_path": "./assets/cinema_web/R105_Day3_014.webp",
+          "hd_image_path": "./assets/cinema_hd/R105_Day3_014.jpg"
         },
         {
           "id": "Day3_015",
@@ -4063,8 +4063,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C106_Day3_015.webp",
-          "hd_image_path": "./assets/cinema_hd/C106_Day3_015.jpg"
+          "image_path": "./assets/cinema_web/R106_Day3_015.webp",
+          "hd_image_path": "./assets/cinema_hd/R106_Day3_015.jpg"
         },
         {
           "id": "Day3_016",
@@ -4087,8 +4087,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C107_Day3_016.webp",
-          "hd_image_path": "./assets/cinema_hd/C107_Day3_016.jpg"
+          "image_path": "./assets/cinema_web/R107_Day3_016.webp",
+          "hd_image_path": "./assets/cinema_hd/R107_Day3_016.jpg"
         },
         {
           "id": "Day3_017",
@@ -4111,8 +4111,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C108_Day3_017.webp",
-          "hd_image_path": "./assets/cinema_hd/C108_Day3_017.jpg"
+          "image_path": "./assets/cinema_web/R108_Day3_017.webp",
+          "hd_image_path": "./assets/cinema_hd/R108_Day3_017.jpg"
         },
         {
           "id": "Day3_018",
@@ -4135,8 +4135,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C109_Day3_018.webp",
-          "hd_image_path": "./assets/cinema_hd/C109_Day3_018.jpg"
+          "image_path": "./assets/cinema_web/R109_Day3_018.webp",
+          "hd_image_path": "./assets/cinema_hd/R109_Day3_018.jpg"
         },
         {
           "id": "Day3_019",
@@ -4159,8 +4159,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C110_Day3_019.webp",
-          "hd_image_path": "./assets/cinema_hd/C110_Day3_019.jpg"
+          "image_path": "./assets/cinema_web/R110_Day3_019.webp",
+          "hd_image_path": "./assets/cinema_hd/R110_Day3_019.jpg"
         },
         {
           "id": "Day3_020",
@@ -4183,8 +4183,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C111_Day3_020.webp",
-          "hd_image_path": "./assets/cinema_hd/C111_Day3_020.jpg"
+          "image_path": "./assets/cinema_web/R111_Day3_020.webp",
+          "hd_image_path": "./assets/cinema_hd/R111_Day3_020.jpg"
         },
         {
           "id": "Day3_021",
@@ -4207,8 +4207,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C112_Day3_021.webp",
-          "hd_image_path": "./assets/cinema_hd/C112_Day3_021.jpg"
+          "image_path": "./assets/cinema_web/R112_Day3_021.webp",
+          "hd_image_path": "./assets/cinema_hd/R112_Day3_021.jpg"
         },
         {
           "id": "Day3_022",
@@ -4231,8 +4231,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C113_Day3_022.webp",
-          "hd_image_path": "./assets/cinema_hd/C113_Day3_022.jpg"
+          "image_path": "./assets/cinema_web/R113_Day3_022.webp",
+          "hd_image_path": "./assets/cinema_hd/R113_Day3_022.jpg"
         },
         {
           "id": "Day3_023",
@@ -4255,8 +4255,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C114_Day3_023.webp",
-          "hd_image_path": "./assets/cinema_hd/C114_Day3_023.jpg"
+          "image_path": "./assets/cinema_web/R114_Day3_023.webp",
+          "hd_image_path": "./assets/cinema_hd/R114_Day3_023.jpg"
         },
         {
           "id": "Day3_024",
@@ -4279,8 +4279,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C115_Day3_024.webp",
-          "hd_image_path": "./assets/cinema_hd/C115_Day3_024.jpg"
+          "image_path": "./assets/cinema_web/R115_Day3_024.webp",
+          "hd_image_path": "./assets/cinema_hd/R115_Day3_024.jpg"
         },
         {
           "id": "Day3_025",
@@ -4303,8 +4303,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C116_Day3_025.webp",
-          "hd_image_path": "./assets/cinema_hd/C116_Day3_025.jpg"
+          "image_path": "./assets/cinema_web/R116_Day3_025.webp",
+          "hd_image_path": "./assets/cinema_hd/R116_Day3_025.jpg"
         },
         {
           "id": "Day3_026",
@@ -4327,8 +4327,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C117_Day3_026.webp",
-          "hd_image_path": "./assets/cinema_hd/C117_Day3_026.jpg"
+          "image_path": "./assets/cinema_web/R117_Day3_026.webp",
+          "hd_image_path": "./assets/cinema_hd/R117_Day3_026.jpg"
         },
         {
           "id": "Day3_027",
@@ -4351,8 +4351,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C118_Day3_027.webp",
-          "hd_image_path": "./assets/cinema_hd/C118_Day3_027.jpg"
+          "image_path": "./assets/cinema_web/R118_Day3_027.webp",
+          "hd_image_path": "./assets/cinema_hd/R118_Day3_027.jpg"
         },
         {
           "id": "Day3_028",
@@ -4375,8 +4375,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C119_Day3_028.webp",
-          "hd_image_path": "./assets/cinema_hd/C119_Day3_028.jpg"
+          "image_path": "./assets/cinema_web/R119_Day3_028.webp",
+          "hd_image_path": "./assets/cinema_hd/R119_Day3_028.jpg"
         },
         {
           "id": "Day3_029",
@@ -4399,8 +4399,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C120_Day3_029.webp",
-          "hd_image_path": "./assets/cinema_hd/C120_Day3_029.jpg"
+          "image_path": "./assets/cinema_web/R120_Day3_029.webp",
+          "hd_image_path": "./assets/cinema_hd/R120_Day3_029.jpg"
         },
         {
           "id": "Day3_030",
@@ -4423,8 +4423,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C121_Day3_030.webp",
-          "hd_image_path": "./assets/cinema_hd/C121_Day3_030.jpg"
+          "image_path": "./assets/cinema_web/R121_Day3_030.webp",
+          "hd_image_path": "./assets/cinema_hd/R121_Day3_030.jpg"
         },
         {
           "id": "Day3_031",
@@ -4447,8 +4447,8 @@
           "orig_width": 3520,
           "orig_height": 2644,
           "orientation": "landscape",
-          "image_path": "./assets/cinema_web/C122_Day3_031.webp",
-          "hd_image_path": "./assets/cinema_hd/C122_Day3_031.jpg"
+          "image_path": "./assets/cinema_web/R122_Day3_031.webp",
+          "hd_image_path": "./assets/cinema_hd/R122_Day3_031.jpg"
         }
       ]
     },
@@ -4646,8 +4646,8 @@
           "orig_width": 4284,
           "orig_height": 5712,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C130_Day3_039.webp",
-          "hd_image_path": "./assets/cinema_hd/C130_Day3_039.jpg"
+          "image_path": "./assets/cinema_web/R130_Day3_039.webp",
+          "hd_image_path": "./assets/cinema_hd/R130_Day3_039.jpg"
         }
       ]
     },
@@ -4667,7 +4667,7 @@
       "journey_desc": "고층 야경 라운지에서 현민이·정민이의 오붓한 시간과 한큐백화점 황금 크리스마스 리본 감상",
       "subtitle": "화려한 오사카의 마지막 밤, 두 남매의 건배와 황금빛 리본",
       "summary": "고층 창밖 도심 야경을 배경으로 현민이와 정민이가 함께한 여유로운 밤, 그리고 한큐백화점의 초대형 황금 크리스마스 리본.",
-      "cover_image": "./assets/cinema_web/C132_Day3_041.webp",
+      "cover_image": "./assets/cinema_web/R132_Day3_041.webp",
       "photo_count": 3,
       "photos": [
         {
@@ -4714,8 +4714,8 @@
           "orig_width": 3000,
           "orig_height": 4000,
           "orientation": "portrait",
-          "image_path": "./assets/cinema_web/C132_Day3_041.webp",
-          "hd_image_path": "./assets/cinema_hd/C132_Day3_041.jpg"
+          "image_path": "./assets/cinema_web/R132_Day3_041.webp",
+          "hd_image_path": "./assets/cinema_hd/R132_Day3_041.jpg"
         },
         {
           "id": "Day3_042",
@@ -4964,8 +4964,8 @@
       "orig_width": 4284,
       "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C004_Day1_004.webp",
-      "hd_image_path": "./assets/cinema_hd/C004_Day1_004.jpg"
+      "image_path": "./assets/cinema_web/R004_Day1_004.webp",
+      "hd_image_path": "./assets/cinema_hd/R004_Day1_004.jpg"
     },
     {
       "id": "Day1_005",
@@ -5034,8 +5034,8 @@
       "orig_width": 4284,
       "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C007_Day1_007.webp",
-      "hd_image_path": "./assets/cinema_hd/C007_Day1_007.jpg"
+      "image_path": "./assets/cinema_web/R007_Day1_007.webp",
+      "hd_image_path": "./assets/cinema_hd/R007_Day1_007.jpg"
     },
     {
       "id": "Day1_008",
@@ -5059,8 +5059,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C008_Day1_008.webp",
-      "hd_image_path": "./assets/cinema_hd/C008_Day1_008.jpg"
+      "image_path": "./assets/cinema_web/R008_Day1_008.webp",
+      "hd_image_path": "./assets/cinema_hd/R008_Day1_008.jpg"
     },
     {
       "id": "Day1_009",
@@ -5083,8 +5083,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C009_Day1_009.webp",
-      "hd_image_path": "./assets/cinema_hd/C009_Day1_009.jpg"
+      "image_path": "./assets/cinema_web/R009_Day1_009.webp",
+      "hd_image_path": "./assets/cinema_hd/R009_Day1_009.jpg"
     },
     {
       "id": "Day1_010",
@@ -5107,8 +5107,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C010_Day1_010.webp",
-      "hd_image_path": "./assets/cinema_hd/C010_Day1_010.jpg"
+      "image_path": "./assets/cinema_web/R010_Day1_010.webp",
+      "hd_image_path": "./assets/cinema_hd/R010_Day1_010.jpg"
     },
     {
       "id": "Day1_011",
@@ -5131,8 +5131,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C011_Day1_011.webp",
-      "hd_image_path": "./assets/cinema_hd/C011_Day1_011.jpg"
+      "image_path": "./assets/cinema_web/R011_Day1_011.webp",
+      "hd_image_path": "./assets/cinema_hd/R011_Day1_011.jpg"
     },
     {
       "id": "Day1_012",
@@ -5155,8 +5155,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C012_Day1_012.webp",
-      "hd_image_path": "./assets/cinema_hd/C012_Day1_012.jpg"
+      "image_path": "./assets/cinema_web/R012_Day1_012.webp",
+      "hd_image_path": "./assets/cinema_hd/R012_Day1_012.jpg"
     },
     {
       "id": "Day1_013",
@@ -5179,8 +5179,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C013_Day1_013.webp",
-      "hd_image_path": "./assets/cinema_hd/C013_Day1_013.jpg"
+      "image_path": "./assets/cinema_web/R013_Day1_013.webp",
+      "hd_image_path": "./assets/cinema_hd/R013_Day1_013.jpg"
     },
     {
       "id": "Day1_014",
@@ -5203,8 +5203,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C014_Day1_014.webp",
-      "hd_image_path": "./assets/cinema_hd/C014_Day1_014.jpg"
+      "image_path": "./assets/cinema_web/R014_Day1_014.webp",
+      "hd_image_path": "./assets/cinema_hd/R014_Day1_014.jpg"
     },
     {
       "id": "Day1_015",
@@ -5339,8 +5339,8 @@
       "orig_width": 4284,
       "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C020_Day2_003.webp",
-      "hd_image_path": "./assets/cinema_hd/C020_Day2_003.jpg"
+      "image_path": "./assets/cinema_web/R020_Day2_003.webp",
+      "hd_image_path": "./assets/cinema_hd/R020_Day2_003.jpg"
     },
     {
       "id": "Day2_004",
@@ -5385,8 +5385,8 @@
       "orig_width": 4284,
       "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C022_Day2_005.webp",
-      "hd_image_path": "./assets/cinema_hd/C022_Day2_005.jpg"
+      "image_path": "./assets/cinema_web/R022_Day2_005.webp",
+      "hd_image_path": "./assets/cinema_hd/R022_Day2_005.jpg"
     },
     {
       "id": "Day2_006",
@@ -5432,8 +5432,8 @@
       "orig_width": 5712,
       "orig_height": 4284,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C024_Day2_007.webp",
-      "hd_image_path": "./assets/cinema_hd/C024_Day2_007.jpg"
+      "image_path": "./assets/cinema_web/R024_Day2_007.webp",
+      "hd_image_path": "./assets/cinema_hd/R024_Day2_007.jpg"
     },
     {
       "id": "Day2_008",
@@ -5457,8 +5457,8 @@
       "orig_width": 5712,
       "orig_height": 4284,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C025_Day2_008.webp",
-      "hd_image_path": "./assets/cinema_hd/C025_Day2_008.jpg"
+      "image_path": "./assets/cinema_web/R025_Day2_008.webp",
+      "hd_image_path": "./assets/cinema_hd/R025_Day2_008.jpg"
     },
     {
       "id": "Day2_009",
@@ -5482,8 +5482,8 @@
       "orig_width": 5712,
       "orig_height": 4284,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C026_Day2_009.webp",
-      "hd_image_path": "./assets/cinema_hd/C026_Day2_009.jpg"
+      "image_path": "./assets/cinema_web/R026_Day2_009.webp",
+      "hd_image_path": "./assets/cinema_hd/R026_Day2_009.jpg"
     },
     {
       "id": "Day2_010",
@@ -5508,8 +5508,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C027_Day2_010.webp",
-      "hd_image_path": "./assets/cinema_hd/C027_Day2_010.jpg"
+      "image_path": "./assets/cinema_web/R027_Day2_010.webp",
+      "hd_image_path": "./assets/cinema_hd/R027_Day2_010.jpg"
     },
     {
       "id": "Day2_011",
@@ -5535,8 +5535,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C028_Day2_011.webp",
-      "hd_image_path": "./assets/cinema_hd/C028_Day2_011.jpg"
+      "image_path": "./assets/cinema_web/R028_Day2_011.webp",
+      "hd_image_path": "./assets/cinema_hd/R028_Day2_011.jpg"
     },
     {
       "id": "Day2_012",
@@ -5559,8 +5559,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C029_Day2_012.webp",
-      "hd_image_path": "./assets/cinema_hd/C029_Day2_012.jpg"
+      "image_path": "./assets/cinema_web/R029_Day2_012.webp",
+      "hd_image_path": "./assets/cinema_hd/R029_Day2_012.jpg"
     },
     {
       "id": "Day2_013",
@@ -5583,8 +5583,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C030_Day2_013.webp",
-      "hd_image_path": "./assets/cinema_hd/C030_Day2_013.jpg"
+      "image_path": "./assets/cinema_web/R030_Day2_013.webp",
+      "hd_image_path": "./assets/cinema_hd/R030_Day2_013.jpg"
     },
     {
       "id": "Day2_014",
@@ -5607,8 +5607,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C031_Day2_014.webp",
-      "hd_image_path": "./assets/cinema_hd/C031_Day2_014.jpg"
+      "image_path": "./assets/cinema_web/R031_Day2_014.webp",
+      "hd_image_path": "./assets/cinema_hd/R031_Day2_014.jpg"
     },
     {
       "id": "Day2_015",
@@ -5634,8 +5634,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C032_Day2_015.webp",
-      "hd_image_path": "./assets/cinema_hd/C032_Day2_015.jpg"
+      "image_path": "./assets/cinema_web/R032_Day2_015.webp",
+      "hd_image_path": "./assets/cinema_hd/R032_Day2_015.jpg"
     },
     {
       "id": "Day2_016",
@@ -5661,8 +5661,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C033_Day2_016.webp",
-      "hd_image_path": "./assets/cinema_hd/C033_Day2_016.jpg"
+      "image_path": "./assets/cinema_web/R033_Day2_016.webp",
+      "hd_image_path": "./assets/cinema_hd/R033_Day2_016.jpg"
     },
     {
       "id": "Day2_017",
@@ -5688,8 +5688,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C034_Day2_017.webp",
-      "hd_image_path": "./assets/cinema_hd/C034_Day2_017.jpg"
+      "image_path": "./assets/cinema_web/R034_Day2_017.webp",
+      "hd_image_path": "./assets/cinema_hd/R034_Day2_017.jpg"
     },
     {
       "id": "Day2_018",
@@ -5757,8 +5757,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C037_Day2_020.webp",
-      "hd_image_path": "./assets/cinema_hd/C037_Day2_020.jpg"
+      "image_path": "./assets/cinema_web/R037_Day2_020.webp",
+      "hd_image_path": "./assets/cinema_hd/R037_Day2_020.jpg"
     },
     {
       "id": "Day2_021",
@@ -5805,8 +5805,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C039_Day2_022.webp",
-      "hd_image_path": "./assets/cinema_hd/C039_Day2_022.jpg"
+      "image_path": "./assets/cinema_web/R039_Day2_022.webp",
+      "hd_image_path": "./assets/cinema_hd/R039_Day2_022.jpg"
     },
     {
       "id": "Day2_023",
@@ -5853,8 +5853,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C041_Day2_024.webp",
-      "hd_image_path": "./assets/cinema_hd/C041_Day2_024.jpg"
+      "image_path": "./assets/cinema_web/R041_Day2_024.webp",
+      "hd_image_path": "./assets/cinema_hd/R041_Day2_024.jpg"
     },
     {
       "id": "Day2_025",
@@ -5879,8 +5879,8 @@
       "orig_width": 5712,
       "orig_height": 4284,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C042_Day2_025.webp",
-      "hd_image_path": "./assets/cinema_hd/C042_Day2_025.jpg"
+      "image_path": "./assets/cinema_web/R042_Day2_025.webp",
+      "hd_image_path": "./assets/cinema_hd/R042_Day2_025.jpg"
     },
     {
       "id": "Day2_026",
@@ -6079,8 +6079,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C051_Day2_034.webp",
-      "hd_image_path": "./assets/cinema_hd/C051_Day2_034.jpg"
+      "image_path": "./assets/cinema_web/R051_Day2_034.webp",
+      "hd_image_path": "./assets/cinema_hd/R051_Day2_034.jpg"
     },
     {
       "id": "Day2_035",
@@ -6126,8 +6126,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C053_Day2_036.webp",
-      "hd_image_path": "./assets/cinema_hd/C053_Day2_036.jpg"
+      "image_path": "./assets/cinema_web/R053_Day2_036.webp",
+      "hd_image_path": "./assets/cinema_hd/R053_Day2_036.jpg"
     },
     {
       "id": "Day2_037",
@@ -6241,8 +6241,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C058_Day2_041.webp",
-      "hd_image_path": "./assets/cinema_hd/C058_Day2_041.jpg"
+      "image_path": "./assets/cinema_web/R058_Day2_041.webp",
+      "hd_image_path": "./assets/cinema_hd/R058_Day2_041.jpg"
     },
     {
       "id": "Day2_042",
@@ -6268,8 +6268,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C059_Day2_042.webp",
-      "hd_image_path": "./assets/cinema_hd/C059_Day2_042.jpg"
+      "image_path": "./assets/cinema_web/R059_Day2_042.webp",
+      "hd_image_path": "./assets/cinema_hd/R059_Day2_042.jpg"
     },
     {
       "id": "Day2_043",
@@ -6293,8 +6293,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C060_Day2_043.webp",
-      "hd_image_path": "./assets/cinema_hd/C060_Day2_043.jpg"
+      "image_path": "./assets/cinema_web/R060_Day2_043.webp",
+      "hd_image_path": "./assets/cinema_hd/R060_Day2_043.jpg"
     },
     {
       "id": "Day2_044",
@@ -6318,8 +6318,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C061_Day2_044.webp",
-      "hd_image_path": "./assets/cinema_hd/C061_Day2_044.jpg"
+      "image_path": "./assets/cinema_web/R061_Day2_044.webp",
+      "hd_image_path": "./assets/cinema_hd/R061_Day2_044.jpg"
     },
     {
       "id": "Day2_045",
@@ -6343,8 +6343,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C062_Day2_045.webp",
-      "hd_image_path": "./assets/cinema_hd/C062_Day2_045.jpg"
+      "image_path": "./assets/cinema_web/R062_Day2_045.webp",
+      "hd_image_path": "./assets/cinema_hd/R062_Day2_045.jpg"
     },
     {
       "id": "Day2_046",
@@ -6368,8 +6368,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C063_Day2_046.webp",
-      "hd_image_path": "./assets/cinema_hd/C063_Day2_046.jpg"
+      "image_path": "./assets/cinema_web/R063_Day2_046.webp",
+      "hd_image_path": "./assets/cinema_hd/R063_Day2_046.jpg"
     },
     {
       "id": "Day2_047",
@@ -6393,8 +6393,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C064_Day2_047.webp",
-      "hd_image_path": "./assets/cinema_hd/C064_Day2_047.jpg"
+      "image_path": "./assets/cinema_web/R064_Day2_047.webp",
+      "hd_image_path": "./assets/cinema_hd/R064_Day2_047.jpg"
     },
     {
       "id": "Day2_048",
@@ -6418,8 +6418,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C065_Day2_048.webp",
-      "hd_image_path": "./assets/cinema_hd/C065_Day2_048.jpg"
+      "image_path": "./assets/cinema_web/R065_Day2_048.webp",
+      "hd_image_path": "./assets/cinema_hd/R065_Day2_048.jpg"
     },
     {
       "id": "Day2_049",
@@ -6442,8 +6442,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C066_Day2_049.webp",
-      "hd_image_path": "./assets/cinema_hd/C066_Day2_049.jpg"
+      "image_path": "./assets/cinema_web/R066_Day2_049.webp",
+      "hd_image_path": "./assets/cinema_hd/R066_Day2_049.jpg"
     },
     {
       "id": "Day2_050",
@@ -6466,8 +6466,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C067_Day2_050.webp",
-      "hd_image_path": "./assets/cinema_hd/C067_Day2_050.jpg"
+      "image_path": "./assets/cinema_web/R067_Day2_050.webp",
+      "hd_image_path": "./assets/cinema_hd/R067_Day2_050.jpg"
     },
     {
       "id": "Day2_051",
@@ -6490,8 +6490,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C068_Day2_051.webp",
-      "hd_image_path": "./assets/cinema_hd/C068_Day2_051.jpg"
+      "image_path": "./assets/cinema_web/R068_Day2_051.webp",
+      "hd_image_path": "./assets/cinema_hd/R068_Day2_051.jpg"
     },
     {
       "id": "Day2_052",
@@ -6515,8 +6515,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C069_Day2_052.webp",
-      "hd_image_path": "./assets/cinema_hd/C069_Day2_052.jpg"
+      "image_path": "./assets/cinema_web/R069_Day2_052.webp",
+      "hd_image_path": "./assets/cinema_hd/R069_Day2_052.jpg"
     },
     {
       "id": "Day2_053",
@@ -6539,8 +6539,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C070_Day2_053.webp",
-      "hd_image_path": "./assets/cinema_hd/C070_Day2_053.jpg"
+      "image_path": "./assets/cinema_web/R070_Day2_053.webp",
+      "hd_image_path": "./assets/cinema_hd/R070_Day2_053.jpg"
     },
     {
       "id": "Day2_054",
@@ -6563,8 +6563,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C071_Day2_054.webp",
-      "hd_image_path": "./assets/cinema_hd/C071_Day2_054.jpg"
+      "image_path": "./assets/cinema_web/R071_Day2_054.webp",
+      "hd_image_path": "./assets/cinema_hd/R071_Day2_054.jpg"
     },
     {
       "id": "Day2_055",
@@ -6587,8 +6587,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C072_Day2_055.webp",
-      "hd_image_path": "./assets/cinema_hd/C072_Day2_055.jpg"
+      "image_path": "./assets/cinema_web/R072_Day2_055.webp",
+      "hd_image_path": "./assets/cinema_hd/R072_Day2_055.jpg"
     },
     {
       "id": "Day2_056",
@@ -6611,8 +6611,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C073_Day2_056.webp",
-      "hd_image_path": "./assets/cinema_hd/C073_Day2_056.jpg"
+      "image_path": "./assets/cinema_web/R073_Day2_056.webp",
+      "hd_image_path": "./assets/cinema_hd/R073_Day2_056.jpg"
     },
     {
       "id": "Day2_057",
@@ -6635,8 +6635,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C074_Day2_057.webp",
-      "hd_image_path": "./assets/cinema_hd/C074_Day2_057.jpg"
+      "image_path": "./assets/cinema_web/R074_Day2_057.webp",
+      "hd_image_path": "./assets/cinema_hd/R074_Day2_057.jpg"
     },
     {
       "id": "Day2_058",
@@ -6659,8 +6659,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C075_Day2_058.webp",
-      "hd_image_path": "./assets/cinema_hd/C075_Day2_058.jpg"
+      "image_path": "./assets/cinema_web/R075_Day2_058.webp",
+      "hd_image_path": "./assets/cinema_hd/R075_Day2_058.jpg"
     },
     {
       "id": "Day2_059",
@@ -6683,8 +6683,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C076_Day2_059.webp",
-      "hd_image_path": "./assets/cinema_hd/C076_Day2_059.jpg"
+      "image_path": "./assets/cinema_web/R076_Day2_059.webp",
+      "hd_image_path": "./assets/cinema_hd/R076_Day2_059.jpg"
     },
     {
       "id": "Day2_060",
@@ -6731,8 +6731,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C078_Day2_061.webp",
-      "hd_image_path": "./assets/cinema_hd/C078_Day2_061.jpg"
+      "image_path": "./assets/cinema_web/R078_Day2_061.webp",
+      "hd_image_path": "./assets/cinema_hd/R078_Day2_061.jpg"
     },
     {
       "id": "Day2_062",
@@ -6756,8 +6756,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C079_Day2_062.webp",
-      "hd_image_path": "./assets/cinema_hd/C079_Day2_062.jpg"
+      "image_path": "./assets/cinema_web/R079_Day2_062.webp",
+      "hd_image_path": "./assets/cinema_hd/R079_Day2_062.jpg"
     },
     {
       "id": "Day2_063",
@@ -6780,8 +6780,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C080_Day2_063.webp",
-      "hd_image_path": "./assets/cinema_hd/C080_Day2_063.jpg"
+      "image_path": "./assets/cinema_web/R080_Day2_063.webp",
+      "hd_image_path": "./assets/cinema_hd/R080_Day2_063.jpg"
     },
     {
       "id": "Day2_064",
@@ -6804,8 +6804,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C081_Day2_064.webp",
-      "hd_image_path": "./assets/cinema_hd/C081_Day2_064.jpg"
+      "image_path": "./assets/cinema_web/R081_Day2_064.webp",
+      "hd_image_path": "./assets/cinema_hd/R081_Day2_064.jpg"
     },
     {
       "id": "Day2_065",
@@ -6851,8 +6851,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C083_Day2_066.webp",
-      "hd_image_path": "./assets/cinema_hd/C083_Day2_066.jpg"
+      "image_path": "./assets/cinema_web/R083_Day2_066.webp",
+      "hd_image_path": "./assets/cinema_hd/R083_Day2_066.jpg"
     },
     {
       "id": "Day2_067",
@@ -6877,8 +6877,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C084_Day2_067.webp",
-      "hd_image_path": "./assets/cinema_hd/C084_Day2_067.jpg"
+      "image_path": "./assets/cinema_web/R084_Day2_067.webp",
+      "hd_image_path": "./assets/cinema_hd/R084_Day2_067.jpg"
     },
     {
       "id": "Day2_068",
@@ -6969,8 +6969,8 @@
       "orig_width": 5712,
       "orig_height": 4284,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C088_Day2_071.webp",
-      "hd_image_path": "./assets/cinema_hd/C088_Day2_071.jpg"
+      "image_path": "./assets/cinema_web/R088_Day2_071.webp",
+      "hd_image_path": "./assets/cinema_hd/R088_Day2_071.jpg"
     },
     {
       "id": "Day2_072",
@@ -6995,8 +6995,8 @@
       "orig_width": 5712,
       "orig_height": 4284,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C089_Day2_072.webp",
-      "hd_image_path": "./assets/cinema_hd/C089_Day2_072.jpg"
+      "image_path": "./assets/cinema_web/R089_Day2_072.webp",
+      "hd_image_path": "./assets/cinema_hd/R089_Day2_072.jpg"
     },
     {
       "id": "Day2_073",
@@ -7108,8 +7108,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C094_Day3_003.webp",
-      "hd_image_path": "./assets/cinema_hd/C094_Day3_003.jpg"
+      "image_path": "./assets/cinema_web/R094_Day3_003.webp",
+      "hd_image_path": "./assets/cinema_hd/R094_Day3_003.jpg"
     },
     {
       "id": "Day3_004",
@@ -7134,8 +7134,8 @@
       "orig_width": 3840,
       "orig_height": 2160,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C095_Day3_004.webp",
-      "hd_image_path": "./assets/cinema_hd/C095_Day3_004.jpg"
+      "image_path": "./assets/cinema_web/R095_Day3_004.webp",
+      "hd_image_path": "./assets/cinema_hd/R095_Day3_004.jpg"
     },
     {
       "id": "Day3_005",
@@ -7180,8 +7180,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C097_Day3_006.webp",
-      "hd_image_path": "./assets/cinema_hd/C097_Day3_006.jpg"
+      "image_path": "./assets/cinema_web/R097_Day3_006.webp",
+      "hd_image_path": "./assets/cinema_hd/R097_Day3_006.jpg"
     },
     {
       "id": "Day3_007",
@@ -7204,8 +7204,8 @@
       "orig_width": 2644,
       "orig_height": 3520,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C098_Day3_007.webp",
-      "hd_image_path": "./assets/cinema_hd/C098_Day3_007.jpg"
+      "image_path": "./assets/cinema_web/R098_Day3_007.webp",
+      "hd_image_path": "./assets/cinema_hd/R098_Day3_007.jpg"
     },
     {
       "id": "Day3_008",
@@ -7228,8 +7228,8 @@
       "orig_width": 2644,
       "orig_height": 3520,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C099_Day3_008.webp",
-      "hd_image_path": "./assets/cinema_hd/C099_Day3_008.jpg"
+      "image_path": "./assets/cinema_web/R099_Day3_008.webp",
+      "hd_image_path": "./assets/cinema_hd/R099_Day3_008.jpg"
     },
     {
       "id": "Day3_009",
@@ -7252,8 +7252,8 @@
       "orig_width": 2644,
       "orig_height": 3520,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C100_Day3_009.webp",
-      "hd_image_path": "./assets/cinema_hd/C100_Day3_009.jpg"
+      "image_path": "./assets/cinema_web/R100_Day3_009.webp",
+      "hd_image_path": "./assets/cinema_hd/R100_Day3_009.jpg"
     },
     {
       "id": "Day3_010",
@@ -7276,8 +7276,8 @@
       "orig_width": 2644,
       "orig_height": 3520,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C101_Day3_010.webp",
-      "hd_image_path": "./assets/cinema_hd/C101_Day3_010.jpg"
+      "image_path": "./assets/cinema_web/R101_Day3_010.webp",
+      "hd_image_path": "./assets/cinema_hd/R101_Day3_010.jpg"
     },
     {
       "id": "Day3_011",
@@ -7300,8 +7300,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C102_Day3_011.webp",
-      "hd_image_path": "./assets/cinema_hd/C102_Day3_011.jpg"
+      "image_path": "./assets/cinema_web/R102_Day3_011.webp",
+      "hd_image_path": "./assets/cinema_hd/R102_Day3_011.jpg"
     },
     {
       "id": "Day3_012",
@@ -7324,8 +7324,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C103_Day3_012.webp",
-      "hd_image_path": "./assets/cinema_hd/C103_Day3_012.jpg"
+      "image_path": "./assets/cinema_web/R103_Day3_012.webp",
+      "hd_image_path": "./assets/cinema_hd/R103_Day3_012.jpg"
     },
     {
       "id": "Day3_013",
@@ -7348,8 +7348,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C104_Day3_013.webp",
-      "hd_image_path": "./assets/cinema_hd/C104_Day3_013.jpg"
+      "image_path": "./assets/cinema_web/R104_Day3_013.webp",
+      "hd_image_path": "./assets/cinema_hd/R104_Day3_013.jpg"
     },
     {
       "id": "Day3_014",
@@ -7372,8 +7372,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C105_Day3_014.webp",
-      "hd_image_path": "./assets/cinema_hd/C105_Day3_014.jpg"
+      "image_path": "./assets/cinema_web/R105_Day3_014.webp",
+      "hd_image_path": "./assets/cinema_hd/R105_Day3_014.jpg"
     },
     {
       "id": "Day3_015",
@@ -7396,8 +7396,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C106_Day3_015.webp",
-      "hd_image_path": "./assets/cinema_hd/C106_Day3_015.jpg"
+      "image_path": "./assets/cinema_web/R106_Day3_015.webp",
+      "hd_image_path": "./assets/cinema_hd/R106_Day3_015.jpg"
     },
     {
       "id": "Day3_016",
@@ -7420,8 +7420,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C107_Day3_016.webp",
-      "hd_image_path": "./assets/cinema_hd/C107_Day3_016.jpg"
+      "image_path": "./assets/cinema_web/R107_Day3_016.webp",
+      "hd_image_path": "./assets/cinema_hd/R107_Day3_016.jpg"
     },
     {
       "id": "Day3_017",
@@ -7444,8 +7444,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C108_Day3_017.webp",
-      "hd_image_path": "./assets/cinema_hd/C108_Day3_017.jpg"
+      "image_path": "./assets/cinema_web/R108_Day3_017.webp",
+      "hd_image_path": "./assets/cinema_hd/R108_Day3_017.jpg"
     },
     {
       "id": "Day3_018",
@@ -7468,8 +7468,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C109_Day3_018.webp",
-      "hd_image_path": "./assets/cinema_hd/C109_Day3_018.jpg"
+      "image_path": "./assets/cinema_web/R109_Day3_018.webp",
+      "hd_image_path": "./assets/cinema_hd/R109_Day3_018.jpg"
     },
     {
       "id": "Day3_019",
@@ -7492,8 +7492,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C110_Day3_019.webp",
-      "hd_image_path": "./assets/cinema_hd/C110_Day3_019.jpg"
+      "image_path": "./assets/cinema_web/R110_Day3_019.webp",
+      "hd_image_path": "./assets/cinema_hd/R110_Day3_019.jpg"
     },
     {
       "id": "Day3_020",
@@ -7516,8 +7516,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C111_Day3_020.webp",
-      "hd_image_path": "./assets/cinema_hd/C111_Day3_020.jpg"
+      "image_path": "./assets/cinema_web/R111_Day3_020.webp",
+      "hd_image_path": "./assets/cinema_hd/R111_Day3_020.jpg"
     },
     {
       "id": "Day3_021",
@@ -7540,8 +7540,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C112_Day3_021.webp",
-      "hd_image_path": "./assets/cinema_hd/C112_Day3_021.jpg"
+      "image_path": "./assets/cinema_web/R112_Day3_021.webp",
+      "hd_image_path": "./assets/cinema_hd/R112_Day3_021.jpg"
     },
     {
       "id": "Day3_022",
@@ -7564,8 +7564,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C113_Day3_022.webp",
-      "hd_image_path": "./assets/cinema_hd/C113_Day3_022.jpg"
+      "image_path": "./assets/cinema_web/R113_Day3_022.webp",
+      "hd_image_path": "./assets/cinema_hd/R113_Day3_022.jpg"
     },
     {
       "id": "Day3_023",
@@ -7588,8 +7588,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C114_Day3_023.webp",
-      "hd_image_path": "./assets/cinema_hd/C114_Day3_023.jpg"
+      "image_path": "./assets/cinema_web/R114_Day3_023.webp",
+      "hd_image_path": "./assets/cinema_hd/R114_Day3_023.jpg"
     },
     {
       "id": "Day3_024",
@@ -7612,8 +7612,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C115_Day3_024.webp",
-      "hd_image_path": "./assets/cinema_hd/C115_Day3_024.jpg"
+      "image_path": "./assets/cinema_web/R115_Day3_024.webp",
+      "hd_image_path": "./assets/cinema_hd/R115_Day3_024.jpg"
     },
     {
       "id": "Day3_025",
@@ -7636,8 +7636,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C116_Day3_025.webp",
-      "hd_image_path": "./assets/cinema_hd/C116_Day3_025.jpg"
+      "image_path": "./assets/cinema_web/R116_Day3_025.webp",
+      "hd_image_path": "./assets/cinema_hd/R116_Day3_025.jpg"
     },
     {
       "id": "Day3_026",
@@ -7660,8 +7660,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C117_Day3_026.webp",
-      "hd_image_path": "./assets/cinema_hd/C117_Day3_026.jpg"
+      "image_path": "./assets/cinema_web/R117_Day3_026.webp",
+      "hd_image_path": "./assets/cinema_hd/R117_Day3_026.jpg"
     },
     {
       "id": "Day3_027",
@@ -7684,8 +7684,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C118_Day3_027.webp",
-      "hd_image_path": "./assets/cinema_hd/C118_Day3_027.jpg"
+      "image_path": "./assets/cinema_web/R118_Day3_027.webp",
+      "hd_image_path": "./assets/cinema_hd/R118_Day3_027.jpg"
     },
     {
       "id": "Day3_028",
@@ -7708,8 +7708,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C119_Day3_028.webp",
-      "hd_image_path": "./assets/cinema_hd/C119_Day3_028.jpg"
+      "image_path": "./assets/cinema_web/R119_Day3_028.webp",
+      "hd_image_path": "./assets/cinema_hd/R119_Day3_028.jpg"
     },
     {
       "id": "Day3_029",
@@ -7732,8 +7732,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C120_Day3_029.webp",
-      "hd_image_path": "./assets/cinema_hd/C120_Day3_029.jpg"
+      "image_path": "./assets/cinema_web/R120_Day3_029.webp",
+      "hd_image_path": "./assets/cinema_hd/R120_Day3_029.jpg"
     },
     {
       "id": "Day3_030",
@@ -7756,8 +7756,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C121_Day3_030.webp",
-      "hd_image_path": "./assets/cinema_hd/C121_Day3_030.jpg"
+      "image_path": "./assets/cinema_web/R121_Day3_030.webp",
+      "hd_image_path": "./assets/cinema_hd/R121_Day3_030.jpg"
     },
     {
       "id": "Day3_031",
@@ -7780,8 +7780,8 @@
       "orig_width": 3520,
       "orig_height": 2644,
       "orientation": "landscape",
-      "image_path": "./assets/cinema_web/C122_Day3_031.webp",
-      "hd_image_path": "./assets/cinema_hd/C122_Day3_031.jpg"
+      "image_path": "./assets/cinema_web/R122_Day3_031.webp",
+      "hd_image_path": "./assets/cinema_hd/R122_Day3_031.jpg"
     },
     {
       "id": "Day3_032",
@@ -7958,8 +7958,8 @@
       "orig_width": 4284,
       "orig_height": 5712,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C130_Day3_039.webp",
-      "hd_image_path": "./assets/cinema_hd/C130_Day3_039.jpg"
+      "image_path": "./assets/cinema_web/R130_Day3_039.webp",
+      "hd_image_path": "./assets/cinema_hd/R130_Day3_039.jpg"
     },
     {
       "id": "Day3_040",
@@ -8005,8 +8005,8 @@
       "orig_width": 3000,
       "orig_height": 4000,
       "orientation": "portrait",
-      "image_path": "./assets/cinema_web/C132_Day3_041.webp",
-      "hd_image_path": "./assets/cinema_hd/C132_Day3_041.jpg"
+      "image_path": "./assets/cinema_web/R132_Day3_041.webp",
+      "hd_image_path": "./assets/cinema_hd/R132_Day3_041.jpg"
     },
     {
       "id": "Day3_042",
