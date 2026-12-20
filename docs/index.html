@@ -17,7 +17,7 @@
   <!-- Leaflet.js (Interactive Travel Map) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
 
-  <link rel="stylesheet" href="./styles.css?v=sharp138" />
+  <link rel="stylesheet" href="./styles.css?v=sister158" />
 </head>
 <body>
   <!-- ================= HERO COVER ================= -->
@@ -51,7 +51,7 @@
           </div>
           <div class="stat-divider" aria-hidden="true"></div>
           <div class="stat-item">
-            <span class="stat-value" id="statPhotos">138</span>
+            <span class="stat-value" id="statPhotos">158</span>
             <span class="stat-label">PHOTOS</span>
           </div>
         </div>
@@ -162,8 +162,12 @@
           </div>
         </div>
 
-        <div class="map-frame">
+        <div class="map-frame is-scroll-locked" id="mapFrame">
           <div id="travelMap" class="travel-map" aria-label="고베 오사카 여행 동선 지도"></div>
+          <button type="button" class="map-interact-toggle" id="mapInteractToggle" aria-pressed="false" title="지도 확대·이동 켜기/끄기">
+            <span class="map-toggle-icon" aria-hidden="true">🔓</span>
+            <span class="map-toggle-text">지도 이동 켜기</span>
+          </button>
         </div>
 
         <!-- Numbered Route Stop Selector & Clean Journey Detail Card -->
@@ -253,6 +257,6 @@
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="./app.js?v=sharp138"></script>
+  <script src="./app.js?v=sister158"></script>
 </body>
 </html>

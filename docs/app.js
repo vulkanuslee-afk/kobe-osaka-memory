@@ -22,6 +22,7 @@
     speedIdx: 1, // default 5s
     slideTimer: null,
     map: null,
+    mapInteractive: false,
     markersByChapter: {},
     routeLayersByDay: {},
     activeMapDay: null,
@@ -59,7 +60,7 @@
   // ================= INIT =================
   async function init() {
     try {
-      const res = await fetch(`./data.json?v=sharp138_${Date.now()}`, { cache: "no-store" });
+      const res = await fetch(`./data.json?v=sister158_${Date.now()}`, { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       state.data = await res.json();
 
@@ -112,9 +113,31 @@
 
     const map = L.map(mapEl, {
       scrollWheelZoom: false,
-      tap: true,
+      dragging: false,
+      touchZoom: false,
+      boxZoom: false,
+      doubleClickZoom: true,
+      tap: false,
     });
     state.map = map;
+    setMapInteractive(false);
+
+    const toggleBtn = $("#mapInteractToggle");
+    if (toggleBtn) {
+      toggleBtn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        setMapInteractive(!state.mapInteractive);
+      });
+    }
+
+    // Auto-relock map when user clicks/taps outside so vertical scrolling never gets stuck again
+    document.addEventListener("pointerdown", (ev) => {
+      if (!state.mapInteractive) return;
+      const frame = $("#mapFrame");
+      if (frame && !frame.contains(ev.target)) {
+        setMapInteractive(false);
+      }
+    });
 
     // Korean-labeled HiDPI map tiles (고베시, 오사카시, 우메다, 오사카성 등 한글 지명 표시)
     L.tileLayer("https://mt{s}.google.com/vt/lyrs=m&hl=ko&gl=KR&x={x}&y={y}&z={z}&scale=2", {
@@ -222,10 +245,43 @@
       if (btn) {
         btn.addEventListener("click", () => {
           const chId = btn.getAttribute("data-jump-chapter");
+          setMapInteractive(false);
           jumpToChapter(chId);
         });
       }
     });
+  }
+
+  function setMapInteractive(enabled) {
+    state.mapInteractive = Boolean(enabled);
+    const map = state.map;
+    const frame = $("#mapFrame");
+    const toggleBtn = $("#mapInteractToggle");
+
+    if (map) {
+      if (state.mapInteractive) {
+        map.dragging.enable();
+        map.touchZoom.enable();
+        map.scrollWheelZoom.enable();
+      } else {
+        map.dragging.disable();
+        map.touchZoom.disable();
+        map.scrollWheelZoom.disable();
+      }
+    }
+
+    if (frame) {
+      frame.classList.toggle("is-scroll-locked", !state.mapInteractive);
+    }
+
+    if (toggleBtn) {
+      toggleBtn.classList.toggle("is-unlocked", state.mapInteractive);
+      toggleBtn.setAttribute("aria-pressed", String(state.mapInteractive));
+      const iconEl = toggleBtn.querySelector(".map-toggle-icon");
+      const textEl = toggleBtn.querySelector(".map-toggle-text");
+      if (iconEl) iconEl.textContent = state.mapInteractive ? "🔒" : "🔓";
+      if (textEl) textEl.textContent = state.mapInteractive ? "지도 잠금 (스크롤 편하게)" : "지도 이동 켜기";
+    }
   }
 
   function renderRouteStopPills(spots) {

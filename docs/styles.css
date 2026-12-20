@@ -671,11 +671,63 @@ a {
 .dot-d4 { background: var(--day4); }
 
 .map-frame {
+  position: relative;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid var(--border-strong);
   box-shadow: var(--shadow-soft);
   background: #EAE5DA;
+}
+
+/* Scroll-safe mode (default): let 1-finger swipe and mouse wheel glide smoothly past the map */
+.map-frame.is-scroll-locked .travel-map,
+.map-frame.is-scroll-locked .leaflet-container,
+.map-frame.is-scroll-locked .leaflet-pane,
+.map-frame.is-scroll-locked .leaflet-tile-pane,
+.map-frame.is-scroll-locked .leaflet-overlay-pane {
+  touch-action: pan-y !important;
+}
+
+.map-frame.is-scroll-locked .leaflet-grab {
+  cursor: default !important;
+}
+
+.map-interact-toggle {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 450;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(31, 30, 28, 0.16);
+  background: rgba(255, 253, 250, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(24, 21, 18, 0.16);
+  transition: all 0.18s ease;
+}
+
+.map-interact-toggle:hover {
+  background: #FFFFFF;
+  border-color: var(--ink);
+}
+
+.map-interact-toggle.is-unlocked {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #FAF8F4;
+}
+
+.map-toggle-icon {
+  font-size: 13px;
+  line-height: 1;
 }
 
 .travel-map {
@@ -1653,7 +1705,15 @@ a {
   }
 
   .travel-map {
-    height: 330px;
+    height: 300px;
+  }
+
+  .map-interact-toggle {
+    top: 10px;
+    right: 10px;
+    min-height: 32px;
+    padding: 0 11px;
+    font-size: 12px;
   }
 
   .map-controls {

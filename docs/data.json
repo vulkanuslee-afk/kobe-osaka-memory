@@ -8,24 +8,24 @@
     "hero_caption": "고베 하버랜드 & 모자이크 대관람차의 첫 밤",
     "hero_secondary": "./assets/cinema_web/R034_Day2_017.webp",
     "total_spots": 11,
-    "total_photos": 138,
+    "total_photos": 158,
     "total_days": 4,
     "people": [
       {
         "name": "서동자 선생님",
-        "count": 39
+        "count": 47
       },
       {
         "name": "원인숙 선생님",
-        "count": 43
+        "count": 55
       },
       {
         "name": "현민이",
-        "count": 26
+        "count": 30
       },
       {
         "name": "정민이",
-        "count": 37
+        "count": 40
       }
     ],
     "person_tabs": [
@@ -34,7 +34,7 @@
         "label": "전체",
         "match": "all_photos",
         "people": [],
-        "count": 138,
+        "count": 158,
         "kind": "all"
       },
       {
@@ -44,7 +44,7 @@
         "people": [
           "서동자 선생님"
         ],
-        "count": 39,
+        "count": 47,
         "kind": "single"
       },
       {
@@ -54,7 +54,7 @@
         "people": [
           "원인숙 선생님"
         ],
-        "count": 43,
+        "count": 55,
         "kind": "single"
       },
       {
@@ -65,7 +65,7 @@
           "서동자 선생님",
           "원인숙 선생님"
         ],
-        "count": 12,
+        "count": 16,
         "kind": "group"
       },
       {
@@ -88,7 +88,7 @@
         "people": [
           "현민이"
         ],
-        "count": 26,
+        "count": 30,
         "kind": "single"
       },
       {
@@ -98,7 +98,7 @@
         "people": [
           "정민이"
         ],
-        "count": 37,
+        "count": 40,
         "kind": "single"
       },
       {
@@ -109,7 +109,7 @@
           "현민이",
           "정민이"
         ],
-        "count": 1,
+        "count": 2,
         "kind": "group"
       }
     ],
@@ -132,7 +132,7 @@
       {
         "day": 4,
         "date": "12.06 (일)",
-        "theme": "오사카역 출발 · 고베 공항 · 귀국"
+        "theme": "호텔 조식 · 오사카역 출발 · 고베 공항 · 귀국"
       }
     ]
   },
@@ -1392,7 +1392,7 @@
       "subtitle": "구름을 건너 도착한 고베, 첫 저녁의 정갈한 스시 한 상",
       "summary": "고베에 도착해 촉촉한 겨울비 속 산노미야 노포 초밥집에서 네 잔을 부딪히며 3박 4일 여행의 막을 올렸다.",
       "cover_image": "./assets/cinema_web/C005_Day1_005.webp",
-      "photo_count": 5,
+      "photo_count": 9,
       "photos": [
         {
           "id": "Day1_001",
@@ -1523,12 +1523,12 @@
       "lng": 135.19105,
       "route_from_to": "산노미야 우오세이 → 다이마루 & 고베 구 거류지",
       "transport": "도보 산책",
-      "time_range": "19:03 ~ 19:07",
+      "time_range": "19:03 ~ 19:21",
       "journey_desc": "저녁 식사 후 비에 젖은 다이마루 백화점과 황금빛 가로수 일루미네이션 거리 산책",
       "subtitle": "황금빛 가로수 아래 환하게 피어난 고베의 첫 밤",
       "summary": "비에 젖은 아스팔트 위로 빛나던 다이마루 백화점과 황금빛 일루미네이션 거리에서 모두의 첫 야경 스냅을 담았다.",
       "cover_image": "./assets/cinema_web/R008_Day1_008.webp",
-      "photo_count": 9,
+      "photo_count": 13,
       "photos": [
         {
           "id": "Day1_006",
@@ -1853,7 +1853,7 @@
       "subtitle": "단풍과 바다가 한눈에, 하늘 위에서 만든 네 개의 하트",
       "summary": "든든한 조식 뒤 로프웨이를 타고 오른 누노비키 허브원. 붉은 단풍과 고베항 전망, 라벤더 아이스크림, 그리고 네 사람의 커다란 하트까지.",
       "cover_image": "./assets/cinema_web/R034_Day2_017.webp",
-      "photo_count": 23,
+      "photo_count": 27,
       "photos": [
         {
           "id": "Day2_001",
@@ -2432,7 +2432,7 @@
       "subtitle": "고베 중식 한 상 뒤 신칸센에 올라 맞이한 오사카의 황금 노을",
       "summary": "고베 시내가 내려다보이는 식당에서 원탁 중식을 즐기고, 신코베역에서 신칸센으로 오사카에 도착해 황홀한 석양을 만났다.",
       "cover_image": "./assets/cinema_web/C048_Day2_031.webp",
-      "photo_count": 11,
+      "photo_count": 12,
       "photos": [
         {
           "id": "Day2_024",
@@ -2705,7 +2705,7 @@
       "subtitle": "크리스마스 불빛과 오사카 야경이 겹쳐진 반짝이는 밤",
       "summary": "활기찬 크리스마스 마켓과 대형 트리를 지나 올라간 공중정원. 오사카 야경보다 더 따뜻했던 두 선생님의 팔짱과 네 식구의 웃음.",
       "cover_image": "./assets/cinema_web/R062_Day2_045.webp",
-      "photo_count": 32,
+      "photo_count": 34,
       "photos": [
         {
           "id": "Day2_035",
@@ -3702,12 +3702,12 @@
       "lng": 135.52713,
       "route_from_to": "우메다 호텔 → 오사카성 본마루 & 단풍 해자",
       "transport": "버스 · 도보 산책",
-      "time_range": "08:47 ~ 12:35",
+      "time_range": "08:47 ~ 12:46",
       "journey_desc": "아침 조식과 하트 라떼 뒤 오사카성으로 이동, 천수각과 노란 단풍 해자 길을 따라 여유로운 산책",
       "subtitle": "향긋한 아침 라떼로 시작해 늦가을 오사카성을 거닐다",
       "summary": "하트 라떼아트로 아침을 깨우고 찾아간 오사카성. 천수각과 노란 단풍 해자 앞에서 네 사람 각자의 개성 넘치는 인생샷을 남겼다.",
       "cover_image": "./assets/cinema_web/R118_Day3_027.webp",
-      "photo_count": 31,
+      "photo_count": 33,
       "photos": [
         {
           "id": "Day3_001",
@@ -4663,12 +4663,12 @@
       "lng": 135.4983,
       "route_from_to": "우메다 야경 라운지 → 한큐백화점 우메다",
       "transport": "도보 이동",
-      "time_range": "18:45 ~ 22:27",
+      "time_range": "18:45 ~ 22:36",
       "journey_desc": "고층 야경 라운지에서 현민이·정민이의 오붓한 시간과 한큐백화점 황금 크리스마스 리본 감상",
       "subtitle": "화려한 오사카의 마지막 밤, 두 남매의 건배와 황금빛 리본",
       "summary": "고층 창밖 도심 야경을 배경으로 현민이와 정민이가 함께한 여유로운 밤, 그리고 한큐백화점의 초대형 황금 크리스마스 리본.",
       "cover_image": "./assets/cinema_web/R132_Day3_041.webp",
-      "photo_count": 3,
+      "photo_count": 4,
       "photos": [
         {
           "id": "Day3_040",
@@ -4753,12 +4753,12 @@
       "lng": 135.22566,
       "route_from_to": "JR 오사카역 → 한신고속도로 리무진버스 → 고베 공항 → 인천",
       "transport": "공항 리무진버스 · 아시아나 항공",
-      "time_range": "11:02 ~ 16:33",
+      "time_range": "09:25 ~ 16:33",
       "journey_desc": "오사카역에서 리무진버스로 한신고속도로와 포트아일랜드 대교를 건너 고베 공항에서 귀국",
-      "subtitle": "아쉬운 작별을 뒤로하고 구름 위를 날아 집으로",
+      "subtitle": "마지막 아침의 따뜻한 조식과 아쉬운 작별, 구름 위를 날아 집으로",
       "summary": "오사카역을 출발해 고베 공항에서 아시아나 항공편에 몸을 싣고, 따뜻한 추억을 가득 안은 채 3박 4일 여정을 마무리했다.",
       "cover_image": "./assets/cinema_web/C138_Day4_005.webp",
-      "photo_count": 5,
+      "photo_count": 7,
       "photos": [
         {
           "id": "Day4_001",
@@ -4895,6 +4895,105 @@
       "orientation": "portrait",
       "image_path": "./assets/cinema_web/C001_Day1_001.webp",
       "hd_image_path": "./assets/cinema_hd/C001_Day1_001.jpg"
+    },
+    {
+      "id": "Day1_S01",
+      "chapter_id": "ch01",
+      "day": 1,
+      "place_name": "고베 도착 & 산노미야 우오세이 (Kobe Arrival · うを勢 総本店)",
+      "place_short": "산노미야 우오세이",
+      "subtitle": "구름을 건너 도착한 고베, 첫 저녁의 정갈한 스시 한 상",
+      "caption": "고베 공항 환영 포토존 앞에서 여행의 첫발을 환하게 열어 주신 서동자 선생님.",
+      "people": [
+        "서동자 선생님"
+      ],
+      "lat": 34.63807,
+      "lng": 135.225754,
+      "gps_estimated": false,
+      "taken_at": "2026-12-03 14:17:01",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS01_Day1_S01.webp",
+      "hd_image_path": "./assets/cinema_hd/RS01_Day1_S01.jpg"
+    },
+    {
+      "id": "Day1_S02",
+      "chapter_id": "ch01",
+      "day": 1,
+      "place_name": "고베 도착 & 산노미야 우오세이 (Kobe Arrival · うを勢 総本店)",
+      "place_short": "산노미야 우오세이",
+      "subtitle": "구름을 건너 도착한 고베, 첫 저녁의 정갈한 스시 한 상",
+      "caption": "고베 공항에 도착하자마자 환영 사인 앞에서 나란히 포즈를 취한 정민이와 현민이.",
+      "people": [
+        "현민이",
+        "정민이"
+      ],
+      "lat": 34.638088,
+      "lng": 135.225783,
+      "gps_estimated": false,
+      "taken_at": "2026-12-03 14:17:33",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS02_Day1_S02.webp",
+      "hd_image_path": "./assets/cinema_hd/RS02_Day1_S02.jpg"
+    },
+    {
+      "id": "Day1_S03",
+      "chapter_id": "ch01",
+      "day": 1,
+      "place_name": "고베 도착 & 산노미야 우오세이 (Kobe Arrival · うを勢 総本店)",
+      "place_short": "산노미야 우오세이",
+      "subtitle": "구름을 건너 도착한 고베, 첫 저녁의 정갈한 스시 한 상",
+      "caption": "고베 공항 도착 직후, 반가운 환영 장식 아래서 미소 짓는 원인숙 선생님.",
+      "people": [
+        "원인숙 선생님"
+      ],
+      "lat": 34.638082,
+      "lng": 135.22576,
+      "gps_estimated": false,
+      "taken_at": "2026-12-03 14:19:47",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS03_Day1_S03.webp",
+      "hd_image_path": "./assets/cinema_hd/RS03_Day1_S03.jpg"
+    },
+    {
+      "id": "Day1_S04",
+      "chapter_id": "ch01",
+      "day": 1,
+      "place_name": "고베 도착 & 산노미야 우오세이 (Kobe Arrival · うを勢 総本店)",
+      "place_short": "산노미야 우오세이",
+      "subtitle": "구름을 건너 도착한 고베, 첫 저녁의 정갈한 스시 한 상",
+      "caption": "설레는 마음 안고 고베 공항에서 함께 남긴 정민이, 원인숙 선생님, 현민이의 도착 기념 컷.",
+      "people": [
+        "원인숙 선생님",
+        "현민이",
+        "정민이"
+      ],
+      "lat": 34.638082,
+      "lng": 135.22576,
+      "gps_estimated": false,
+      "taken_at": "2026-12-03 14:20:04",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS04_Day1_S04.webp",
+      "hd_image_path": "./assets/cinema_hd/RS04_Day1_S04.jpg"
     },
     {
       "id": "Day1_002",
@@ -5087,6 +5186,54 @@
       "hd_image_path": "./assets/cinema_hd/R009_Day1_009.jpg"
     },
     {
+      "id": "Day1_S05",
+      "chapter_id": "ch02",
+      "day": 1,
+      "place_name": "고베 구 거류지 & 다이마루 (Former Foreign Settlement · 旧居留地)",
+      "place_short": "고베 구 거류지",
+      "subtitle": "황금빛 가로수 아래 환하게 피어난 고베의 첫 밤",
+      "caption": "황금빛 가로수 불빛이 쏟아지는 고베 구 거류지 산책로에서 여유롭게 포즈를 취한 원인숙 선생님.",
+      "people": [
+        "원인숙 선생님"
+      ],
+      "lat": 34.689108,
+      "lng": 135.191054,
+      "gps_estimated": false,
+      "taken_at": "2026-12-03 19:05:55",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS05_Day1_S05.webp",
+      "hd_image_path": "./assets/cinema_hd/RS05_Day1_S05.jpg"
+    },
+    {
+      "id": "Day1_S06",
+      "chapter_id": "ch02",
+      "day": 1,
+      "place_name": "고베 구 거류지 & 다이마루 (Former Foreign Settlement · 旧居留地)",
+      "place_short": "고베 구 거류지",
+      "subtitle": "황금빛 가로수 아래 환하게 피어난 고베의 첫 밤",
+      "caption": "겨울밤 반짝이는 조명 사이로 온화한 미소가 돋보였던 원인숙 선생님.",
+      "people": [
+        "원인숙 선생님"
+      ],
+      "lat": 34.689052,
+      "lng": 135.191079,
+      "gps_estimated": false,
+      "taken_at": "2026-12-03 19:05:59",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS06_Day1_S06.webp",
+      "hd_image_path": "./assets/cinema_hd/RS06_Day1_S06.jpg"
+    },
+    {
       "id": "Day1_010",
       "chapter_id": "ch02",
       "day": 1,
@@ -5205,6 +5352,56 @@
       "orientation": "portrait",
       "image_path": "./assets/cinema_web/R014_Day1_014.webp",
       "hd_image_path": "./assets/cinema_hd/R014_Day1_014.jpg"
+    },
+    {
+      "id": "Day1_S07",
+      "chapter_id": "ch02",
+      "day": 1,
+      "place_name": "고베 구 거류지 & 다이마루 (Former Foreign Settlement · 旧居留地)",
+      "place_short": "고베 구 거류지",
+      "subtitle": "황금빛 가로수 아래 환하게 피어난 고베의 첫 밤",
+      "caption": "불빛 가득한 고베의 겨울 밤거리를 다정하게 나란히 걷는 두 선생님의 뒷모습.",
+      "people": [
+        "서동자 선생님",
+        "원인숙 선생님"
+      ],
+      "lat": 34.688563,
+      "lng": 135.191138,
+      "gps_estimated": false,
+      "taken_at": "2026-12-03 19:10:14",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS07_Day1_S07.webp",
+      "hd_image_path": "./assets/cinema_hd/RS07_Day1_S07.jpg"
+    },
+    {
+      "id": "Day1_S08",
+      "chapter_id": "ch02",
+      "day": 1,
+      "place_name": "고베 구 거류지 & 다이마루 (Former Foreign Settlement · 旧居留地)",
+      "place_short": "고베 구 거류지",
+      "subtitle": "황금빛 가로수 아래 환하게 피어난 고베의 첫 밤",
+      "caption": "이국적인 구 거류지 석조 건물 야경을 바라보며 이야기를 나누는 서동자 선생님과 원인숙 선생님.",
+      "people": [
+        "서동자 선생님",
+        "원인숙 선생님"
+      ],
+      "lat": 34.688204,
+      "lng": 135.190987,
+      "gps_estimated": false,
+      "taken_at": "2026-12-03 19:21:16",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS08_Day1_S08.webp",
+      "hd_image_path": "./assets/cinema_hd/RS08_Day1_S08.jpg"
     },
     {
       "id": "Day1_015",
@@ -5486,6 +5683,31 @@
       "hd_image_path": "./assets/cinema_hd/R026_Day2_009.jpg"
     },
     {
+      "id": "Day2_S09",
+      "chapter_id": "ch04",
+      "day": 2,
+      "place_name": "고베 누노비키 허브원 & 로프웨이 (Nunobiki Herb Gardens · 神戸布引ハーブ園)",
+      "place_short": "누노비키 허브원",
+      "subtitle": "단풍과 바다가 한눈에, 하늘 위에서 만든 네 개의 하트",
+      "caption": "누노비키 허브원 전망 테라스 앞에서 정겹게 어깨를 나란히 한 현민이와 서동자 선생님.",
+      "people": [
+        "서동자 선생님",
+        "현민이"
+      ],
+      "lat": 34.717164,
+      "lng": 135.191035,
+      "gps_estimated": false,
+      "taken_at": "2026-12-04 12:21:26",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS09_Day2_S09.webp",
+      "hd_image_path": "./assets/cinema_hd/RS09_Day2_S09.jpg"
+    },
+    {
       "id": "Day2_010",
       "chapter_id": "ch04",
       "day": 2,
@@ -5561,6 +5783,54 @@
       "orientation": "landscape",
       "image_path": "./assets/cinema_web/R029_Day2_012.webp",
       "hd_image_path": "./assets/cinema_hd/R029_Day2_012.jpg"
+    },
+    {
+      "id": "Day2_S10",
+      "chapter_id": "ch04",
+      "day": 2,
+      "place_name": "고베 누노비키 허브원 & 로프웨이 (Nunobiki Herb Gardens · 神戸布引ハーブ園)",
+      "place_short": "누노비키 허브원",
+      "subtitle": "단풍과 바다가 한눈에, 하늘 위에서 만든 네 개의 하트",
+      "caption": "탁 트인 고베 시내와 단풍 능선을 배경으로 경쾌하게 브이를 그려 보인 원인숙 선생님.",
+      "people": [
+        "원인숙 선생님"
+      ],
+      "lat": 34.717103,
+      "lng": 135.191154,
+      "gps_estimated": false,
+      "taken_at": "2026-12-04 12:24:47",
+      "camera": "정민 카메라",
+      "width": 1600,
+      "height": 1200,
+      "orig_width": 4000,
+      "orig_height": 3000,
+      "orientation": "landscape",
+      "image_path": "./assets/cinema_web/RS10_Day2_S10.webp",
+      "hd_image_path": "./assets/cinema_hd/RS10_Day2_S10.jpg"
+    },
+    {
+      "id": "Day2_S11",
+      "chapter_id": "ch04",
+      "day": 2,
+      "place_name": "고베 누노비키 허브원 & 로프웨이 (Nunobiki Herb Gardens · 神戸布引ハーブ園)",
+      "place_short": "누노비키 허브원",
+      "subtitle": "단풍과 바다가 한눈에, 하늘 위에서 만든 네 개의 하트",
+      "caption": "따사로운 겨울 햇살 아래 환한 미소로 브이를 건네는 원인숙 선생님.",
+      "people": [
+        "원인숙 선생님"
+      ],
+      "lat": 34.7148,
+      "lng": 135.1912,
+      "gps_estimated": true,
+      "taken_at": "2026-12-04 12:24:48",
+      "camera": "정민 카메라",
+      "width": 1600,
+      "height": 1202,
+      "orig_width": 3520,
+      "orig_height": 2644,
+      "orientation": "landscape",
+      "image_path": "./assets/cinema_web/RS11_Day2_S11.webp",
+      "hd_image_path": "./assets/cinema_hd/RS11_Day2_S11.jpg"
     },
     {
       "id": "Day2_013",
@@ -5759,6 +6029,31 @@
       "orientation": "landscape",
       "image_path": "./assets/cinema_web/R037_Day2_020.webp",
       "hd_image_path": "./assets/cinema_hd/R037_Day2_020.jpg"
+    },
+    {
+      "id": "Day2_S12",
+      "chapter_id": "ch04",
+      "day": 2,
+      "place_name": "고베 누노비키 허브원 & 로프웨이 (Nunobiki Herb Gardens · 神戸布引ハーブ園)",
+      "place_short": "누노비키 허브원",
+      "subtitle": "단풍과 바다가 한눈에, 하늘 위에서 만든 네 개의 하트",
+      "caption": "푸른 하늘 아래 유럽풍 허브원 건물 앞에서 팔짱을 끼고 환하게 웃는 두 선생님.",
+      "people": [
+        "서동자 선생님",
+        "원인숙 선생님"
+      ],
+      "lat": 34.717814,
+      "lng": 135.192051,
+      "gps_estimated": false,
+      "taken_at": "2026-12-04 12:47:40",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS12_Day2_S12.webp",
+      "hd_image_path": "./assets/cinema_hd/RS12_Day2_S12.jpg"
     },
     {
       "id": "Day2_021",
@@ -6013,6 +6308,30 @@
       "orientation": "landscape",
       "image_path": "./assets/cinema_web/C048_Day2_031.webp",
       "hd_image_path": "./assets/cinema_hd/C048_Day2_031.jpg"
+    },
+    {
+      "id": "Day2_S13",
+      "chapter_id": "ch05",
+      "day": 2,
+      "place_name": "신코베 중식 & 신칸센 → 오사카 노을 (Shin-Kobe → Osaka · 新神戸駅)",
+      "place_short": "신코베역 · 신칸센",
+      "subtitle": "고베 중식 한 상 뒤 신칸센에 올라 맞이한 오사카의 황금 노을",
+      "caption": "오사카 호텔 체크인을 마치고 예쁜 분홍 장미 한 송이를 품에 안고 미소 짓는 서동자 선생님.",
+      "people": [
+        "서동자 선생님"
+      ],
+      "lat": 34.701647,
+      "lng": 135.49206,
+      "gps_estimated": false,
+      "taken_at": "2026-12-04 16:31:11",
+      "camera": "정민 카메라",
+      "width": 901,
+      "height": 1600,
+      "orig_width": 2252,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS13_Day2_S13.webp",
+      "hd_image_path": "./assets/cinema_hd/RS13_Day2_S13.jpg"
     },
     {
       "id": "Day2_032",
@@ -6422,6 +6741,32 @@
       "hd_image_path": "./assets/cinema_hd/R065_Day2_048.jpg"
     },
     {
+      "id": "Day2_S14",
+      "chapter_id": "ch06",
+      "day": 2,
+      "place_name": "우메다 크리스마스 마켓 & 공중정원 (Umeda Sky Building · 梅田スカイビル)",
+      "place_short": "우메다 스카이빌딩",
+      "subtitle": "크리스마스 불빛과 오사카 야경이 겹쳐진 반짝이는 밤",
+      "caption": "우메다 스카이빌딩 통창 야경을 등지고 나란히 선 정민이, 원인숙 선생님, 현민이.",
+      "people": [
+        "원인숙 선생님",
+        "현민이",
+        "정민이"
+      ],
+      "lat": 34.704994,
+      "lng": 135.490272,
+      "gps_estimated": false,
+      "taken_at": "2026-12-04 18:39:42",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS14_Day2_S14.webp",
+      "hd_image_path": "./assets/cinema_hd/RS14_Day2_S14.jpg"
+    },
+    {
       "id": "Day2_049",
       "chapter_id": "ch06",
       "day": 2,
@@ -6517,6 +6862,30 @@
       "orientation": "landscape",
       "image_path": "./assets/cinema_web/R069_Day2_052.webp",
       "hd_image_path": "./assets/cinema_hd/R069_Day2_052.jpg"
+    },
+    {
+      "id": "Day2_S15",
+      "chapter_id": "ch06",
+      "day": 2,
+      "place_name": "우메다 크리스마스 마켓 & 공중정원 (Umeda Sky Building · 梅田スカイビル)",
+      "place_short": "우메다 스카이빌딩",
+      "subtitle": "크리스마스 불빛과 오사카 야경이 겹쳐진 반짝이는 밤",
+      "caption": "푸른 은하수처럼 반짝이는 우메다 크리스마스 트리 앞에서 한 컷 남긴 원인숙 선생님.",
+      "people": [
+        "원인숙 선생님"
+      ],
+      "lat": 34.704981,
+      "lng": 135.490249,
+      "gps_estimated": false,
+      "taken_at": "2026-12-04 18:41:59",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS15_Day2_S15.webp",
+      "hd_image_path": "./assets/cinema_hd/RS15_Day2_S15.jpg"
     },
     {
       "id": "Day2_053",
@@ -7136,6 +7505,28 @@
       "orientation": "landscape",
       "image_path": "./assets/cinema_web/R095_Day3_004.webp",
       "hd_image_path": "./assets/cinema_hd/R095_Day3_004.jpg"
+    },
+    {
+      "id": "Day3_S16",
+      "chapter_id": "ch08",
+      "day": 3,
+      "place_name": "오사카성 본마루 & 단풍 해자 (Osaka Castle · 大阪城)",
+      "place_short": "오사카성",
+      "subtitle": "향긋한 아침 라떼로 시작해 늦가을 오사카성을 거닐다",
+      "caption": "잔잔한 해자 물결 위로 웅장한 돌담과 하얀 망루가 고스란히 비치던 오사카성 외곽.",
+      "people": [],
+      "lat": 34.685168,
+      "lng": 135.522773,
+      "gps_estimated": false,
+      "taken_at": "2026-12-05 12:02:14",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/CS16_Day3_S16.webp",
+      "hd_image_path": "./assets/cinema_hd/CS16_Day3_S16.jpg"
     },
     {
       "id": "Day3_005",
@@ -7784,6 +8175,28 @@
       "hd_image_path": "./assets/cinema_hd/R122_Day3_031.jpg"
     },
     {
+      "id": "Day3_S17",
+      "chapter_id": "ch08",
+      "day": 3,
+      "place_name": "오사카성 본마루 & 단풍 해자 (Osaka Castle · 大阪城)",
+      "place_short": "오사카성",
+      "subtitle": "향긋한 아침 라떼로 시작해 늦가을 오사카성을 거닐다",
+      "caption": "겨울 구름 낀 푸른 하늘 아래 황금 장식이 선명하게 빛나던 오사카성 천수각.",
+      "people": [],
+      "lat": 34.686474,
+      "lng": 135.525913,
+      "gps_estimated": false,
+      "taken_at": "2026-12-05 12:46:14",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/CS17_Day3_S17.webp",
+      "hd_image_path": "./assets/cinema_hd/CS17_Day3_S17.jpg"
+    },
+    {
       "id": "Day3_032",
       "chapter_id": "ch09",
       "day": 3,
@@ -8029,6 +8442,77 @@
       "orientation": "landscape",
       "image_path": "./assets/cinema_web/C133_Day3_042.webp",
       "hd_image_path": "./assets/cinema_hd/C133_Day3_042.jpg"
+    },
+    {
+      "id": "Day3_S18",
+      "chapter_id": "ch10",
+      "day": 3,
+      "place_name": "오사카 야경 라운지 & 한큐 우메다 (Umeda Night Lounge · 阪急うめだ)",
+      "place_short": "우메다 야경 · 한큐",
+      "subtitle": "화려한 오사카의 마지막 밤, 두 남매의 건배와 황금빛 리본",
+      "caption": "오사카의 마지막 밤을 영롱한 파스텔빛 오너먼트로 수놓아 주던 거리 크리스마스 트리.",
+      "people": [],
+      "lat": 34.703505,
+      "lng": 135.499615,
+      "gps_estimated": false,
+      "taken_at": "2026-12-05 22:36:38",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/CS18_Day3_S18.webp",
+      "hd_image_path": "./assets/cinema_hd/CS18_Day3_S18.jpg"
+    },
+    {
+      "id": "Day4_S19",
+      "chapter_id": "ch11",
+      "day": 4,
+      "place_name": "오사카역 → 고베 공항 귀국길 (Osaka → Kobe Airport · 神戸空港)",
+      "place_short": "고베 공항 귀국길",
+      "subtitle": "마지막 아침의 따뜻한 조식과 아쉬운 작별, 구름 위를 날아 집으로",
+      "caption": "아침 햇살이 스며드는 호텔 라운지에서 여유롭게 마지막 날 조식을 즐기시는 서동자 선생님.",
+      "people": [
+        "서동자 선생님"
+      ],
+      "lat": 34.701875,
+      "lng": 135.491937,
+      "gps_estimated": false,
+      "taken_at": "2026-12-06 09:25:13",
+      "camera": "정민 카메라",
+      "width": 1200,
+      "height": 1600,
+      "orig_width": 3000,
+      "orig_height": 4000,
+      "orientation": "portrait",
+      "image_path": "./assets/cinema_web/RS19_Day4_S19.webp",
+      "hd_image_path": "./assets/cinema_hd/RS19_Day4_S19.jpg"
+    },
+    {
+      "id": "Day4_S20",
+      "chapter_id": "ch11",
+      "day": 4,
+      "place_name": "오사카역 → 고베 공항 귀국길 (Osaka → Kobe Airport · 神戸空港)",
+      "place_short": "고베 공항 귀국길",
+      "subtitle": "마지막 아침의 따뜻한 조식과 아쉬운 작별, 구름 위를 날아 집으로",
+      "caption": "귀국길에 오르기 전, 따뜻한 아침 식탁에서 마주 보며 환하게 웃으시는 서동자 선생님과 원인숙 선생님.",
+      "people": [
+        "서동자 선생님",
+        "원인숙 선생님"
+      ],
+      "lat": 34.701875,
+      "lng": 135.491937,
+      "gps_estimated": false,
+      "taken_at": "2026-12-06 09:25:27",
+      "camera": "정민 카메라",
+      "width": 1600,
+      "height": 1200,
+      "orig_width": 4000,
+      "orig_height": 3000,
+      "orientation": "landscape",
+      "image_path": "./assets/cinema_web/RS20_Day4_S20.webp",
+      "hd_image_path": "./assets/cinema_hd/RS20_Day4_S20.jpg"
     },
     {
       "id": "Day4_001",
