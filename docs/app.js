@@ -59,7 +59,7 @@
   // ================= INIT =================
   async function init() {
     try {
-      const res = await fetch(`./data.json?v=cinema138_${Date.now()}`, { cache: "no-store" });
+      const res = await fetch(`./data.json?v=gift138_${Date.now()}`, { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       state.data = await res.json();
 
@@ -116,9 +116,11 @@
     });
     state.map = map;
 
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      attribution: "&copy; OpenStreetMap contributors",
-      maxZoom: 18,
+    // Korean-labeled HiDPI map tiles (고베시, 오사카시, 우메다, 오사카성 등 한글 지명 표시)
+    L.tileLayer("https://mt{s}.google.com/vt/lyrs=m&hl=ko&gl=KR&x={x}&y={y}&z={z}&scale=2", {
+      subdomains: ["0", "1", "2", "3"],
+      attribution: "&copy; Google Maps (한국어 지도)",
+      maxZoom: 19,
     }).addTo(map);
 
     // 1. Draw real Google Timeline curved routes per day (with crisp white halo casing)

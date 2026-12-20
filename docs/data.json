@@ -1,7 +1,7 @@
 {
   "trip": {
     "title": "KOBE & OSAKA 2026",
-    "title_ko": "서동자 선생님 · 원인숙 선생님과 함께한 고베 · 오사카 여행기",
+    "title_ko": "서동자 선생님께 드리는 고베 · 오사카 여행 선물",
     "period": "2026.12.03 — 12.06 (3박 4일)",
     "hero_image": "./assets/cinema_web/C016_Day1_016.webp",
     "hero_image_hd": "./assets/cinema_hd/C016_Day1_016.jpg",
@@ -13,11 +13,11 @@
     "people": [
       {
         "name": "서동자 선생님",
-        "count": 40
+        "count": 39
       },
       {
         "name": "원인숙 선생님",
-        "count": 44
+        "count": 43
       },
       {
         "name": "현민이",
@@ -44,7 +44,7 @@
         "people": [
           "서동자 선생님"
         ],
-        "count": 40,
+        "count": 39,
         "kind": "single"
       },
       {
@@ -54,7 +54,7 @@
         "people": [
           "원인숙 선생님"
         ],
-        "count": 44,
+        "count": 43,
         "kind": "single"
       },
       {
@@ -65,7 +65,7 @@
           "서동자 선생님",
           "원인숙 선생님"
         ],
-        "count": 13,
+        "count": 12,
         "kind": "group"
       },
       {
@@ -2581,11 +2581,8 @@
           "place_name": "신코베 중식 & 신칸센 → 오사카 노을 (Shin-Kobe → Osaka · 新神戸駅)",
           "place_short": "신코베역 · 신칸센",
           "subtitle": "고베 중식 한 상 뒤 신칸센에 올라 맞이한 오사카의 황금 노을",
-          "caption": "신오사카역 출구로 걸어 나오며 본격적인 오사카 일정을 시작하는 두 분.",
-          "people": [
-            "서동자 선생님",
-            "원인숙 선생님"
-          ],
+          "caption": "신칸센에서 내려 활기찬 인파가 오가는 신오사카역 남쪽 출구 풍경.",
+          "people": [],
           "lat": 34.733298,
           "lng": 135.500739,
           "gps_estimated": true,
@@ -5980,11 +5977,8 @@
       "place_name": "신코베 중식 & 신칸센 → 오사카 노을 (Shin-Kobe → Osaka · 新神戸駅)",
       "place_short": "신코베역 · 신칸센",
       "subtitle": "고베 중식 한 상 뒤 신칸센에 올라 맞이한 오사카의 황금 노을",
-      "caption": "신오사카역 출구로 걸어 나오며 본격적인 오사카 일정을 시작하는 두 분.",
-      "people": [
-        "서동자 선생님",
-        "원인숙 선생님"
-      ],
+      "caption": "신칸센에서 내려 활기찬 인파가 오가는 신오사카역 남쪽 출구 풍경.",
+      "people": [],
       "lat": 34.733298,
       "lng": 135.500739,
       "gps_estimated": true,
