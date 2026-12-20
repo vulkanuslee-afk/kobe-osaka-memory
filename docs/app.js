@@ -59,7 +59,7 @@
   // ================= INIT =================
   async function init() {
     try {
-      const res = await fetch(`./data.json?v=fav138_${Date.now()}`, { cache: "no-store" });
+      const res = await fetch(`./data.json?v=cinema138_${Date.now()}`, { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       state.data = await res.json();
 

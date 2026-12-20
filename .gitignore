@@ -4,6 +4,7 @@ curated_originals/
 # Local curation & build scripts (contain local filesystem paths)
 curate_photos.py
 build_data_json.py
+grade_cinema.py
 
 # Temporary curation cache, geocode cache, and review contact sheets
 cache/
