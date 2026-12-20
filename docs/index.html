@@ -17,7 +17,7 @@
   <!-- Leaflet.js (Interactive Travel Map) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
 
-  <link rel="stylesheet" href="./styles.css?v=sister158" />
+  <link rel="stylesheet" href="./styles.css?v=film158" />
 </head>
 <body>
   <!-- ================= HERO COVER ================= -->
@@ -57,13 +57,17 @@
         </div>
 
         <div class="hero-actions">
-          <button type="button" class="btn btn-primary" id="heroSlideshowBtn">
+          <a href="#film-section" class="btn btn-primary">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-            <span>슬라이드쇼 감상</span>
+            <span>여행 영상 보기</span>
+          </a>
+          <button type="button" class="btn btn-ghost" id="heroSlideshowBtn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+            <span>사진 슬라이드쇼</span>
           </button>
           <a href="#map-section" class="btn btn-ghost">
-            <span>지도와 여정 보기</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            <span>지도와 여정</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
           </a>
         </div>
       </div>
@@ -134,6 +138,56 @@
             <p class="letter-sign-text">깊은 감사와 마음을 담아, <strong>원인숙 · 현민 · 정민 드림</strong></p>
           </div>
         </article>
+      </div>
+    </section>
+
+    <!-- ================= SPECIAL TRAVEL FILM ================= -->
+    <section class="section film-section" id="film-section" aria-label="고베 오사카 3박 4일 하이라이트 영상">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">SPECIAL TRAVEL FILM &middot; 07:02</div>
+          <h2 class="section-title">고베 · 오사카 3박 4일 하이라이트 영상</h2>
+          <p class="section-desc">
+            고베의 첫 밤부터 오사카의 야경, 그리고 음악 비트에 맞춰 엮은 선물 사진들까지 7분 2초의 기록을 담았습니다.
+          </p>
+        </div>
+
+        <div class="film-card">
+          <div class="film-stage" id="filmStage">
+            <video
+              id="travelFilmVideo"
+              class="film-video"
+              controls
+              playsinline
+              preload="metadata"
+              poster="./assets/video/poster.webp"
+              aria-label="고베 오사카 3박 4일 하이라이트 영상 플레이어"
+            ></video>
+            <button type="button" class="film-play-overlay" id="filmPlayOverlay" aria-label="하이라이트 영상 재생">
+              <span class="film-play-circle" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <span class="film-play-label">하이라이트 영상 재생</span>
+              <span class="film-play-sub">FHD 1080p &middot; 07:02 &middot; 소리를 켜고 감상하세요</span>
+            </button>
+          </div>
+          <div class="film-footer">
+            <div class="film-meta">
+              <span class="film-badge">FHD 1080p</span>
+              <span class="film-hint">전체화면으로 감상하시면 더욱 생생합니다</span>
+            </div>
+            <a
+              class="film-dl-btn"
+              href="https://github.com/vulkanuslee-afk/kobe-osaka-memory/releases/download/v1.0-film/kobe-osaka-2026-film-fhd.mp4"
+              download="KOBE_OSAKA_2026_FHD.mp4"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>영상 저장 (266MB)</span>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -257,6 +311,7 @@
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="./app.js?v=sister158"></script>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js" crossorigin=""></script>
+  <script src="./app.js?v=film158"></script>
 </body>
 </html>

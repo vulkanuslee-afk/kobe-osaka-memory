@@ -67,6 +67,7 @@
       renderHero(state.data.trip);
       state.personTabs = state.data.trip.person_tabs || [];
       renderPeopleTabs(state.personTabs);
+      initTravelFilm();
       initMap(state.data.chapters, state.data.routes || {});
       renderTimeline();
       bindEvents();
@@ -104,6 +105,59 @@
     requestAnimationFrame(() => {
       $(".hero").classList.add("is-loaded");
     });
+  }
+
+  // ================= SPECIAL TRAVEL FILM (HLS + MP4 FALLBACK) =================
+  function initTravelFilm() {
+    const video = $("#travelFilmVideo");
+    const overlay = $("#filmPlayOverlay");
+    if (!video) return;
+
+    const hlsUrl = "./assets/video/film.m3u8";
+    const mp4FallbackUrl =
+      "https://github.com/vulkanuslee-afk/kobe-osaka-memory/releases/download/v1.0-film/kobe-osaka-2026-film-fhd.mp4";
+
+    if (window.Hls && window.Hls.isSupported()) {
+      const hls = new window.Hls({
+        enableWorker: true,
+        maxBufferLength: 24,
+        maxMaxBufferLength: 48,
+      });
+      hls.loadSource(hlsUrl);
+      hls.attachMedia(video);
+      hls.on(window.Hls.Events.ERROR, (_ev, data) => {
+        if (data?.fatal && data.type === window.Hls.ErrorTypes.NETWORK_ERROR) {
+          hls.destroy();
+          video.src = mp4FallbackUrl;
+        }
+      });
+    } else if (video.canPlayType("application/vnd.apple.mpegurl")) {
+      video.src = hlsUrl;
+    } else {
+      video.src = mp4FallbackUrl;
+    }
+
+    if (overlay) {
+      overlay.addEventListener("click", () => {
+        overlay.classList.add("is-hidden");
+        const p = video.play();
+        if (p && typeof p.catch === "function") {
+          p.catch(() => {
+            overlay.classList.remove("is-hidden");
+          });
+        }
+      });
+
+      video.addEventListener("play", () => {
+        overlay.classList.add("is-hidden");
+      });
+
+      video.addEventListener("ended", () => {
+        const lbl = overlay.querySelector(".film-play-label");
+        if (lbl) lbl.textContent = "하이라이트 영상 다시 보기";
+        overlay.classList.remove("is-hidden");
+      });
+    }
   }
 
   // ================= INTERACTIVE MAP =================
@@ -703,6 +757,8 @@
   // ================= LIGHTBOX & SLIDESHOW =================
   function openLightbox(index, autoPlay = false) {
     if (!state.visiblePhotos.length) return;
+    const filmVideo = $("#travelFilmVideo");
+    if (filmVideo && !filmVideo.paused) filmVideo.pause();
     state.lightboxIndex = Math.max(0, Math.min(index, state.visiblePhotos.length - 1));
     state.lightboxOpen = true;
 
